@@ -1,0 +1,37 @@
+{
+  "snapshot_start": "2026-12-02T22:12:41.953218+05:00",
+  "snapshot_end": "2026-12-02T22:13:57.323662+05:00",
+  "dir_count": 1213,
+  "vasp_count": 2041,
+  "auxiliary_count": 3645,
+  "attention_count": 441,
+  "classes": {
+    "completed_accounting": 1513,
+    "time_limit": 147,
+    "cancelled": 7,
+    "failed_cause_unresolved": 16,
+    "out_of_memory": 1,
+    "batch_127_without_log_diagnosis": 1,
+    "vasp_step_127_without_log_diagnosis": 75,
+    "scf_progress_then_stop_near_limit": 142,
+    "electronic_convergence_warning": 12,
+    "running": 4,
+    "pending": 84,
+    "hca_no_scf_stopped": 19,
+    "hca_no_scf_running": 12,
+    "loader_libifport": 8
+  },
+  "reconciliation": {
+    "done_with_footer": 234,
+    "active_marker_matches_accounting": 100,
+    "inspector_prepared_rerun_no_active_job": 1,
+    "failed_latest_with_retained_log": 23,
+    "no_marker_with_job_history": 855
+  },
+  "rollup_period": {
+    "pre": 2027,
+    "post": 14
+  },
+  "named_log_files": 651,
+  "supervisor_count": 776
+}

@@ -1,0 +1,40 @@
+{
+  "host_family_holdout": {
+    "beta_Ti": "test",
+    "C11b_Al2Ti": "test",
+    "gamma_TiAl": "validation"
+  },
+  "train_remaining_families": true,
+  "max_frames_per_directory": 4,
+  "selection": "first single point where available, then evenly spaced indices over archived relaxation steps",
+  "all_stage_sha256": "b96469e400d621261b4559ce8ae1008db52b8ed6fff4d7b48981fbcdd79e8072",
+  "splits": {
+    "train": {
+      "frames": 332,
+      "ternary": 18,
+      "parents": 132,
+      "ternary_parents": 9,
+      "all_available": 1254,
+      "all_ternary": 41,
+      "sha256": "62b003fc399c0a24ed468a30f7282c991dc585254838f3efd79387dfd397d82a"
+    },
+    "test": {
+      "frames": 91,
+      "ternary": 6,
+      "parents": 48,
+      "ternary_parents": 6,
+      "all_available": 224,
+      "all_ternary": 6,
+      "sha256": "cf2ccf4a0f7e6bfac64e42e525afee836f67a36359754fc8b8fcb6389a8a6132"
+    },
+    "validation": {
+      "frames": 91,
+      "ternary": 21,
+      "parents": 28,
+      "ternary_parents": 6,
+      "all_available": 293,
+      "all_ternary": 48,
+      "sha256": "77ac09b281cfec5dd960c2cfbaf5e4663db2de9c3369ebe3ebac97b80ac6f65c"
+    }
+  }
+}

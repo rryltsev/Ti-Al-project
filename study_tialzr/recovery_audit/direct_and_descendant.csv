@@ -1,0 +1,15 @@
+job_id,origin,submitter,submitted_at_local,started_at_local,ended_at_local,partition,workdir_relative,state,allocation_exit,derived_exit,diagnosis
+21037058,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:39,2026-12-02T12:05:41,apollo,sqs_mod/alpha_Ti_Al19Ti94Zr15,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21037059,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:39,2026-12-02T12:05:41,apollo,sqs_mod/beta_Ti_Al15Ti93Zr20,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21037060,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:39,2026-12-02T12:05:41,apollo,sqs_mod/alpha_Ti_Al6Ti114Zr8,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21037061,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:39,2026-12-02T12:05:41,apollo,sqs_mod/beta_Ti_Al31Ti82Zr15,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21037062,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:49,2026-12-02T12:05:53,apollo,strain/alpha_Ti_sqs_normal_-0.005_1302,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21037063,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:49,2026-12-02T12:05:53,apollo,strain/beta_Ti_sqs_shear_0.02_1927,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21037064,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:49,2026-12-02T12:05:53,apollo,strain/alpha_Ti_sqs_random_0.01_916,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21037065,direct,priority_cpu.py,2026-12-01T17:54:44,2026-12-02T12:05:49,2026-12-02T12:05:53,apollo,strain/beta_Ti_sqs_volume_1.04_1669,COMPLETED,0:0,127:0,srun step failed with exit 127; libifport.so.5 not found; no DFT
+21038255,descendant,21038165,2026-12-02T12:07:25,Unknown,Unknown,apollo,defect/alpha_Ti_sqs_vacancy_0.02_2316,PENDING,0:0,0:0,pending; VASP has not run; inherited environment at original submission not archived
+21038256,descendant,21038165,2026-12-02T12:07:25,Unknown,Unknown,apollo,defect/beta_Ti_sqs_substitution_base_825,PENDING,0:0,0:0,pending; VASP has not run; inherited environment at original submission not archived
+21038257,descendant,21038165,2026-12-02T12:07:25,Unknown,Unknown,apollo,defect/D022_Al3Ti_sqs_antisite_base_3447,PENDING,0:0,0:0,pending; VASP has not run; inherited environment at original submission not archived
+21038631,descendant,21038623,2026-12-02T15:59:48,Unknown,Unknown,apollo,defect/D022_Al3Ti_sqs_complexes_complexes_3621,PENDING,0:0,0:0,pending; VASP has not run; inherited environment at original submission not archived
+21038646,descendant,21038623,2026-12-02T16:26:36,Unknown,Unknown,apollo,defect/D022_Al3Ti_sqs_interstitial_0.02_3593,PENDING,0:0,0:0,pending; VASP has not run; inherited environment at original submission not archived
+21038648,descendant,21038623,2026-12-02T16:28:41,Unknown,Unknown,apollo,liquid/Ti14Al5Si_equilibrium_2590,PENDING,0:0,0:0,pending; VASP has not run; inherited environment at original submission not archived

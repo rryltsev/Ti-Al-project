@@ -1,0 +1,60 @@
+{
+  "method": "RMSE of direct ternary validation force components, equal mean over configurations in a parent group, equal mean squared errors over groups. Ties retain pretrained.",
+  "validation_sha256": "77ac09b281cfec5dd960c2cfbaf5e4663db2de9c3369ebe3ebac97b80ac6f65c",
+  "scores": {
+    "pretrained": 0.10205549899956018,
+    "ridge001": 0.10412702564902318,
+    "ridge1": 0.10387005048491377,
+    "ridge100": 0.10216087534419052,
+    "encoder": 0.10228595156206771
+  },
+  "group_scores": {
+    "pretrained": {
+      "gamma_TiAl|prototype|complexes": 0.017613660581624863,
+      "gamma_TiAl|prototype|substitution": 0.007115310553724429,
+      "gamma_TiAl|sqs|complexes": 0.03500899317705015,
+      "gamma_TiAl|sqs|substitution": 0.03891136718227285,
+      "gamma_TiAl|sqs|interstitial": 0.22130529048719352
+    },
+    "ridge001": {
+      "gamma_TiAl|prototype|complexes": 0.017109816173080782,
+      "gamma_TiAl|prototype|substitution": 0.0077628781934335825,
+      "gamma_TiAl|sqs|complexes": 0.03364900543750237,
+      "gamma_TiAl|sqs|interstitial": 0.22606171505615807,
+      "gamma_TiAl|sqs|substitution": 0.04028678051388928
+    },
+    "ridge1": {
+      "gamma_TiAl|prototype|complexes": 0.017262489327705247,
+      "gamma_TiAl|prototype|substitution": 0.006870114801644305,
+      "gamma_TiAl|sqs|complexes": 0.034400327317370985,
+      "gamma_TiAl|sqs|interstitial": 0.22555382403986163,
+      "gamma_TiAl|sqs|substitution": 0.03926620512563756
+    },
+    "ridge100": {
+      "gamma_TiAl|prototype|complexes": 0.017586004978386943,
+      "gamma_TiAl|prototype|substitution": 0.0070878553095563,
+      "gamma_TiAl|sqs|complexes": 0.03499901747677446,
+      "gamma_TiAl|sqs|interstitial": 0.22154918305656102,
+      "gamma_TiAl|sqs|substitution": 0.03893257317591499
+    },
+    "encoder": {
+      "gamma_TiAl|prototype|complexes": 0.01740890935808796,
+      "gamma_TiAl|prototype|substitution": 0.00722144129602442,
+      "gamma_TiAl|sqs|complexes": 0.03428717260991825,
+      "gamma_TiAl|sqs|interstitial": 0.22188106951300135,
+      "gamma_TiAl|sqs|substitution": 0.03937055856274573
+    }
+  },
+  "selected": "pretrained",
+  "best_finetuned": "ridge100",
+  "excluded": {},
+  "pretrained_hashes": {
+    "checkpoint.data-00000-of-00001": "5f5f45e805375493fe2490ec11a4cb1ad166275325931a7aaa86be9aafbfc0e1",
+    "checkpoint.index": "0deeecbc6570e3b54711db63850ffe28ba5a5e2dbd2bce84ce55b1b594e1facc",
+    "model.yaml": "f44c8c95d4c6b16ae3ca7885473dd6adc22dc4722b354a76ceb5e3291a41ca38"
+  },
+  "best_finetuned_hashes": {
+    "checkpoint.index": "f4d68d7b4bcbab3bdcaebeba6f39f7c90c18e6b6db56135e5359f86bc3c99880",
+    "checkpoint.data-00000-of-00001": "b4f49f471d28291ad1ac86506eee2695c1ae82bd265dadb8acc0c8025357af4d"
+  }
+}

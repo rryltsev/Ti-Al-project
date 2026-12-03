@@ -1,0 +1,231 @@
+{
+  "job": "21035121",
+  "tensorflow": "2.20.0",
+  "tensorpotential": "0.6.1",
+  "variable_shapes": {
+    "A_ChemIndTransf/DenseLayer_A_ChemIndTransf__:0": [
+      128,
+      42
+    ],
+    "A1/w_left_FC:0": [
+      42,
+      42,
+      5
+    ],
+    "A1/w_right_FC:0": [
+      42,
+      42,
+      5
+    ],
+    "AA1/w_left_FC:0": [
+      42,
+      42,
+      27
+    ],
+    "AA1/w_right_FC:0": [
+      42,
+      42,
+      27
+    ],
+    "AA2/w_left_FC:0": [
+      42,
+      42,
+      27
+    ],
+    "AA2/w_right_FC:0": [
+      42,
+      42,
+      27
+    ],
+    "B/reducing_B0:0": [
+      64,
+      32,
+      4
+    ],
+    "B/reducing_YI:0": [
+      64,
+      32,
+      40
+    ],
+    "B0_ChemIndTransf/DenseLayer_B0_ChemIndTransf__:0": [
+      128,
+      32
+    ],
+    "B1/w_left_FC:0": [
+      64,
+      64,
+      7
+    ],
+    "B1/w_right_FC:0": [
+      64,
+      64,
+      7
+    ],
+    "BB1/w_left_FC:0": [
+      64,
+      64,
+      18
+    ],
+    "BB1/w_right_FC:0": [
+      64,
+      64,
+      18
+    ],
+    "BB2/w_left_FC:0": [
+      64,
+      64,
+      18
+    ],
+    "BB2/w_right_FC:0": [
+      64,
+      64,
+      18
+    ],
+    "I/reducing_I1:0": [
+      32,
+      12,
+      4
+    ],
+    "I1/reducing_A:0": [
+      89,
+      12,
+      42,
+      4
+    ],
+    "I1/reducing_AA:0": [
+      89,
+      12,
+      42,
+      21
+    ],
+    "I1/reducing_AAA:0": [
+      89,
+      12,
+      42,
+      133
+    ],
+    "I1/reducing_AAAA:0": [
+      89,
+      12,
+      42,
+      172
+    ],
+    "I2/reducing_B:0": [
+      89,
+      17,
+      64,
+      1
+    ],
+    "I2/reducing_BB:0": [
+      89,
+      17,
+      64,
+      4
+    ],
+    "I2/reducing_BBB:0": [
+      89,
+      17,
+      64,
+      11
+    ],
+    "I2/reducing_BBBB:0": [
+      89,
+      17,
+      64,
+      38
+    ],
+    "Variable:0": [
+      1,
+      16,
+      1
+    ],
+    "LinMLPOut2ScalarTarget_MLP_layer0/DenseLayer_LinMLPOut2ScalarTarget_MLP_layer0__:0": [
+      16,
+      64
+    ],
+    "LinMLPOut2ScalarTarget_MLP_layer1/DenseLayer_LinMLPOut2ScalarTarget_MLP_layer1__:0": [
+      64,
+      1
+    ],
+    "R_Linear_0/Linear_R_Linear_0_no_decay:0": [
+      10,
+      64
+    ],
+    "R_Linear_1/Linear_R_Linear_1_no_decay:0": [
+      64,
+      64
+    ],
+    "R_Linear_2/Linear_R_Linear_2_no_decay:0": [
+      64,
+      210
+    ],
+    "R1_Linear_0/Linear_R1_Linear_0_no_decay:0": [
+      10,
+      64
+    ],
+    "R1_Linear_1/Linear_R1_Linear_1_no_decay:0": [
+      64,
+      64
+    ],
+    "R1_Linear_2/Linear_R1_Linear_2_no_decay:0": [
+      64,
+      160
+    ],
+    "tr_atomic_shift:0": [
+      89,
+      1
+    ],
+    "Z/ChemicalEmbedding:0": [
+      89,
+      128
+    ],
+    "rho/reducing_A:0": [
+      89,
+      17,
+      42,
+      1
+    ],
+    "rho/reducing_AA:0": [
+      89,
+      17,
+      42,
+      5
+    ],
+    "rho/reducing_AAA:0": [
+      89,
+      17,
+      42,
+      14
+    ],
+    "rho/reducing_AAAA:0": [
+      89,
+      17,
+      42,
+      69
+    ]
+  },
+  "gpus": [],
+  "examples": [
+    {
+      "case": "trinary32",
+      "n": 32,
+      "seconds": 9.300584187731147,
+      "error_E_F_S": [
+        4.470348358154297e-08,
+        4.7416395124871835e-07,
+        8.780071572567216e-09
+      ]
+    },
+    {
+      "case": "trinary256",
+      "n": 256,
+      "seconds": 2.8204265888780355,
+      "error_E_F_S": [
+        9.685754776000977e-08,
+        5.595328365949614e-07,
+        3.818978629860359e-09
+      ]
+    }
+  ],
+  "passed": true
+}

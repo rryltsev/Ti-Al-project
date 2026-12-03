@@ -1,0 +1,30 @@
+{
+  "training_file_sha256": "62b003fc399c0a24ed468a30f7282c991dc585254838f3efd79387dfd397d82a",
+  "source_sha256": {
+    "checkpoint.data-00000-of-00001": "5f5f45e805375493fe2490ec11a4cb1ad166275325931a7aaa86be9aafbfc0e1",
+    "checkpoint.index": "0deeecbc6570e3b54711db63850ffe28ba5a5e2dbd2bce84ce55b1b594e1facc",
+    "model.yaml": "f44c8c95d4c6b16ae3ca7885473dd6adc22dc4722b354a76ceb5e3291a41ca38"
+  },
+  "n_training_structures": 332,
+  "steps": 332,
+  "elapsed_s": 1842.6322582699358,
+  "trainable_parameters": 5230105,
+  "changed_variables": [
+    "I2/reducing_B:0",
+    "I2/reducing_BB:0",
+    "I2/reducing_BBB:0",
+    "I2/reducing_BBBB:0",
+    "LinMLPOut2ScalarTarget_MLP_layer0/DenseLayer_LinMLPOut2ScalarTarget_MLP_layer0__:0",
+    "LinMLPOut2ScalarTarget_MLP_layer1/DenseLayer_LinMLPOut2ScalarTarget_MLP_layer1__:0",
+    "tr_atomic_shift:0"
+  ],
+  "train_only_offset": {
+    "Ti": 0.0865312760111365,
+    "Al": 0.0014124625289142182,
+    "Zr": 0.05747505802927498
+  },
+  "hashes": {
+    "checkpoint.index": "27264d40d29ffd09a22ad40492dcaf59f285c17e0b2434d73a51c8b34d23c83b",
+    "checkpoint.data-00000-of-00001": "1e26d5c2990302bd2b8ee7a50b1b7f9d5f5c4ae1ac841ca5cdb88c98011f6b9c"
+  }
+}

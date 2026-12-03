@@ -1,0 +1,44 @@
+{
+  "train": {
+    "n": 332,
+    "parent_count": 132,
+    "host_groups": [
+      "D022_Al3Ti",
+      "alpha2_Ti3Al",
+      "alpha_Ti",
+      "fcc_Al"
+    ]
+  },
+  "validation": {
+    "n": 91,
+    "parent_count": 28,
+    "host_groups": [
+      "gamma_TiAl"
+    ]
+  },
+  "test": {
+    "n": 91,
+    "parent_count": 48,
+    "host_groups": [
+      "C11b_Al2Ti",
+      "beta_Ti"
+    ]
+  },
+  "legacy_test": {
+    "count": 49,
+    "matching_stage_fingerprints": 0,
+    "comparison": "species, periodic fractional coordinates and cell quantized to 1e-7; no symmetry standardization"
+  },
+  "sha256": {
+    "README.txt": "3c0cdac11901449fa8979a04b67c7ff1b202ff214f6df4fe56bbbd0d9ec97d44",
+    "stage_all.extxyz.gz": "b96469e400d621261b4559ce8ae1008db52b8ed6fff4d7b48981fbcdd79e8072",
+    "train.extxyz": "62b003fc399c0a24ed468a30f7282c991dc585254838f3efd79387dfd397d82a",
+    "validation.extxyz": "77ac09b281cfec5dd960c2cfbaf5e4663db2de9c3369ebe3ebac97b80ac6f65c",
+    "test.extxyz": "cf2ccf4a0f7e6bfac64e42e525afee836f67a36359754fc8b8fcb6389a8a6132",
+    "legacy_test.extxyz": "bce1eca05dd346014dd6bbf3bf7588729d9e5e70e83e09cfe964e336e4f8b080",
+    "membership.csv": "fd9b4665c80add23e3c9bebd541bd6a8ab0c3c9a784833887db11030a854413c",
+    "split.json": "b974676f0cdb2468d6466899cf853041fdbbcc149d8c1420b1751be3a6b08e5e",
+    "legacy_test_manifest.csv": "02e1b633511425c0a93b51dba2fdcdba7a7edffffa31035262f67438c8b8b76a",
+    "legacy_test_protocol.json": "e7e36fbe0405692ae3ba056f3ccc51ef6dc63f1ce08fe3bf43a4051dd27f80b2"
+  }
+}

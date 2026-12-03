@@ -1,0 +1,223 @@
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+[2026-12-01 19:17:41,493] DEEPMD INFO    DeePMD version: 3.2.0
+[2026-12-01 19:17:41,493] DEEPMD INFO    Configuration path: input.json
+[2026-12-01 19:17:41,493] DEEPMD INFO     _____               _____   __  __  _____           _     _  _   
+[2026-12-01 19:17:41,493] DEEPMD INFO    |  __ \             |  __ \ |  \/  ||  __ \         | |   (_)| |  
+[2026-12-01 19:17:41,493] DEEPMD INFO    | |  | |  ___   ___ | |__) || \  / || |  | | ______ | | __ _ | |_ 
+[2026-12-01 19:17:41,493] DEEPMD INFO    | |  | | / _ \ / _ \|  ___/ | |\/| || |  | ||______|| |/ /| || __|
+[2026-12-01 19:17:41,493] DEEPMD INFO    | |__| ||  __/|  __/| |     | |  | || |__| |        |   < | || |_ 
+[2026-12-01 19:17:41,493] DEEPMD INFO    |_____/  \___| \___||_|     |_|  |_||_____/         |_|\_\|_| \__|
+[2026-12-01 19:17:41,493] DEEPMD INFO    Please read and cite:
+[2026-12-01 19:17:41,494] DEEPMD INFO    Wang, Zhang, Han and E, Comput.Phys.Comm. 228, 178-184 (2018)
+[2026-12-01 19:17:41,494] DEEPMD INFO    Zeng et al, J. Chem. Phys., 159, 054801 (2023)
+[2026-12-01 19:17:41,494] DEEPMD INFO    Zeng et al, J. Chem. Theory Comput., 21, 4375-4385 (2025)
+[2026-12-01 19:17:41,494] DEEPMD INFO    See https://deepmd.rtfd.io/credits/ for details.
+[2026-12-01 19:17:41,494] DEEPMD INFO    ---------------------------------------------------------------------------------------------------------------
+[2026-12-01 19:17:41,494] DEEPMD INFO    Installed to:         /home/u3129/miniconda3/envs/lammps_deepmd_dpa4/lib/python3.12/site-packages/deepmd
+[2026-12-01 19:17:41,494] DEEPMD INFO    Source:               v3.2.0
+[2026-12-01 19:17:41,494] DEEPMD INFO    Source Branch:        HEAD
+[2026-12-01 19:17:41,494] DEEPMD INFO    Source Commit:        8cfd46e3
+[2026-12-01 19:17:41,494] DEEPMD INFO    Source Commit at:     2026-08-19 09:50:00 +0000
+[2026-12-01 19:17:41,494] DEEPMD INFO    Float Precision:      Double
+[2026-12-01 19:17:41,494] DEEPMD INFO    Build Variant:        CUDA
+[2026-12-01 19:17:41,494] DEEPMD INFO    Backend:              PyTorch
+[2026-12-01 19:17:41,494] DEEPMD INFO    PT Ver:               v2.11.0+cu130-g70d99e998b4
+[2026-12-01 19:17:41,494] DEEPMD INFO    Custom OP Enabled:    True
+[2026-12-01 19:17:41,494] DEEPMD INFO    Built with PT Ver:    2.11.0
+[2026-12-01 19:17:41,494] DEEPMD INFO    Built with PT Inc:    /tmp/build-env-vl3prgbs/lib/python3.11/site-packages/torch/include
+[2026-12-01 19:17:41,494] DEEPMD INFO                          /tmp/build-env-vl3prgbs/lib/python3.11/site-packages/torch/include/torch/csrc/api/include
+[2026-12-01 19:17:41,494] DEEPMD INFO    Built with PT Lib:    /tmp/build-env-vl3prgbs/lib/python3.11/site-packages/torch/lib
+[2026-12-01 19:17:41,494] DEEPMD INFO    Running on:           tesla-a101
+[2026-12-01 19:17:41,494] DEEPMD INFO    Computing Device:     CUDA:0
+[2026-12-01 19:17:41,494] DEEPMD INFO    Device Name:          NVIDIA A100-PCIE-40GB
+[2026-12-01 19:17:41,494] DEEPMD INFO    CUDA_VISIBLE_DEVICES: 0
+[2026-12-01 19:17:41,494] DEEPMD INFO    Visible GPU Count:    1
+[2026-12-01 19:17:41,494] DEEPMD INFO    Num Intra Threads:    0
+[2026-12-01 19:17:41,494] DEEPMD INFO    Num Inter Threads:    0
+[2026-12-01 19:17:41,494] DEEPMD INFO    ---------------------------------------------------------------------------------------------------------------
+[2026-12-01 19:17:41,744] DEEPMD INFO    Calculate neighbor statistics... (add --skip-neighbor-stat to skip this step)
+[2026-12-01 19:17:42,805] DEEPMD INFO    Adjust batch size from 1024 to 2048
+[2026-12-01 19:17:42,810] DEEPMD INFO    Adjust batch size from 2048 to 4096
+[2026-12-01 19:17:42,839] DEEPMD INFO    Adjust batch size from 4096 to 8192
+[2026-12-01 19:17:43,044] DEEPMD INFO    Neighbor statistics: training data with minimal neighbor distance: 1.723781
+[2026-12-01 19:17:43,045] DEEPMD INFO    Neighbor statistics: training data with maximum neighbor size: [71] (cutoff radius: 6.000000)
+[2026-12-01 19:17:43,094] DEEPMD INFO    Constructing DataLoaders from 51 systems
+[2026-12-01 19:17:43,170] DEEPMD INFO    Constructing DataLoaders from 17 systems
+[2026-12-01 19:17:43,513] DEEPMD INFO    ---Summary of DataSystem: Training     -----------------------------------------------
+[2026-12-01 19:17:43,513] DEEPMD INFO    Found 51 System(s):
+[2026-12-01 19:17:43,513] DEEPMD INFO                                        system  natoms  bch_sz  n_bch   prob       pbc
+[2026-12-01 19:17:43,513] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti119-Al0-Zr0     119       1       4  1.205e-02    T
+[2026-12-01 19:17:43,513] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti121-Al0-Zr0     121       1       4  1.205e-02    T
+[2026-12-01 19:17:43,513] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti250-Al0-Zr0     250       1      26  7.831e-02    T
+[2026-12-01 19:17:43,513] DEEPMD INFO    -- on-21035122/deepmd/train/Ti167-Al49-Zr0     216       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti163-Al52-Zr0     215       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti162-Al50-Zr0     212       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti162-Al54-Zr0     216       1      36  1.084e-01    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti162-Al54-Zr4     220       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti159-Al58-Zr0     217       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti158-Al58-Zr0     216       1       8  2.410e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti155-Al53-Zr0     208       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti109-Al19-Zr0     128       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti109-Al35-Zr0     144       1       8  2.410e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti109-Al36-Zr0     145       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti107-Al21-Zr0     128       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti107-Al36-Zr0     143       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- n-21035122/deepmd/train/Ti104-Al14-Zr12     130       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti102-Al26-Zr1     129       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- n-21035122/deepmd/train/Ti100-Al13-Zr15     128       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti88-Al27-Zr13     128       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti80-Al33-Zr15     128       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti80-Al31-Zr12     123       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti68-Al156-Zr0     224       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti59-Al156-Zr0     215       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti54-Al154-Zr0     208       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti54-Al160-Zr0     214       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti54-Al162-Zr0     216       1      35  1.054e-01    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti54-Al166-Zr0     220       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti53-Al163-Zr0     216       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti52-Al160-Zr0     212       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti52-Al165-Zr0     217       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti50-Al166-Zr0     216       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti37-Al107-Zr0     144       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti36-Al106-Zr0     142       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti36-Al107-Zr0     143       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti36-Al109-Zr0     145       1       1  3.012e-03    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- on-21035122/deepmd/train/Ti36-Al107-Zr1     144       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti6-Al104-Zr0     110       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti5-Al102-Zr0     107       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti5-Al103-Zr0     108       1       8  2.410e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti5-Al104-Zr0     109       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti4-Al100-Zr0     104       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti3-Al104-Zr1     108       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti2-Al104-Zr0     106       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti2-Al106-Zr0     108       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti2-Al110-Zr0     112       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti1-Al107-Zr0     108       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti0-Al107-Zr0     107       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti0-Al109-Zr0     109       1       4  1.205e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti0-Al200-Zr0     200       1      32  9.639e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    -- ion-21035122/deepmd/train/Ti0-Al256-Zr0     256       1      31  9.337e-02    T
+[2026-12-01 19:17:43,514] DEEPMD INFO    --------------------------------------------------------------------------------------
+[2026-12-01 19:17:43,518] DEEPMD INFO    ---Summary of DataSystem: Validation   -----------------------------------------------
+[2026-12-01 19:17:43,518] DEEPMD INFO    Found 17 System(s):
+[2026-12-01 19:17:43,518] DEEPMD INFO                                        system  natoms  bch_sz  n_bch   prob       pbc
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 35122/deepmd/validation/Ti125-Al125-Zr0     250       1      26  2.857e-01    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti75-Al58-Zr0     133       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti71-Al56-Zr1     128       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti69-Al58-Zr0     127       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti65-Al63-Zr0     128       1       8  8.791e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti64-Al62-Zr0     126       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti64-Al65-Zr0     129       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti62-Al66-Zr0     128       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti62-Al65-Zr1     128       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti62-Al64-Zr1     127       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti61-Al62-Zr0     123       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti58-Al70-Zr2     130       1       1  1.099e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti55-Al53-Zr0     108       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti54-Al55-Zr0     109       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti53-Al54-Zr0     107       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti53-Al54-Zr1     108       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    -- 1035122/deepmd/validation/Ti53-Al53-Zr1     107       1       4  4.396e-02    T
+[2026-12-01 19:17:43,518] DEEPMD INFO    --------------------------------------------------------------------------------------
+[2026-12-01 19:17:43,519] DEEPMD INFO    Resuming from /home6/u3129/tial-testsets/pretrained-neo-20261022-01/DPA4-Neo-OMat24-v20260805.pt.
+[2026-12-01 19:17:43,805] DEEPMD INFO    Packing data for statistics from 51 systems
+[2026-12-01 19:17:46,115] DEEPMD INFO    Adjust batch size from 1024 to 2048
+[2026-12-01 19:17:50,808] DEEPMD INFO    Adjust batch size from 2048 to 4096
+[2026-12-01 19:17:52,511] DEEPMD INFO    RMSE of energy per atom after linear regression is: 0.005904095958614822 in the unit of energy.
+[2026-12-01 19:17:52,538] DEEPMD INFO    Change output bias of ['H', 'He', 'Li', 'Be', 'B', 'C', 'N', 'O', 'F', 'Ne', 'Na', 'Mg', 'Al', 'Si', 'P', 'S', 'Cl', 'Ar', 'K', 'Ca', 'Sc', 'Ti', 'V', 'Cr', 'Mn', 'Fe', 'Co', 'Ni', 'Cu', 'Zn', 'Ga', 'Ge', 'As', 'Se', 'Br', 'Kr', 'Rb', 'Sr', 'Y', 'Zr', 'Nb', 'Mo', 'Tc', 'Ru', 'Rh', 'Pd', 'Ag', 'Cd', 'In', 'Sn', 'Sb', 'Te', 'I', 'Xe', 'Cs', 'Ba', 'La', 'Ce', 'Pr', 'Nd', 'Pm', 'Sm', 'Eu', 'Gd', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Yb', 'Lu', 'Hf', 'Ta', 'W', 'Re', 'Os', 'Ir', 'Pt', 'Au', 'Hg', 'Tl', 'Pb', 'Bi', 'Po', 'At', 'Rn', 'Fr', 'Ra', 'Ac', 'Th', 'Pa', 'U', 'Np', 'Pu', 'Am', 'Cm', 'Bk', 'Cf', 'Es', 'Fm', 'Md', 'No', 'Lr', 'Rf', 'Db', 'Sg', 'Bh', 'Hs', 'Mt', 'Ds', 'Rg', 'Cn', 'Nh', 'Fl', 'Mc', 'Lv', 'Ts', 'Og'] from [-2.99807911e+00 -2.84217094e-14 -1.74119962e+00 -3.84029131e+00
+ -7.47726949e+00 -1.01146426e+01 -7.21807084e+00 -7.66918779e+00
+ -6.35739839e+00  1.33226763e-15 -8.13353641e-01 -1.64969870e+00
+ -4.28086072e+00 -5.66631533e+00 -7.67770100e+00 -4.87683252e+00
+ -2.79712747e+00  1.95399252e-14 -1.33593587e+00 -6.40224763e+00
+ -6.38773911e+00 -9.25498865e+00 -7.35172740e+00 -8.15518310e+00
+ -8.33585756e+00 -6.90756819e+00 -5.16534740e+00 -3.14844405e+00
+ -4.33060208e+00  1.12434082e+00 -3.39439131e+00 -4.77900583e+00
+ -4.70260224e+00 -3.64355571e+00 -2.24668703e+00  3.99680289e-14
+ -2.37368366e+00 -4.28365864e+00 -5.89656597e+00 -9.86814215e+00
+ -1.07745569e+01 -8.25442352e+00 -8.81616746e+00 -7.98084147e+00
+ -4.79971012e+00 -4.80937107e+00 -2.48228184e+00 -1.79916349e+00
+ -1.76880476e+00 -3.88146012e+00 -2.97382738e+00 -3.47905402e+00
+ -3.09148277e+00 -1.42108547e-14  3.02146748e-01 -3.38594059e+00
+ -7.65555100e+00 -7.98371105e+00 -5.49386086e+00 -6.96907095e+00
+ -6.73151666e+00 -8.29038123e+00 -1.80834474e+01 -1.49029269e+01
+ -8.05662718e+00 -5.90049302e+00 -6.96315024e+00 -7.54121892e+00
+ -4.52667006e+00 -5.98904395e+00 -9.19576780e+00 -1.25909439e+01
+ -1.34829661e+01 -1.05863315e+01 -1.16346892e+01 -9.54235643e+00
+ -8.95148970e+00 -7.07011884e+00 -3.26016363e+00  1.27826008e-01
+ -2.43195059e+00 -3.00375131e+00 -3.06984934e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+ -4.80185091e+00 -1.21303671e+01 -1.25348447e+01 -1.36046830e+01
+ -1.03294779e+01 -1.41388696e+01  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00] to [-2.99807911e+00 -2.84217094e-14 -1.74119962e+00 -3.84029131e+00
+ -7.47726949e+00 -1.01146426e+01 -7.21807084e+00 -7.66918779e+00
+ -6.35739839e+00  1.33226763e-15 -8.13353641e-01 -1.64969870e+00
+ -4.28398005e+00 -5.66631533e+00 -7.67770100e+00 -4.87683252e+00
+ -2.79712747e+00  1.95399252e-14 -1.33593587e+00 -6.40224763e+00
+ -6.38773911e+00 -9.26417167e+00 -7.35172740e+00 -8.15518310e+00
+ -8.33585756e+00 -6.90756819e+00 -5.16534740e+00 -3.14844405e+00
+ -4.33060208e+00  1.12434082e+00 -3.39439131e+00 -4.77900583e+00
+ -4.70260224e+00 -3.64355571e+00 -2.24668703e+00  3.99680289e-14
+ -2.37368366e+00 -4.28365864e+00 -5.89656597e+00 -9.82711090e+00
+ -1.07745569e+01 -8.25442352e+00 -8.81616746e+00 -7.98084147e+00
+ -4.79971012e+00 -4.80937107e+00 -2.48228184e+00 -1.79916349e+00
+ -1.76880476e+00 -3.88146012e+00 -2.97382738e+00 -3.47905402e+00
+ -3.09148277e+00 -1.42108547e-14  3.02146748e-01 -3.38594059e+00
+ -7.65555100e+00 -7.98371105e+00 -5.49386086e+00 -6.96907095e+00
+ -6.73151666e+00 -8.29038123e+00 -1.80834474e+01 -1.49029269e+01
+ -8.05662718e+00 -5.90049302e+00 -6.96315024e+00 -7.54121892e+00
+ -4.52667006e+00 -5.98904395e+00 -9.19576780e+00 -1.25909439e+01
+ -1.34829661e+01 -1.05863315e+01 -1.16346892e+01 -9.54235643e+00
+ -8.95148970e+00 -7.07011884e+00 -3.26016363e+00  1.27826008e-01
+ -2.43195059e+00 -3.00375131e+00 -3.06984934e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+ -4.80185091e+00 -1.21303671e+01 -1.25348447e+01 -1.36046830e+01
+ -1.03294779e+01 -1.41388696e+01  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00].
+[2026-12-01 19:17:52,540] DEEPMD INFO    Model Params:  1.125 M   (Trainable: 1.125 M)
+[2026-12-01 19:17:52,557] DEEPMD INFO    Start to train 1000 steps.
+[2026-12-01 19:17:55,388] DEEPMD INFO    Batch       1: trn: mae_e = 9.41e-03, mae_f = 1.35e-01, mae_v = 8.72e-03, rmse = 1.71e+00, lr = 1.00e-05
+[2026-12-01 19:17:55,388] DEEPMD INFO    Batch       1: val: mae_e = 3.75e-03, mae_f = 3.79e-02, mae_v = 1.45e-02, rmse = 9.00e-01
+[2026-12-01 19:17:55,389] DEEPMD INFO    Batch       1: total wall time = 2.83 s
+[2026-12-01 19:18:15,976] DEEPMD INFO    Batch     100: trn: mae_e = 6.96e-03, mae_f = 4.57e-02, mae_v = 1.35e-02, rmse = 1.01e+00, lr = 4.89e-05
+[2026-12-01 19:18:15,977] DEEPMD INFO    Batch     100: val: mae_e = 6.02e-03, mae_f = 5.15e-02, mae_v = 1.15e-02, rmse = 1.04e+00
+[2026-12-01 19:18:15,978] DEEPMD INFO    Batch     100: total wall time = 20.59 s, eta = 0:03:07 at 2026-12-01 19:21
+[2026-12-01 19:18:36,431] DEEPMD INFO    Batch     200: trn: mae_e = 5.21e-03, mae_f = 3.94e-02, mae_v = 1.32e-02, rmse = 9.45e-01, lr = 4.55e-05
+[2026-12-01 19:18:36,432] DEEPMD INFO    Batch     200: val: mae_e = 2.91e-03, mae_f = 6.03e-02, mae_v = 8.46e-03, rmse = 1.12e+00
+[2026-12-01 19:18:36,433] DEEPMD INFO    Batch     200: total wall time = 20.45 s, eta = 0:02:43 at 2026-12-01 19:21
+[2026-12-01 19:18:56,876] DEEPMD INFO    Batch     300: trn: mae_e = 6.90e-03, mae_f = 4.09e-02, mae_v = 1.09e-02, rmse = 9.57e-01, lr = 4.01e-05
+[2026-12-01 19:18:56,877] DEEPMD INFO    Batch     300: val: mae_e = 8.34e-03, mae_f = 3.05e-02, mae_v = 9.29e-03, rmse = 8.57e-01
+[2026-12-01 19:18:56,877] DEEPMD INFO    Batch     300: total wall time = 20.44 s, eta = 0:02:23 at 2026-12-01 19:21
+[2026-12-01 19:19:17,842] DEEPMD INFO    Batch     400: trn: mae_e = 6.07e-03, mae_f = 3.86e-02, mae_v = 1.06e-02, rmse = 9.39e-01, lr = 3.33e-05
+[2026-12-01 19:19:17,843] DEEPMD INFO    Batch     400: val: mae_e = 3.97e-03, mae_f = 7.99e-02, mae_v = 1.12e-02, rmse = 1.25e+00
+[2026-12-01 19:19:17,844] DEEPMD INFO    Batch     400: total wall time = 20.97 s, eta = 0:02:05 at 2026-12-01 19:21
+[2026-12-01 19:19:39,248] DEEPMD INFO    Batch     500: trn: mae_e = 4.99e-03, mae_f = 3.44e-02, mae_v = 1.30e-02, rmse = 8.82e-01, lr = 2.57e-05
+[2026-12-01 19:19:39,249] DEEPMD INFO    Batch     500: val: mae_e = 1.19e-02, mae_f = 4.04e-02, mae_v = 1.06e-02, rmse = 1.02e+00
+[2026-12-01 19:19:39,250] DEEPMD INFO    Batch     500: total wall time = 21.41 s, eta = 0:01:47 at 2026-12-01 19:21
+[2026-12-01 19:19:59,453] DEEPMD INFO    Batch     600: trn: mae_e = 5.55e-03, mae_f = 4.10e-02, mae_v = 1.05e-02, rmse = 9.50e-01, lr = 1.81e-05
+[2026-12-01 19:19:59,454] DEEPMD INFO    Batch     600: val: mae_e = 2.23e-03, mae_f = 4.00e-02, mae_v = 1.19e-02, rmse = 9.15e-01
+[2026-12-01 19:19:59,455] DEEPMD INFO    Batch     600: total wall time = 20.20 s, eta = 0:01:20 at 2026-12-01 19:21
+[2026-12-01 19:20:19,924] DEEPMD INFO    Batch     700: trn: mae_e = 3.10e-03, mae_f = 3.75e-02, mae_v = 9.71e-03, rmse = 8.80e-01, lr = 1.12e-05
+[2026-12-01 19:20:19,925] DEEPMD INFO    Batch     700: val: mae_e = 2.67e-03, mae_f = 6.51e-02, mae_v = 1.09e-02, rmse = 1.11e+00
+[2026-12-01 19:20:19,925] DEEPMD INFO    Batch     700: total wall time = 20.47 s, eta = 0:01:01 at 2026-12-01 19:21
+[2026-12-01 19:20:40,357] DEEPMD INFO    Batch     800: trn: mae_e = 2.35e-03, mae_f = 3.90e-02, mae_v = 9.50e-03, rmse = 8.86e-01, lr = 5.75e-06
+[2026-12-01 19:20:40,358] DEEPMD INFO    Batch     800: val: mae_e = 4.66e-03, mae_f = 4.52e-02, mae_v = 1.23e-02, rmse = 9.67e-01
+[2026-12-01 19:20:40,359] DEEPMD INFO    Batch     800: total wall time = 20.43 s, eta = 0:00:40 at 2026-12-01 19:21
+[2026-12-01 19:21:00,735] DEEPMD INFO    Batch     900: trn: mae_e = 2.05e-03, mae_f = 3.77e-02, mae_v = 9.19e-03, rmse = 8.67e-01, lr = 2.23e-06
+[2026-12-01 19:21:00,735] DEEPMD INFO    Batch     900: val: mae_e = 2.97e-03, mae_f = 6.14e-02, mae_v = 1.13e-02, rmse = 1.09e+00
+[2026-12-01 19:21:00,736] DEEPMD INFO    Batch     900: total wall time = 20.38 s, eta = 0:00:20 at 2026-12-01 19:21
+[2026-12-01 19:21:21,017] DEEPMD INFO    Batch    1000: trn: mae_e = 1.45e-03, mae_f = 3.50e-02, mae_v = 9.91e-03, rmse = 8.27e-01, lr = 1.00e-06
+[2026-12-01 19:21:21,018] DEEPMD INFO    Batch    1000: val: mae_e = 3.56e-03, mae_f = 5.82e-02, mae_v = 9.39e-03, rmse = 1.08e+00
+[2026-12-01 19:21:21,018] DEEPMD INFO    Batch    1000: total wall time = 20.28 s, eta = 0:00:00 at 2026-12-01 19:21
+[2026-12-01 19:21:21,106] DEEPMD INFO    Saved model to checkpoints/model.ckpt-1000.pt
+[2026-12-01 19:21:21,112] DEEPMD INFO    average training time: 0.2056 s/batch (100 batches excluded)
+[2026-12-01 19:21:21,112] DEEPMD INFO    Trained model has been saved to: model.ckpt

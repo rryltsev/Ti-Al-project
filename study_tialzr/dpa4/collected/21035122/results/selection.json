@@ -1,0 +1,19 @@
+{
+  "criterion": "Direct Ti-Al-Zr validation force component RMSE in eV/A. First equal mean of squared errors per configuration within a group, then equal mean over groups, then square root. Tie retains original model.",
+  "validation_groups": [
+    "gamma_TiAl|prototype|complexes",
+    "gamma_TiAl|prototype|substitution",
+    "gamma_TiAl|sqs|complexes",
+    "gamma_TiAl|sqs|interstitial",
+    "gamma_TiAl|sqs|substitution"
+  ],
+  "scores": {
+    "pretrained": 0.07982678758076854,
+    "finetuned": 0.07041098401973488
+  },
+  "selected": "finetuned",
+  "candidate_sha256": {
+    "pretrained": "8ce4b9a8d4bb9e406965b8fdcaed915f8ec963e0716f8319bdcda628335e3ce1",
+    "finetuned": "8fb9da11a53ea13925777e67a33097756609a5f6b651734b6637cadf9c888d1d"
+  }
+}

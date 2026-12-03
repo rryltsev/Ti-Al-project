@@ -1,0 +1,179 @@
+{
+  "account": "u3129",
+  "host": "umt.imm.uran.ru",
+  "verified_at": "2026-12-03T08:16:23.727216+05:00",
+  "artifacts": {
+    "GRACE_pretrained_native": {
+      "path": "/misc/home6/u3129/CoCrNi/models/official_20261104/checkpoint/GRACE-2L-OMAT-large-ft-AM",
+      "files": {
+        "checkpoint.data-00000-of-00001": {
+          "bytes": 105590673,
+          "sha256": "5f5f45e805375493fe2490ec11a4cb1ad166275325931a7aaa86be9aafbfc0e1"
+        },
+        "checkpoint.index": {
+          "bytes": 3452,
+          "sha256": "0deeecbc6570e3b54711db63850ffe28ba5a5e2dbd2bce84ce55b1b594e1facc"
+        },
+        "gmm_artifacts.npz": {
+          "bytes": 104200650,
+          "sha256": "51a46244a2d579bd7e3fc5ceeb58f2a0d6e44d8a9e92d52505527ec793e34ee8"
+        },
+        "model.yaml": {
+          "bytes": 15015,
+          "sha256": "f44c8c95d4c6b16ae3ca7885473dd6adc22dc4722b354a76ceb5e3291a41ca38"
+        }
+      }
+    },
+    "GRACE_pretrained_savedmodel": {
+      "path": "/misc/home6/u3129/CoCrNi/models/official_20261104/model/GRACE-2L-OMAT-large-ft-AM",
+      "files": {
+        "fingerprint.pb": {
+          "bytes": 78,
+          "sha256": "11b68a98f7fdab1bab150bbc959dbf7f7ee2c58c4cf307d75480b704e2881a0d"
+        },
+        "metadata.json": {
+          "bytes": 1615,
+          "sha256": "046e55e6cd9be24a5812da53b4604f0d323d5ea9b964ed38f49404c993dbe902"
+        },
+        "metadata.yaml": {
+          "bytes": 612,
+          "sha256": "16a37aa9065ec44fae1bd7bb5047fb39eeef2cbacecc7435575299e8ea3a6807"
+        },
+        "saved_model.pb": {
+          "bytes": 11624641,
+          "sha256": "bd7dbc1abfaeb13207b08c9ee48e8c13142e7510a9e98377c6a56a6a182b9846"
+        },
+        "variables/variables.data-00000-of-00001": {
+          "bytes": 154875350,
+          "sha256": "d306edde04df43324400635c33dceba823fdbc4b213bd110138296ab30f25dbb"
+        },
+        "variables/variables.index": {
+          "bytes": 3236,
+          "sha256": "c18cff683bf2da836dd0f93cbc55f72f44de957e63026baa423bad46ec592fb1"
+        }
+      }
+    },
+    "GRACE_finetuned_native": {
+      "path": "/misc/home1/u3129/tialzr-20261201/grace/models/ridge100",
+      "files": {
+        "checkpoint.data-00000-of-00001": {
+          "bytes": 105590500,
+          "sha256": "b4f49f471d28291ad1ac86506eee2695c1ae82bd265dadb8acc0c8025357af4d"
+        },
+        "checkpoint.index": {
+          "bytes": 3174,
+          "sha256": "f4d68d7b4bcbab3bdcaebeba6f39f7c90c18e6b6db56135e5359f86bc3c99880"
+        }
+      },
+      "configuration": "/misc/home6/u3129/CoCrNi/models/official_20261104/checkpoint/GRACE-2L-OMAT-large-ft-AM/model.yaml",
+      "configuration_bundle_member": "checkpoint/model.yaml",
+      "optimizer_state": "The ridge100 head was fitted by a closed-form linear solve. Its continuation starts from the native weights. The separately tested Adam encoder was a different candidate.",
+      "training_procedure": "study_tialzr/grace/fit_head.py",
+      "training_record": "study_tialzr/grace/results/training.json"
+    },
+    "GRACE_finetuned_savedmodel": {
+      "path": "/misc/home1/u3129/tialzr-20261201/grace/deployment/GRACE-2L-OMAT-large-ft-AM-TiAlZr-ridge100",
+      "files": {
+        "fingerprint.pb": {
+          "bytes": 97,
+          "sha256": "15686b33095433eeb5864f9f1acbecd508e29c03dd6fe6da35ad85c7cb311899"
+        },
+        "metadata.json": {
+          "bytes": 1285,
+          "sha256": "87befee53206847b37bd4d092a3d0deb1ce9d3fd5e8f8d46972cd7356c89ae67"
+        },
+        "metadata.yaml": {
+          "bytes": 461,
+          "sha256": "4f5f4d3adf228da543fd58ea0a63441258526d3cf3d0c65e57fd844c1bd10336"
+        },
+        "saved_model.pb": {
+          "bytes": 2692814,
+          "sha256": "4204dfa2bb5faf32bfd8a66af6994b6089dbf5dd036b2f815e1a696b0c95040b"
+        },
+        "variables/variables.data-00000-of-00001": {
+          "bytes": 105600867,
+          "sha256": "2664c23d5864d3079fee36985079299af71066cf5d779ca23a2c4b7c11089094"
+        },
+        "variables/variables.index": {
+          "bytes": 2908,
+          "sha256": "065f63e93d42c0d9f5a26841a790ec55507df33bc13c9a612d22e4344b605a2c"
+        }
+      },
+      "acceptance_record": "study_tialzr/grace/results/deployment/verification.json"
+    },
+    "GRACE_finetuned_bundle": {
+      "path": "/misc/home1/u3129/tialzr-20261201/grace/deployment/Ti-Al-Zr-GRACE-finetuned.tar.gz",
+      "bytes": 196961513,
+      "sha256": "25346b277864e561e3d984797989a4c629e127dbc0b7da5bbbfb1f001f8238e8",
+      "repository_local_destination": "study_tialzr/grace/results/deployment/Ti-Al-Zr-GRACE-finetuned.tar.gz",
+      "file_name": "Ti-Al-Zr-GRACE-finetuned.tar.gz",
+      "contains": [
+        "checkpoint/checkpoint.index",
+        "checkpoint/checkpoint.data-00000-of-00001",
+        "checkpoint/model.yaml",
+        "saved_model/",
+        "verification.json",
+        "validation_selection.json"
+      ]
+    },
+    "DPA4_pretrained_native": {
+      "path": "/misc/home6/u3129/tial-testsets/pretrained-neo-20261022-01/DPA4-Neo-OMat24-v20260805.pt",
+      "bytes": 4583819,
+      "sha256": "fd7f34ae28f921201e4a0328ddf56179892752084f8363e7796038201471c989"
+    },
+    "DPA4_pretrained_triton2": {
+      "path": "/misc/home6/u3129/mlip-research/runs/inference-neo-triton2-20261112-01/exports/dpa4-neo-pt2-triton2.pt2",
+      "bytes": 26363069,
+      "sha256": "8ce4b9a8d4bb9e406965b8fdcaed915f8ec963e0716f8319bdcda628335e3ce1",
+      "acceptance_record": "study_tialzr/dpa4/collected/21035122/results/pretrained-acceptance.json"
+    },
+    "DPA4_finetuned_native": {
+      "path": "/misc/home6/u3129/tialzr-study/dpa4-neo-20261201-01/execution-21035122/adapted.pt",
+      "bytes": 4580243,
+      "sha256": "6f39ef8ea732dcb02b0ce265078a7b177c7dafca2eeb72bfe1467aadc5c3112e",
+      "repository_path": "study_tialzr/dpa4/collected/21035122/adapted.pt"
+    },
+    "DPA4_finetuned_triton2": {
+      "path": "/misc/home6/u3129/tialzr-study/dpa4-neo-20261201-01/execution-21035122/adapted.pt2",
+      "bytes": 26417472,
+      "sha256": "8fb9da11a53ea13925777e67a33097756609a5f6b651734b6637cadf9c888d1d",
+      "repository_path": "study_tialzr/dpa4/collected/21035122/adapted.pt2",
+      "acceptance_record": "study_tialzr/dpa4/collected/21035122/results/finetuned-acceptance.json"
+    },
+    "DPA4_finetuned_optimizer": {
+      "path": "/misc/home6/u3129/tialzr-study/dpa4-neo-20261201-01/execution-21035122/checkpoints/model.ckpt-1000.pt",
+      "bytes": 9147099,
+      "sha256": "f9c48b940753e5efa5804bc2cab7d18f94cdc336217e04b608cb6fc7069c0f71",
+      "repository_path": "study_tialzr/dpa4/collected/21035122/checkpoints/model.ckpt-1000.pt",
+      "resume_step": 1000,
+      "model_branch": "Default",
+      "contains": "Native model and optimizer state including parameter groups, exp_avg and exp_avg_sq"
+    },
+    "DPA4_training_config": {
+      "path": "/misc/home6/u3129/tialzr-study/dpa4-neo-20261201-01/execution-21035122/input.json",
+      "bytes": 11397,
+      "sha256": "746782d34f5a762cc8319ed3320fea6e852642e13b0b5300d1b21066a5ada7a6",
+      "repository_path": "study_tialzr/dpa4/collected/21035122/input.json",
+      "data_setup": "study_tialzr/dpa4/prepare.py"
+    }
+  },
+  "usage": {
+    "artifacts": "Paths refer to files on UMT, shared across login clients. Copy using the SSH profile for u3129 and compare each downloaded SHA-256. Repository paths are relative to the checkout root.",
+    "GRACE_models": "The approved finetuned bundle yields a TensorPotential checkpoint prefix checkpoint/checkpoint with its architecture checkpoint/model.yaml, plus saved_model/ for ASE. The pretrained native and SavedModel directories above are the original paired baseline.",
+    "GRACE_prediction_from_checkout_on_UMT": [
+      "Run inside a CPU or GPU allocation on UMT with the repository as current directory and with the baseline paths above mounted.",
+      "source study_tialzr/grace/env.sh",
+      "python study_tialzr/grace/evaluate.py study_tialzr/data/test.extxyz pretrained-test.jsonl.gz",
+      "python study_tialzr/grace/evaluate.py study_tialzr/data/test.extxyz finetuned-test.jsonl.gz --checkpoint /misc/home1/u3129/tialzr-20261201/grace/models/ridge100/checkpoint"
+    ],
+    "GRACE_ase_savedmodel": "In a compatible TensorPotential environment, use TPCalculator(saved_model_directory, enable_uq_if_available=False). The model-specific SavedModel directory contains saved_model.pb and variables/.",
+    "DPA4_evaluation_from_checkout_on_UMT": [
+      "Use a single A100 allocation in the environment specified in study_tialzr/dpa4/job.sbatch. Make a writable output path for each run.",
+      "export DP_TRITON_INFER=2 DP_TF32_INFER=0 DP_AMP_INFER=0 DP_COMPILE_INFER=0",
+      "python study_tialzr/dpa4/evaluate.py predictions /misc/home6/u3129/mlip-research/runs/inference-neo-triton2-20261112-01/exports/dpa4-neo-pt2-triton2.pt2 study_tialzr/data/test.extxyz pretrained-test.jsonl --acceptance study_tialzr/dpa4/collected/21035122/results/pretrained-acceptance.json",
+      "python study_tialzr/dpa4/evaluate.py predictions study_tialzr/dpa4/collected/21035122/adapted.pt2 study_tialzr/data/test.extxyz finetuned-test.jsonl --acceptance study_tialzr/dpa4/collected/21035122/results/finetuned-acceptance.json"
+    ],
+    "DPA4_training": "Use adapted.pt for a model-only fine-tune. Resume the original optimizer from checkpoints/model.ckpt-1000.pt and input.json. Both retain the Default branch. Recreate the same DeepMD data-system layout with prepare.py. Use the validated frozen .pt2 for repeated inference.",
+    "original_results": "Fixed-split predictions and metrics are archived in study_tialzr/grace/results/, study_tialzr/dpa4/collected/ and study_tialzr/analysis/."
+  }
+}

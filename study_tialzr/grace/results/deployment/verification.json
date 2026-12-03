@@ -1,0 +1,39 @@
+{
+  "source_checkpoint": "ridge100",
+  "checkpoint_hashes": {
+    "checkpoint.index": "f4d68d7b4bcbab3bdcaebeba6f39f7c90c18e6b6db56135e5359f86bc3c99880",
+    "checkpoint.data-00000-of-00001": "b4f49f471d28291ad1ac86506eee2695c1ae82bd265dadb8acc0c8025357af4d"
+  },
+  "validation_predictions": [
+    {
+      "config_id": "basic/gamma_Ti0.5Al0.5@f2fed6eea06fd2a5",
+      "E_eV_atom": 1.10626220703125e-07,
+      "Fmax_eV_A": 5.045408322476054e-07,
+      "stress_max_eV_A3": 3.310909360429914e-08
+    },
+    {
+      "config_id": "defect/gamma_TiAl_prototype_complexes_complexes_53@9ca87fca297490c2",
+      "E_eV_atom": 1.0695412894275701e-07,
+      "Fmax_eV_A": 6.036094329759344e-07,
+      "stress_max_eV_A3": 1.764350004767809e-08
+    }
+  ],
+  "tolerances_E_F_S": [
+    5e-05,
+    0.0005,
+    2e-05
+  ],
+  "savedmodel_files": {
+    "fingerprint.pb": "15686b33095433eeb5864f9f1acbecd508e29c03dd6fe6da35ad85c7cb311899",
+    "metadata.json": "87befee53206847b37bd4d092a3d0deb1ce9d3fd5e8f8d46972cd7356c89ae67",
+    "metadata.yaml": "4f5f4d3adf228da543fd58ea0a63441258526d3cf3d0c65e57fd844c1bd10336",
+    "saved_model.pb": "4204dfa2bb5faf32bfd8a66af6994b6089dbf5dd036b2f815e1a696b0c95040b",
+    "variables/variables.data-00000-of-00001": "2664c23d5864d3079fee36985079299af71066cf5d779ca23a2c4b7c11089094",
+    "variables/variables.index": "065f63e93d42c0d9f5a26841a790ec55507df33bc13c9a612d22e4344b605a2c"
+  },
+  "umtp_path": "/misc/home1/u3129/tialzr-20261201/grace/deployment/GRACE-2L-OMAT-large-ft-AM-TiAlZr-ridge100",
+  "job": "21035478",
+  "status": "accepted",
+  "bundle_sha256": "25346b277864e561e3d984797989a4c629e127dbc0b7da5bbbfb1f001f8238e8",
+  "bundle_bytes": 196961513
+}
