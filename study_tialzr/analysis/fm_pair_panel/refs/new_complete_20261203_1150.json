@@ -1,0 +1,173 @@
+{
+  "utc": "2026-12-03T06:52:43.582317+00:00",
+  "frames": 4,
+  "extxyz_sha256": "68486267df3512a3b09a85cac00551c657383100e61b447f29d2a9469162d795",
+  "source": "u2626",
+  "candidates": [
+    {
+      "directory": "defect/beta_Ti_sqs_interstitial_base_1141",
+      "status": "DONE",
+      "job_id": "21013158",
+      "accounting": [
+        "21013158|COMPLETED|0:0",
+        "21013158.batch|COMPLETED|0:0",
+        "21013158.extern|COMPLETED|0:0",
+        "21013158.0|COMPLETED|0:0"
+      ],
+      "source_sha256": {
+        "POSCAR": "c19718c3ab9621feb48bc70a69acdaa4bf70fca2ada443db8fb33bf82385972c",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "KPOINTS": "de0c8c949a12e8aefe03b58bbcaaf83257e8364847ce8e1464db6821a21e09f7",
+        "INCAR": "3e582e2b236945d78bdbcd23569146419d2c334db1e2a4e4112bc6e9ddbf8b7a",
+        "OSZICAR": "44dc04bfa46bba72883031338a1e2b48f12f7e3edf9a28306c84a7fbc7f2ba89",
+        "vasprun.xml": "39ae19f881e1ee819e02922aafbf5cec02d47b37b02ff0fc090b96a1bafe26e3",
+        "OUTCAR": "c0aae8179c028d70a71f59fee582773521bbf1e5e2d18f84238c24449b5afe9c",
+        "vaspout.h5": "a14d55ec9050cfa4334c0bf68d61c53778af24303126fbee6b7e6bc188f0a738"
+      },
+      "last_scf": [
+        "RMM:",
+        "200",
+        "-0.892360329356E+03",
+        "0.25863E+00",
+        "0.25279E+00",
+        "10869",
+        "0.114E+00"
+      ],
+      "geometry_sha256": "bbe00ba00b14806df4539028ee54f48167a3cc9f2273aa7497e305002885eb67",
+      "qualified": false,
+      "reason": "AssertionError('SCF failed EDIFF')"
+    },
+    {
+      "directory": "liquid/Ti14Al5Si_equilibrium_1833",
+      "status": "DONE",
+      "job_id": "21027215",
+      "accounting": [
+        "21027215|COMPLETED|0:0",
+        "21027215.batch|COMPLETED|0:0",
+        "21027215.extern|COMPLETED|0:0",
+        "21027215.0|COMPLETED|0:0"
+      ],
+      "source_sha256": {
+        "POSCAR": "702432b7c5725d22742375d1afe0c4bdfb564c27916ba579a0e30272884f0f7a",
+        "POTCAR": "b20f8bb45e7ec9bf73fe736a7db3e5ddc4ce42a6bc5444f4bb042403747f5588",
+        "KPOINTS": "d0563aaf0f2111382f03a5aa6bb8ff567cf6b41756dd5c7e2083f904c7e157b3",
+        "INCAR": "899ea42ace1ac078d0c7bd5cb38aa480ada16a00b72063862add8f2a559ecdae",
+        "OSZICAR": "f6d2c1d3007e0a35cd0b473679e9b2bd827506b3c525e2ea843f4567947fd9e2",
+        "vasprun.xml": "5f3cd58d273a6d576f63eed8ab95278b98e580ec5c113e74bb4668b785d0e3bf",
+        "OUTCAR": "8b9cb5a7485aa87d825a65a2e954a4754771574f61a60e855c8fbb18893c87c2",
+        "vaspout.h5": "915bc1f14aa212666ed28236bacd9593645af9ca92be8a1bdfc9050c1591d4c2"
+      },
+      "last_scf": [
+        "RMM:",
+        "35",
+        "-0.130686382204E+04",
+        "0.36278E-06",
+        "-0.51192E-06",
+        "11084",
+        "0.223E-03"
+      ],
+      "geometry_sha256": "993e98e7ab1833825c0053e1b8f31a8fc6f28346e85298077432ed536791bed6",
+      "qualified": true,
+      "new_unique": true
+    },
+    {
+      "directory": "liquid/Ti14Al5Si_equilibrium_1860",
+      "status": "DONE",
+      "job_id": "21027216",
+      "accounting": [
+        "21027216|COMPLETED|0:0",
+        "21027216.batch|COMPLETED|0:0",
+        "21027216.extern|COMPLETED|0:0",
+        "21027216.0|COMPLETED|0:0"
+      ],
+      "source_sha256": {
+        "POSCAR": "a5c894f2bf3703bc5e57c69b7badf93fe1473bb9d81deeea22171e70d5a5931b",
+        "POTCAR": "b20f8bb45e7ec9bf73fe736a7db3e5ddc4ce42a6bc5444f4bb042403747f5588",
+        "KPOINTS": "5b496172b9727ab8e63646be2075aac9d669b00c7222758e2812700f4c8213b6",
+        "INCAR": "899ea42ace1ac078d0c7bd5cb38aa480ada16a00b72063862add8f2a559ecdae",
+        "OSZICAR": "e7f29039fff1024d6f8230c3f8ecdffbe2b9a79c17544b4be2ac8ae85ceed775",
+        "vasprun.xml": "5de932766382d0189fd8d7a582b338547a08b0fb4a09bc26693e15f24de09cbf",
+        "OUTCAR": "d5a12ee683b0912f66c1484aa859a622c63a765cda1270b24f15ef3b6efc84c3",
+        "vaspout.h5": "4516ce2f0f0b02ecf6648bdfacf518f6c94dbc1913224ea2ef6382e876b2636d"
+      },
+      "last_scf": [
+        "RMM:",
+        "35",
+        "-0.129721736304E+04",
+        "0.48082E-06",
+        "-0.70598E-06",
+        "12083",
+        "0.249E-03"
+      ],
+      "geometry_sha256": "dc51303398d4841ceed58520ffb3a924607ac5ca0abd4398e8d609ea91d08093",
+      "qualified": true,
+      "new_unique": true
+    },
+    {
+      "directory": "liquid/Ti14Al5Si_equilibrium_1866",
+      "status": "DONE",
+      "job_id": "21034558",
+      "accounting": [
+        "21034558|COMPLETED|0:0",
+        "21034558.batch|COMPLETED|0:0",
+        "21034558.extern|COMPLETED|0:0",
+        "21034558.0|COMPLETED|0:0"
+      ],
+      "source_sha256": {
+        "POSCAR": "a4862aaba0274d77b6a11bb48630f71acc5a35d7031c8a89eaca06642a397541",
+        "POTCAR": "b20f8bb45e7ec9bf73fe736a7db3e5ddc4ce42a6bc5444f4bb042403747f5588",
+        "KPOINTS": "e5dea9d66f8c9b98dee4c14f4ad8e9e1db44c7fdc05c29522aa1450cad23b05b",
+        "INCAR": "899ea42ace1ac078d0c7bd5cb38aa480ada16a00b72063862add8f2a559ecdae",
+        "OSZICAR": "b112132995c326892f6d3583ac4eae6244be36cb2e705e0e5ddb315106cf58dd",
+        "vasprun.xml": "ddfe0fff8d2d5cbfe8e7694b4d942eb1152e37223f82e662506969944783228a",
+        "OUTCAR": "5f9e80f6da26fd5bb3d9cfcead1f46bc37ba1078514182e69c6bbfdf30170a28",
+        "vaspout.h5": "15e85db48bc16f16863cb937125319d3cfd5b8bf965a94eed217baf13c8ed8a0"
+      },
+      "last_scf": [
+        "RMM:",
+        "35",
+        "-0.130988893431E+04",
+        "0.44092E-06",
+        "-0.43776E-06",
+        "10720",
+        "0.196E-03"
+      ],
+      "geometry_sha256": "4d2abb44ce050a9e8145ab9c6e5a3915cd83cc3bb8384215aec8396d2a338a53",
+      "qualified": true,
+      "new_unique": true
+    },
+    {
+      "directory": "liquid/Ti14Al5Si_equilibrium_2540",
+      "status": "DONE",
+      "job_id": "21035136",
+      "accounting": [
+        "21035136|COMPLETED|0:0",
+        "21035136.batch|COMPLETED|0:0",
+        "21035136.extern|COMPLETED|0:0",
+        "21035136.0|COMPLETED|0:0"
+      ],
+      "source_sha256": {
+        "POSCAR": "5cf9a144a1f65f1667ec590509064a62d73abd41627a98a222a920179d9405ed",
+        "POTCAR": "b20f8bb45e7ec9bf73fe736a7db3e5ddc4ce42a6bc5444f4bb042403747f5588",
+        "KPOINTS": "f093b7864cde46a7c3124d0c41786566acc6c7877bf952829e76f653aec9eea7",
+        "INCAR": "899ea42ace1ac078d0c7bd5cb38aa480ada16a00b72063862add8f2a559ecdae",
+        "OSZICAR": "f3b727afba01ac4c823c75c524a94b05c660f3e816310f090b50128307ab6992",
+        "vasprun.xml": "14547e57b9082da3894dc025bac3e9f0aa3e0d66df17673073911480bfc41448",
+        "OUTCAR": "67a6a22ecdd192726254543d29df1ac61b9c86cc75e3c3afcd8581e702bd3d8b",
+        "vaspout.h5": "415bcd578d1d14c492f2cc8902740a7bc699b7f68abe2801a89d03d7d7c47265"
+      },
+      "last_scf": [
+        "RMM:",
+        "36",
+        "-0.127782183154E+04",
+        "0.17253E-06",
+        "-0.58064E-06",
+        "11108",
+        "0.206E-03"
+      ],
+      "geometry_sha256": "8c1ca1beaf41147be404896780396a3afb565f14ebc808e29b4164d142dc44a1",
+      "qualified": true,
+      "new_unique": true
+    }
+  ]
+}

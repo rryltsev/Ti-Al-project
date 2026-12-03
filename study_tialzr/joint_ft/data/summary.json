@@ -1,0 +1,101 @@
+{
+  "decisions": {
+    "kept": 287,
+    "near_duplicate": 197,
+    "october_quality_PARTIAL": 344,
+    "same_geometry": 13
+  },
+  "file_sha256": {
+    "manifest.csv": "5cc0079e60554b962dc3471b2ce4bbd7e700b2513486106088e64abfbb975312",
+    "test.extxyz": "88be10f2aeb3cf81c592dfa1f36280e0ea9871c38255e80c8bc9a7ea12a3a7a4",
+    "train.extxyz": "b22d8e527fe260bba28e59d12a199e1192770fb4677aa1a30f67024607d3bb0a",
+    "validation.extxyz": "38051209f11b4d540764eeb65b40f9274f579c113e618e97020279d8136fd588"
+  },
+  "groups_per_split": {
+    "test": 24,
+    "train": 25,
+    "validation": 11
+  },
+  "input_source": {
+    "december": 96,
+    "october": 745
+  },
+  "n_input": 841,
+  "n_kept": 287,
+  "near_limits": {
+    "F_component_RMSE_eV_A": 0.05,
+    "F_max_vector_eV_A": 0.25,
+    "max_A": 0.1,
+    "max_abs_principal_log_strain": 0.002,
+    "rms_A": 0.035
+  },
+  "removed_december_december": {
+    "abs_energy_difference_meV_atom": {
+      "config_id": "dec/defect/fcc_Al_sqs_substitution_0.02_4541@f6883d6ba78f8330",
+      "max": 0.8125521839651305,
+      "median": 0.33654364637968515,
+      "representative": "dec/defect/fcc_Al_sqs_substitution_0.02_4541@eb12a79803663764"
+    },
+    "frames": 40,
+    "max_stress_difference_GPa": {
+      "config_id": "dec/defect/gamma_TiAl_sqs_substitution_base_3104@f34dbcd368f31970",
+      "max": 0.08648413950790722,
+      "median": 0.022731070866656808,
+      "representative": "dec/defect/gamma_TiAl_sqs_substitution_base_3104@53d6a229b32eda0c"
+    }
+  },
+  "source_sha256": {
+    "audit/status_2026-12-01/structures.csv": "39903fe1758263b278740ec0c2aaa78b1590b8d3e76e7ad97dc459c132f76f31",
+    "study_tialzr/analysis/fm_pair_panel/refs/legacy_fast_202610/dft_analysis_step2.csv": "4b362020e15fff599dd7e16c3d2377d1a6568957b746d6813f06183ac22f9a6c",
+    "study_tialzr/analysis/fm_pair_panel/refs/legacy_fast_202610/fast_dataset_log.extxyz.gz": "93f852d9cdcfc7e8da18345945813229ccd3be536d0de3f7ef67eec9fe442820",
+    "study_tialzr/data/membership.csv": "fd9b4665c80add23e3c9bebd541bd6a8ab0c3c9a784833887db11030a854413c",
+    "study_tialzr/data/stage_all.extxyz.gz": "b96469e400d621261b4559ce8ae1008db52b8ed6fff4d7b48981fbcdd79e8072",
+    "study_tialzr/joint_ft/source_audit/accepted_sqs/holdout.extxyz": "7ec964766c1f2cf1d78dd52205bc766b3f0e4f8b95e06677cb4465503d85dada"
+  },
+  "split_sources": {
+    "test": {
+      "december": 7,
+      "october": 80
+    },
+    "train": {
+      "december": 30,
+      "october": 119
+    },
+    "validation": {
+      "december": 19,
+      "october": 32
+    }
+  },
+  "splits": {
+    "test": {
+      "defect": 15,
+      "liquid": 16,
+      "sqs_md": 14,
+      "sqs_mod": 37,
+      "strain": 5
+    },
+    "train": {
+      "defect": 36,
+      "liquid": 31,
+      "sqs_md": 11,
+      "sqs_mod": 67,
+      "strain": 4
+    },
+    "validation": {
+      "defect": 23,
+      "liquid": 16,
+      "sqs_md": 4,
+      "sqs_mod": 8
+    }
+  },
+  "v1_test_panel": {
+    "missing_ids": [
+      "oct/sqs_mod/beta_Ti_Al31Ti87Zr10/7@07f9376bfd5a161a",
+      "oct/sqs_mod/beta_Ti_Al8Ti110Zr10/38@836d7fd30d722c33",
+      "oct/strain/alpha_Ti_sqs_normal_-0.005_1302/7@873422a88b645c5b"
+    ],
+    "retained": 70,
+    "total": 73
+  },
+  "version": "joint-ternary-v2-force-aware"
+}

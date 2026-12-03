@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "model": "/misc/home6/u2626/tial-fm-panel-20261203-air-01/job-21040084/air-t2.pt2",
+  "model_sha256": "c4f53a2c37923c96d4f19c6aa965b220c6aeb1776ee649a47d5aff6a71a4f42a",
+  "source": "/misc/home4/u2626/scratch2_store/ml_models/deepmd/dpa4/models/DPA4-Air-OMat24-v20260805.pt",
+  "source_sha256": "7ac5fb696fc057229ceebc33f31f7a96b2f3616ac5b63a512acd1848f2d41a09",
+  "limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  },
+  "rows": [
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 5.143487595344393e-07,
+        "force_max_eV_per_A": 3.0456158757186103e-06,
+        "stress_max_eV_per_A3": 9.806165105971654e-08
+      }
+    },
+    {
+      "id": "oct/strain/alpha_Ti_sqs_random_0.01_916/0@bc42962b3b887be9",
+      "errors": {
+        "energy_eV_per_atom": 1.675216481089592e-07,
+        "force_max_eV_per_A": 2.63131792621607e-06,
+        "stress_max_eV_per_A3": 6.896906671813308e-08
+      }
+    },
+    {
+      "id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a",
+      "errors": {
+        "energy_eV_per_atom": 6.761115330916185e-07,
+        "force_max_eV_per_A": 1.0537169339741581e-05,
+        "stress_max_eV_per_A3": 2.7769223876622506e-07
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 5.427023579171772e-07,
+        "force_max_eV_per_A": 3.067528122957519e-06,
+        "stress_max_eV_per_A3": 9.611947492105255e-08
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 5.401670909085018e-07,
+        "force_max_eV_per_A": 3.0648447812975377e-06,
+        "stress_max_eV_per_A3": 9.805742202245726e-08
+      }
+    }
+  ],
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "versions": {
+    "torch": "2.11.0",
+    "deepmd-kit": "3.2.0",
+    "ase": "3.29.0"
+  },
+  "freeze_triton_level": 2,
+  "job": "21040209"
+}

@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "model": "/misc/home6/u2626/tialzr-air-lora-validation500-20261203-02/job-21040346/lora16/adapted.pt2",
+  "model_sha256": "b8c48e4db10304b91d6bdd360ffaf8ce95b490d39c4868edf4623b312fd70cc0",
+  "source": "/misc/home6/u2626/tialzr-joint-v2-lora16-air-verify-500-20261203-01/job-21040254/restart-merged.pt",
+  "source_sha256": "ec933c824d87d2e85a525d3ee7bb74d9c0fe8cf8da71334cc18b17947f784c78",
+  "limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  },
+  "rows": [
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 3.6564758845416793e-07,
+        "force_max_eV_per_A": 2.870659176146262e-06,
+        "stress_max_eV_per_A3": 6.628550449847004e-08
+      }
+    },
+    {
+      "id": "oct/strain/alpha_Ti_sqs_random_0.01_916/0@bc42962b3b887be9",
+      "errors": {
+        "energy_eV_per_atom": 2.4313339963555336e-07,
+        "force_max_eV_per_A": 2.728615982050542e-06,
+        "stress_max_eV_per_A3": 6.084221291884073e-08
+      }
+    },
+    {
+      "id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a",
+      "errors": {
+        "energy_eV_per_atom": 6.465384593376747e-07,
+        "force_max_eV_per_A": 2.4377530197128294e-05,
+        "stress_max_eV_per_A3": 2.42290062395234e-07
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 3.9513946998365805e-07,
+        "force_max_eV_per_A": 2.879239410225054e-06,
+        "stress_max_eV_per_A3": 6.47507510456724e-08
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 4.294949249583624e-07,
+        "force_max_eV_per_A": 2.6013657915546773e-06,
+        "stress_max_eV_per_A3": 6.088216820618331e-08
+      }
+    }
+  ],
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "versions": {
+    "torch": "2.11.0",
+    "deepmd-kit": "3.2.0",
+    "ase": "3.29.0"
+  },
+  "freeze_triton_level": 2,
+  "job": "21040346"
+}

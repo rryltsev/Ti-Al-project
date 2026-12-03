@@ -1,0 +1,54 @@
+/misc/home6/u2626/tial-fm-panel-20261203-air-01/job-21040084/air-t2.pt2: OK
+/misc/home6/u2626/ml_models/deepmd/dpa4/models/DPA4-Air-OMat24-v20260805.pt: OK
+/misc/home6/u2626/ml_models/deepmd/dpa4/configs/DPA4-Air-OMat24-v20260805.json: OK
+2026-12-03T17:16:48+05:00 validating 500
+Traceback (most recent call last):
+  File "/misc/home6/u2626/tialzr-v2-5000-air-20261203-02/evaluate.py", line 119, in <module>
+    check(args)
+    ~~~~~^^^^^^
+  File "/misc/home6/u2626/tialzr-v2-5000-air-20261203-02/evaluate.py", line 67, in check
+    exported = DP(model=str(args.model.resolve()))
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/calculator.py", line 98, in __init__
+    self.dp = DeepPot(
+              ~~~~~~~^
+        str(Path(model).resolve()),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        nlist_backend=nlist_backend,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/infer/deep_eval.py", line 590, in __init__
+    self.deep_eval = DeepEvalBackend(
+                     ~~~~~~~~~~~~~~~^
+        model_file,
+        ^^^^^^^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/pt_expt/infer/deep_eval.py", line 226, in __init__
+    self._load_pt2(model_file)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/pt_expt/infer/deep_eval.py", line 544, in _load_pt2
+    self._pt2_runner = aoti_load_package(model_file)
+                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/_inductor/__init__.py", line 267, in aoti_load_package
+    return load_package(
+        path, run_single_threaded=run_single_threaded, device_index=device_index
+    )
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/_inductor/package/package.py", line 110, in load_package
+    pt2_contents = load_pt2(
+        path,
+    ...<2 lines>...
+        device_index=device_index,
+    )
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/export/pt2_archive/_package.py", line 1123, in load_pt2
+    extra_files = _load_extra_files(archive_reader, file_names)
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/export/pt2_archive/_package.py", line 1011, in _load_extra_files
+    contents = archive_reader.read_string(file)
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/export/pt2_archive/_package.py", line 223, in read_string
+    return data.decode()
+           ~~~~~~~~~~~^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbe in position 210: invalid start byte

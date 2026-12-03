@@ -1,0 +1,69 @@
+{
+  "decisions": {
+    "kept": 222,
+    "near_duplicate": 262,
+    "october_quality_PARTIAL": 344,
+    "same_geometry": 13
+  },
+  "file_sha256": {
+    "manifest.csv": "ea586bfb8d79e508cb2a52928ac6e13f43a4ae9f73cdc66dd4099937253fe0cf",
+    "test.extxyz": "4ad58414eaeb2ecde8335e0f2dccf3945c8af6a0d508668b4520fb99c635abdc",
+    "train.extxyz": "8f05f347e86397ad707da585291c56323e35c484eaa29eec74406086b06aa857",
+    "validation.extxyz": "e9556f35498a60bd652403481fdbfe861282113cbcecc93e8a22ed8b06cb04ac"
+  },
+  "input_source": {
+    "december": 96,
+    "october": 745
+  },
+  "n_input": 841,
+  "n_kept": 222,
+  "near_limits": {
+    "max_A": 0.1,
+    "max_abs_principal_log_strain": 0.002,
+    "rms_A": 0.035
+  },
+  "source_sha256": {
+    "audit/status_2026-12-01/structures.csv": "39903fe1758263b278740ec0c2aaa78b1590b8d3e76e7ad97dc459c132f76f31",
+    "study_tialzr/analysis/fm_pair_panel/refs/legacy_fast_202610/dft_analysis_step2.csv": "4b362020e15fff599dd7e16c3d2377d1a6568957b746d6813f06183ac22f9a6c",
+    "study_tialzr/analysis/fm_pair_panel/refs/legacy_fast_202610/fast_dataset_log.extxyz.gz": "93f852d9cdcfc7e8da18345945813229ccd3be536d0de3f7ef67eec9fe442820",
+    "study_tialzr/data/membership.csv": "fd9b4665c80add23e3c9bebd541bd6a8ab0c3c9a784833887db11030a854413c",
+    "study_tialzr/data/stage_all.extxyz.gz": "b96469e400d621261b4559ce8ae1008db52b8ed6fff4d7b48981fbcdd79e8072",
+    "study_tialzr/joint_ft/source_audit/accepted_sqs/holdout.extxyz": "7ec964766c1f2cf1d78dd52205bc766b3f0e4f8b95e06677cb4465503d85dada"
+  },
+  "split_sources": {
+    "test": {
+      "december": 7,
+      "october": 66
+    },
+    "train": {
+      "december": 16,
+      "october": 93
+    },
+    "validation": {
+      "december": 11,
+      "october": 29
+    }
+  },
+  "splits": {
+    "test": {
+      "defect": 11,
+      "liquid": 16,
+      "sqs_md": 14,
+      "sqs_mod": 29,
+      "strain": 3
+    },
+    "train": {
+      "defect": 20,
+      "liquid": 31,
+      "sqs_md": 11,
+      "sqs_mod": 44,
+      "strain": 3
+    },
+    "validation": {
+      "defect": 15,
+      "liquid": 16,
+      "sqs_md": 4,
+      "sqs_mod": 5
+    }
+  }
+}

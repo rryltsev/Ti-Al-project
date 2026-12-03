@@ -1,0 +1,18 @@
+{
+  "job": "21040230",
+  "files": {
+    "probe.log": "fa369dcd353e3e92ec3dd03c0f89f1cb8d16eaa5750be8f4de320ffaee674072",
+    "gdb.log": "5a01a2f0cfd1ff0b5317e55393bd9f59efd1a6b276e3e623e1945ee6cb1f8f95",
+    "slurm-21040230.out": "355db11fe24d0d632889761bd7ea3d5779848813abdc0fa4ce2370dbaf97cc55"
+  },
+  "passed": false,
+  "node": "tesla31",
+  "allocated_cpu_threads": 2,
+  "OMP_THREAD_LIMIT": 1,
+  "checkpoint_state": "DPA4-Air fine-tuned (1000 steps)",
+  "frozen_sha256": "1b3a81b58b6820fa57df3550872fd4a5abed6dcb62e5a600dfc35de1b4af0b4f",
+  "load_succeeded": true,
+  "first_probe": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+  "first_probe_natoms": 144,
+  "failure": "CPU AOTInductor kernel 23 raised its C++ bound check for 0 <= tmp7 < 14L during the first physical probe; no physical predictions returned"
+}

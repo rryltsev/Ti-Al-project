@@ -1,0 +1,56 @@
+{
+  "source_sha256": "7ac5fb696fc057229ceebc33f31f7a96b2f3616ac5b63a512acd1848f2d41a09",
+  "adapter_sha256": "64f9460e0f18e296706c695a2eecf5173205a130a356d1abb726961c90e47397",
+  "raw_checkpoint_sha256": "d4053514085f9025e1abae08dd82e187eba27a5cda1839d514c9fdcdf64278d2",
+  "steps": 1000,
+  "optimizer_state_entries": 121,
+  "optimizer_groups": 1,
+  "verified_trainable_tensors": 121,
+  "verified_frozen_tensors": 87,
+  "verified_frozen_numel": 4994624,
+  "base_buffer_count": 90,
+  "base_buffer_migrations": {
+    "model.Default.atomic_model.descriptor.version_tensor": {
+      "values": [
+        1.1,
+        1.2
+      ]
+    },
+    "model.Default.min_nbor_dist": {
+      "values": [
+        -1.0,
+        1.7792464999998823
+      ],
+      "computed_train_nearest_distance_A": 1.7792464999998823,
+      "config_id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a"
+    }
+  },
+  "new_saved_buffer_names": [
+    "model.Default.atomic_model.descriptor.blocks.0.ffns.0.so3_linear_1.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.0.ffns.0.so3_linear_2.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.0.so2_conv.post_focus_mix.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.0.so2_conv.pre_focus_mix.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.0.so2_conv.so2_linears.0.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.0.so2_conv.so2_linears.1.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.0.so2_conv.so2_linears.2.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.0.so2_conv.so2_linears.3.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.ffns.0.so3_linear_1.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.ffns.0.so3_linear_2.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.so2_conv.post_focus_mix.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.so2_conv.pre_focus_mix.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.so2_conv.so2_linears.0.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.so2_conv.so2_linears.1.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.so2_conv.so2_linears.2.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.1.so2_conv.so2_linears.3.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.ffns.0.so3_linear_1.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.ffns.0.so3_linear_2.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.so2_conv.post_focus_mix.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.so2_conv.pre_focus_mix.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.so2_conv.so2_linears.0.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.so2_conv.so2_linears.1.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.so2_conv.so2_linears.2.lora_scaling",
+    "model.Default.atomic_model.descriptor.blocks.2.so2_conv.so2_linears.3.lora_scaling",
+    "model.Default.atomic_model.descriptor.output_ffn.so3_linear_1.lora_scaling",
+    "model.Default.atomic_model.descriptor.output_ffn.so3_linear_2.lora_scaling"
+  ]
+}

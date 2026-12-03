@@ -1,0 +1,137 @@
+{
+  "cohort": "24 historical legacy_test liquid cells in the Ti-Al system (including elemental endpoints)",
+  "role": "Retrospective diagnostic on a historically exposed external PBE test. No training or threshold selection.",
+  "pretrained_models": {
+    "Neo": "DPA4-Neo-OMat24-v20260805",
+    "GRACE": "GRACE-2L-OMAT-large-ft-AM",
+    "MACE": "Archived liquid MACE predictions. Adjacent ase_md.py names mace-mpa-0-medium.model; original checkpoint hash and job association unverified."
+  },
+  "mace_source_file": "AlTi-liq_MACE-dataset-desc-select-200.xyz",
+  "mace_source_sha256": "ac158d092418133cacfd9a1d056e1df35ab4bba6cdbbc33e510012453f39fb84",
+  "other_source_sha256_relative_to_study_tialzr": {
+    "data/legacy_test.extxyz": "bce1eca05dd346014dd6bbf3bf7588729d9e5e70e83e09cfe964e336e4f8b080",
+    "data/legacy_test_manifest.csv": "02e1b633511425c0a93b51dba2fdcdba7a7edffffa31035262f67438c8b8b76a",
+    "grace/results/predictions/pretrained/legacy_test.jsonl.gz": "8589377fc592e6cd2bde324c148ef343a53acc3d16716e78656a1ec0b7720656",
+    "dpa4/collected/21035472/pretrained-legacy_test.jsonl": "beb403028dfd1a2b0393737f0496016184384c321334c7d22f354986fdbba18b",
+    "checkpoints/cluster_manifest.json": "a4f2b2ee839605c3178c3600b0560d9cc541c84f83fd78e9c7689305fee47679"
+  },
+  "scores": "Both pair disagreement and per-model DFT error are the largest atomic Cartesian component RMS, eV/Angstrom.",
+  "cell_geometry": "source_frame from legacy_test_manifest.csv, species-preserving periodic position match before force comparison",
+  "max_position_error_A": 1.4378124547997155e-09,
+  "error_summary": {
+    "Neo": {
+      "force_component_rmse_eV_A": 0.07449410121763682,
+      "raw_energy_mae_meV_atom": 2.7998441349829633,
+      "stress_component_rmse_GPa": 0.09567836816057941
+    },
+    "GRACE": {
+      "force_component_rmse_eV_A": 0.08783401850625636,
+      "raw_energy_mae_meV_atom": 58.440390897007596,
+      "stress_component_rmse_GPa": 0.25580425173096527
+    },
+    "MACE": {
+      "force_component_rmse_eV_A": 0.14631525544604543,
+      "raw_energy_mae_meV_atom": 68.28275214005838,
+      "stress_component_rmse_GPa": 0.36527933736558976
+    }
+  },
+  "budgets": {
+    "5": {
+      "random_expected_hits": 1.0416666666666667,
+      "pairs": {
+        "Neo_GRACE": {
+          "selected": [
+            "legacy-PBE/TiAl-test-012",
+            "legacy-PBE/TiAl-test-003",
+            "legacy-PBE/TiAl-test-020",
+            "legacy-PBE/TiAl-test-021",
+            "legacy-PBE/TiAl-test-001"
+          ],
+          "hits_among_top_dft_errors": {
+            "Neo": 2,
+            "GRACE": 3,
+            "MACE": 4
+          }
+        },
+        "Neo_MACE": {
+          "selected": [
+            "legacy-PBE/TiAl-test-020",
+            "legacy-PBE/TiAl-test-021",
+            "legacy-PBE/TiAl-test-019",
+            "legacy-PBE/TiAl-test-008",
+            "legacy-PBE/TiAl-test-010"
+          ],
+          "hits_among_top_dft_errors": {
+            "Neo": 0,
+            "GRACE": 1,
+            "MACE": 3
+          }
+        },
+        "GRACE_MACE": {
+          "selected": [
+            "legacy-PBE/TiAl-test-010",
+            "legacy-PBE/TiAl-test-020",
+            "legacy-PBE/TiAl-test-021",
+            "legacy-PBE/TiAl-test-019",
+            "legacy-PBE/TiAl-test-012"
+          ],
+          "hits_among_top_dft_errors": {
+            "Neo": 1,
+            "GRACE": 2,
+            "MACE": 4
+          }
+        }
+      }
+    },
+    "6": {
+      "random_expected_hits": 1.5,
+      "pairs": {
+        "Neo_GRACE": {
+          "selected": [
+            "legacy-PBE/TiAl-test-012",
+            "legacy-PBE/TiAl-test-003",
+            "legacy-PBE/TiAl-test-020",
+            "legacy-PBE/TiAl-test-021",
+            "legacy-PBE/TiAl-test-001",
+            "legacy-PBE/TiAl-test-010"
+          ],
+          "hits_among_top_dft_errors": {
+            "Neo": 3,
+            "GRACE": 3,
+            "MACE": 4
+          }
+        },
+        "Neo_MACE": {
+          "selected": [
+            "legacy-PBE/TiAl-test-020",
+            "legacy-PBE/TiAl-test-021",
+            "legacy-PBE/TiAl-test-019",
+            "legacy-PBE/TiAl-test-008",
+            "legacy-PBE/TiAl-test-010",
+            "legacy-PBE/TiAl-test-011"
+          ],
+          "hits_among_top_dft_errors": {
+            "Neo": 2,
+            "GRACE": 2,
+            "MACE": 3
+          }
+        },
+        "GRACE_MACE": {
+          "selected": [
+            "legacy-PBE/TiAl-test-010",
+            "legacy-PBE/TiAl-test-020",
+            "legacy-PBE/TiAl-test-021",
+            "legacy-PBE/TiAl-test-019",
+            "legacy-PBE/TiAl-test-012",
+            "legacy-PBE/TiAl-test-011"
+          ],
+          "hits_among_top_dft_errors": {
+            "Neo": 3,
+            "GRACE": 3,
+            "MACE": 4
+          }
+        }
+      }
+    }
+  }
+}

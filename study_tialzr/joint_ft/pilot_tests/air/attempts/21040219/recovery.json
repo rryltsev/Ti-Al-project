@@ -1,0 +1,24 @@
+{
+  "job": "21040219",
+  "status": "21040219|FAILED|1:0|00:02:05",
+  "files": {
+    "slurm-21040219.out": "3ac0e71a2be925a8cdbe301e67bbc8c13aa89e64530b83cbd974329e963cbe4f",
+    "payload.sha256": "ca7cd49abc3af8481a765dc5a66fb565c9f047ecc51654454fbd4345ba370414",
+    "job.sbatch": "4fe997cfa2c145589c5aaeee48b7b37d6d28051d44e3ef92ecd42a8da13151fe",
+    "worker.py": "d0bad79b36c9a2f8b0b9d615e2a3e425a0d7a9695cc422495edd91ec375f3f98",
+    "job-21040219/pretrained-train.jsonl": "f72660d11fbc2386442181c04fad0df0104bd7c8ea4296eb2ce566c41145a472",
+    "job-21040219/pretrained-validation.jsonl": "169315225c216334acd48a7407fcaefcb42f0d8448abfcc691f314d1b4edb37c",
+    "job-21040219/pretrained-test.jsonl": "a9e071d726e84a35d4510de0e43915cfc425d73b9d956b55ea34fe4db957e3a2",
+    "job-21040219/pretrained-legacy_test.jsonl": "22f88fb94880226809580e1014aa271996e673b4d56c88623ebf6b44f71c3d8d",
+    "job-21040219/pretrained-warmup.json": "687bea69fa86991b4a41a14a1ac6afb83d31faf7bf0f5c5fc6c43c1ffaa61846",
+    "job-21040219/pretrained-properties.json": "cbe2c7435289433e90fcc1fb60cb8b613a7a8944c7b9dc0227d95c876e53b636",
+    "job-21040219/hardware.txt": "08b3d4e8827ed804e1248ef6613dea7247ca19bc54bffd9554a5dafda3e4af92"
+  },
+  "reusable": [
+    "pretrained-train.jsonl",
+    "pretrained-validation.jsonl",
+    "pretrained-test.jsonl",
+    "pretrained-legacy_test.jsonl",
+    "pretrained-properties.json"
+  ]
+}

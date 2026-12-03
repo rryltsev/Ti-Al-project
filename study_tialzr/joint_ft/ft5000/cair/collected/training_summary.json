@@ -1,0 +1,46 @@
+{
+  "steps": 5000,
+  "changed_parameters": [
+    "model.Default.atomic_model.descriptor.type_embedding.adam_type_embedding",
+    "model.Default.atomic_model.descriptor.radial_basis.adam_freqs",
+    "model.Default.atomic_model.descriptor.radial_embedding.layers.0.w",
+    "model.Default.atomic_model.descriptor.radial_embedding.layers.1.w",
+    "model.Default.atomic_model.descriptor.radial_mode_head.w",
+    "model.Default.atomic_model.descriptor.pair_film.network.layers.0.w",
+    "model.Default.atomic_model.descriptor.pair_film.network.layers.1.w",
+    "model.Default.atomic_model.descriptor.readout.channel_alignment.0.w",
+    "model.Default.atomic_model.descriptor.readout.channel_alignment.1.w",
+    "model.Default.atomic_model.descriptor.readout.probe_projections.0.w",
+    "model.Default.atomic_model.descriptor.readout.probe_projections.1.w",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.0.w",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.0.b",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.1.w",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.1.b",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.2.w",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.2.b",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.3.w",
+    "model.Default.atomic_model.fitting_net.nets._module_networks.0.layers.3.b"
+  ],
+  "optimizer_loss_masks": {
+    "october_F": 3934,
+    "december_EFV": 1066
+  },
+  "source_checkpoint": "/misc/home6/u2626/ml_models/deepmd/dpa4c/models/DPA4C-Air-OMat24-v20260819.pt",
+  "optimizer_checkpoint": "checkpoints/model.ckpt-5000.pt",
+  "backend": "pt-expt",
+  "optimizer": "Adam",
+  "starting_weights": "all source tensors checked for equality",
+  "change_bias_after_training": false,
+  "device": "cpu",
+  "versions": {
+    "torch": "2.11.0",
+    "ase": "3.29.0",
+    "deepmd-kit": "3.2.0"
+  },
+  "backend_source_sha256": {
+    "pt_expt/train/training.py": "f804b39208f7101ccfddff0803f462e6dfbf8667f9b295fdda3d0f2531b4277e",
+    "pt_expt/entrypoints/main.py": "5d006ce61d0652179fc55fb3a0eab2ae293f85f818ea558abfd7bc6405a3ff84",
+    "pt_expt/loss/ener.py": "ec8276807309a7ac027b5c61bdd09082d44be332a881d7f36d1368eb43364b86",
+    "dpmodel/loss/ener.py": "56b5dca897bd2f1dfc626979b113a50fbc8d816f2ec176e096f1c135176378e8"
+  }
+}

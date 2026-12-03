@@ -1,0 +1,34 @@
+{
+  "gpu_job": "21040268",
+  "cpu_job": "21040239",
+  "ready": {
+    "step": 600,
+    "checkpoint_sha256": "6ce10696275a8a943578510613e51a7817dcc3afe1c8fd8c57417403ed5d8b7e",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "job": "21040268",
+    "updates_since_restore": 0
+  },
+  "restored": {
+    "checkpoint": "/misc/home6/u2626/tialzr-joint-v2-lora16-air-gpu-resume-20261203-01/job-21040268/restart-origin/checkpoints/model.ckpt-600.pt",
+    "sha256": "6ce10696275a8a943578510613e51a7817dcc3afe1c8fd8c57417403ed5d8b7e",
+    "completed_updates": 600,
+    "next_loop_index": 600,
+    "restored_parameter_tensors": 208,
+    "restored_optimizer_tensors": 152,
+    "replayed_training_batches": 600,
+    "old_data_iterator_serialized": false
+  },
+  "cpu_gpu_maxima": [
+    2.2130983952424517e-07,
+    8.170018190867268e-06,
+    9.167446930399836e-08
+  ],
+  "files": {
+    "model.ckpt-600.pt": "6ce10696275a8a943578510613e51a7817dcc3afe1c8fd8c57417403ed5d8b7e",
+    "lcurve.out": "690af8c003aa1ef5b31a4ed782aa304f45234649e82942477e65807a01ae4602",
+    "restart-details.json": "1609ce359fc2f8f925d9a5a27965b5aa88f8ce7f605c3ba967bdf1621a6de1c9",
+    "restart-equivalence.json": "506c4e4396660adf5afc4aaf19d3f7275e130e8cc9cd8bc6f62271540d2fe1d7",
+    "hardware.txt": "af83b03c093807d618ffe67afdfccd2302899f6793c7715cc797dc763788f137",
+    "input.json": "34d9d8f8822c3a383f52dcc70552b57819ba20189539759e735b6acfd43b3060"
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "labels_sha256": {
+    "legacy_test": "bce1eca05dd346014dd6bbf3bf7588729d9e5e70e83e09cfe964e336e4f8b080",
+    "test": "cf2ccf4a0f7e6bfac64e42e525afee836f67a36359754fc8b8fcb6389a8a6132",
+    "train": "62b003fc399c0a24ed468a30f7282c991dc585254838f3efd79387dfd397d82a",
+    "validation": "77ac09b281cfec5dd960c2cfbaf5e4663db2de9c3369ebe3ebac97b80ac6f65c"
+  },
+  "prediction_files": [
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "train",
+      "path": "grace/results/predictions/pretrained/train-0.jsonl.gz",
+      "sha256": "87acd3b5fc1d498206049182080c79e2447b6bfa2c63641311d0143bca893509"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "train",
+      "path": "grace/results/predictions/pretrained/train-1.jsonl.gz",
+      "sha256": "928aade07503f8a3fda3361f943297104bdb345f1784d7a8cc3d5f3f81f02767"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "train",
+      "path": "grace/results/predictions/pretrained/train-2.jsonl.gz",
+      "sha256": "1023741db8a4052f17e7b6173238626c1fa1bb16ea5640f5850b8a2b523c9298"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "train",
+      "path": "grace/results/predictions/pretrained/train-3.jsonl.gz",
+      "sha256": "6bf7343ab2de83d4127ddd4858a500320c51da675299dbb9cb46c8001e2c30c7"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "validation",
+      "path": "grace/results/predictions/pretrained/validation-0.jsonl.gz",
+      "sha256": "7eadcc1f87d492f7105bf85a4a764973219c8e3953611c8a4359ee12b27279da"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "validation",
+      "path": "grace/results/predictions/pretrained/validation-1.jsonl.gz",
+      "sha256": "8e4f4b04fa8a13be0c101516a80a8f680be6f4cafcaa32358e4e373e48dc7d34"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "validation",
+      "path": "grace/results/predictions/pretrained/validation-2.jsonl.gz",
+      "sha256": "77434407402201bd131cbc74991177c035c075b87168e8fc16c44945ce0b7cb9"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "validation",
+      "path": "grace/results/predictions/pretrained/validation-3.jsonl.gz",
+      "sha256": "8335f3d3cf301a6ed5cd8855c2bf4f9a3a78b27aaa1a7bdb810e741a6ffef008"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "test",
+      "path": "grace/results/predictions/pretrained/test.jsonl.gz",
+      "sha256": "539d66a778f7c9916d1573417b32a8ed579de13c0b65737ef19078efd4e3b725"
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "split": "legacy_test",
+      "path": "grace/results/predictions/pretrained/legacy_test.jsonl.gz",
+      "sha256": "8589377fc592e6cd2bde324c148ef343a53acc3d16716e78656a1ec0b7720656"
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "split": "train",
+      "path": "grace/results/predictions/finetuned/train-0.jsonl.gz",
+      "sha256": "74f21cc53c387a237e3b84ef025197df2801c478d80af5719d8fb849f70f366b"
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "split": "train",
+      "path": "grace/results/predictions/finetuned/train-1.jsonl.gz",
+      "sha256": "e1114dfd9dfced0d8336f0cdd188c0770fb34eb106c0eb2844b4ad30de3f473a"
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "split": "train",
+      "path": "grace/results/predictions/finetuned/train-2.jsonl.gz",
+      "sha256": "7123ddd0fe27b67f907e34c8ca90c89d0ef10b0935a54f9e0fc70c50eafe9411"
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "split": "train",
+      "path": "grace/results/predictions/finetuned/train-3.jsonl.gz",
+      "sha256": "2dfe8c28a1b00f87f82cbd7e9d49d10d1412b8be700f2c253ef8bddf798e1e87"
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "split": "validation",
+      "path": "grace/results/predictions/ridge100/validation.jsonl.gz",
+      "sha256": "4e93c33a6d07fb0440bc67c4ab9d5fe6173e9e987ad4c47d2fa56e8f67261939"
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "split": "test",
+      "path": "grace/results/predictions/finetuned/test.jsonl.gz",
+      "sha256": "141247a364cbde1e29d39dc303f6f07fcd9c7152dedba4eab04fdfc3b0a3cb81"
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "split": "legacy_test",
+      "path": "grace/results/predictions/finetuned/legacy_test.jsonl.gz",
+      "sha256": "5e333a2eb0d1b68d3e519b2e2bc4d5da52f71281d6314726cd1320d4441b9c81"
+    },
+    {
+      "family": "DPA4",
+      "model": "pretrained",
+      "split": "train",
+      "path": "dpa4/collected/21035122/results/pretrained-train.jsonl",
+      "sha256": "10ec90bb5ff2ae728dee9817deb35a7172a7b2fa085b424fa0e12424d58a7d60"
+    },
+    {
+      "family": "DPA4",
+      "model": "pretrained",
+      "split": "validation",
+      "path": "dpa4/collected/21035122/results/pretrained-validation.jsonl",
+      "sha256": "6ac3699f400a5c90adb27b53bdb198467611f4a89753614128786597e4a3f639"
+    },
+    {
+      "family": "DPA4",
+      "model": "pretrained",
+      "split": "test",
+      "path": "dpa4/collected/21035122/results/pretrained-test.jsonl",
+      "sha256": "fa3a9605e676af5ec5b69ddbf6081d59c373855c317e00af2ea1901c7f007caf"
+    },
+    {
+      "family": "DPA4",
+      "model": "finetuned",
+      "split": "train",
+      "path": "dpa4/collected/21035122/results/finetuned-train.jsonl",
+      "sha256": "302be264f2f5a7d530a87435c2e4d9d6043fbf23f85f021529ebd64a81ed788a"
+    },
+    {
+      "family": "DPA4",
+      "model": "finetuned",
+      "split": "validation",
+      "path": "dpa4/collected/21035122/results/finetuned-validation.jsonl",
+      "sha256": "6293244c7d3d1aae63dd65cdb58227cbecfd289fac9bc1f0cbcbf9d48427fb3c"
+    },
+    {
+      "family": "DPA4",
+      "model": "finetuned",
+      "split": "test",
+      "path": "dpa4/collected/21035122/results/finetuned-test.jsonl",
+      "sha256": "88840c0e777c2072179936a2c17438a2690110447cd272de14e7c9a54490a664"
+    },
+    {
+      "family": "DPA4",
+      "model": "pretrained",
+      "split": "legacy_test",
+      "path": "dpa4/collected/21035472/pretrained-legacy_test.jsonl",
+      "sha256": "beb403028dfd1a2b0393737f0496016184384c321334c7d22f354986fdbba18b"
+    },
+    {
+      "family": "DPA4",
+      "model": "finetuned",
+      "split": "legacy_test",
+      "path": "dpa4/collected/21035472/finetuned-legacy_test.jsonl",
+      "sha256": "d19fd04d3d9fe57fd532edd7d0675085a7e0d8d71a8805f1a5c04dfe8c2e8578"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "pretrained",
+      "split": "train",
+      "path": "joint_ft/pilot_tests/air/collected/pretrained-train.jsonl",
+      "sha256": "f72660d11fbc2386442181c04fad0df0104bd7c8ea4296eb2ce566c41145a472"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "pretrained",
+      "split": "validation",
+      "path": "joint_ft/pilot_tests/air/collected/pretrained-validation.jsonl",
+      "sha256": "169315225c216334acd48a7407fcaefcb42f0d8448abfcc691f314d1b4edb37c"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "pretrained",
+      "split": "test",
+      "path": "joint_ft/pilot_tests/air/collected/pretrained-test.jsonl",
+      "sha256": "a9e071d726e84a35d4510de0e43915cfc425d73b9d956b55ea34fe4db957e3a2"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "pretrained",
+      "split": "legacy_test",
+      "path": "joint_ft/pilot_tests/air/collected/pretrained-legacy_test.jsonl",
+      "sha256": "22f88fb94880226809580e1014aa271996e673b4d56c88623ebf6b44f71c3d8d"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "finetuned",
+      "split": "train",
+      "path": "joint_ft/pilot_tests/air/collected/finetuned-train.jsonl",
+      "sha256": "40afa0499bc78d6b91fdf71c80eec7203f325b3346fcab03c6f22c1109847838"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "finetuned",
+      "split": "validation",
+      "path": "joint_ft/pilot_tests/air/collected/finetuned-validation.jsonl",
+      "sha256": "aa7ab0257f3cc05445d933d8f364695781ae687ad8ac2c70958d107e703000a0"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "finetuned",
+      "split": "test",
+      "path": "joint_ft/pilot_tests/air/collected/finetuned-test.jsonl",
+      "sha256": "96193058ebc722b23d8a8c5abcf290fd8d189e3080417d5f2557bb145ac867e1"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "finetuned",
+      "split": "legacy_test",
+      "path": "joint_ft/pilot_tests/air/collected/finetuned-legacy_test.jsonl",
+      "sha256": "d911b49f7f2c36f4321334e787abecc8878952a7fdce52b84c6e425e0653cd03"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "lora16",
+      "split": "train",
+      "path": "joint_ft/pilot_tests/air_lora16/collected/lora16-train.jsonl",
+      "sha256": "64c73ecddf148896eb73496fb0db34aeeab076e4ee1dbc42d2e36e5c3c0164d1"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "lora16",
+      "split": "validation",
+      "path": "joint_ft/pilot_tests/air_lora16/collected/lora16-validation.jsonl",
+      "sha256": "f85d003d4db04f54c17f6ee520d047a551c1df16649d005084703cf50779b557"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "lora16",
+      "split": "test",
+      "path": "joint_ft/pilot_tests/air_lora16/collected/lora16-test.jsonl",
+      "sha256": "40a8f6e71a05569cad5dd309c63f93b83e469720c81d8181fc932a62b30c9a20"
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "lora16",
+      "split": "legacy_test",
+      "path": "joint_ft/pilot_tests/air_lora16/collected/lora16-legacy_test.jsonl",
+      "sha256": "b4a98ab4f9335bdf626d14c28e13f6ba676be9afa8891b59e8caabb56d903446"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "pretrained",
+      "split": "train",
+      "path": "joint_ft/pilot_tests/cair/collected/pretrained-train.jsonl",
+      "sha256": "c5e0153ace4171ca21c6f4b98e9c48e0eb2d92e35be23e910cba246a3769bc42"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "pretrained",
+      "split": "validation",
+      "path": "joint_ft/pilot_tests/cair/collected/pretrained-validation.jsonl",
+      "sha256": "d48d5161ce646614d4e49b923d6b682e33832253c8b415357999876e87e41d34"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "pretrained",
+      "split": "test",
+      "path": "joint_ft/pilot_tests/cair/collected/pretrained-test.jsonl",
+      "sha256": "92a257badbb6add2dad2d12124c725262c3fd56a33b61a893d80d177119d530b"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "pretrained",
+      "split": "legacy_test",
+      "path": "joint_ft/pilot_tests/cair/collected/pretrained-legacy_test.jsonl",
+      "sha256": "116b91fb5f822caceeedee747223e4e818df043d380074502ff5228544f77be0"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "finetuned",
+      "split": "train",
+      "path": "joint_ft/pilot_tests/cair/collected/finetuned-train.jsonl",
+      "sha256": "0bfe3eb143b50bd357ef10a635fbebf9cd645f17d57e1f6edc6be303494a6154"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "finetuned",
+      "split": "validation",
+      "path": "joint_ft/pilot_tests/cair/collected/finetuned-validation.jsonl",
+      "sha256": "8387a662fe71ab5cdb5f4433ea61f0d1ed378d4b7a157c68ded33ffcfa9c14ad"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "finetuned",
+      "split": "test",
+      "path": "joint_ft/pilot_tests/cair/collected/finetuned-test.jsonl",
+      "sha256": "57b4398a4d056a74986fa8db31daf3197ad031de8f1601bc0e659476a1dcc4db"
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "finetuned",
+      "split": "legacy_test",
+      "path": "joint_ft/pilot_tests/cair/collected/finetuned-legacy_test.jsonl",
+      "sha256": "795825de992f8d497b5de5d123314775e79a08e68ca10fe8cf00efd3a36d6535"
+    }
+  ],
+  "energy": "Model minus ASE DFT TOTEN in meV/atom, frames equally weighted. OLS adds elemental offsets to model E, minimizing training squared per-atom errors with one row per frame, no intercept, and Ti/Al/Zr atomic fractions. Only full-rank complete train is used.",
+  "force": "Cartesian component errors in eV/angstrom, pooled over all atoms or only Zr atoms. F_parent_balanced_RMSE first averages F squared components within each frame, then over frames in each ASE parent_group, then over groups before taking square root.",
+  "stress": "Six independent ASE Voigt components xx yy zz yz xz xy, tensile positive, equally weighted. 1 eV/A^3 = 160.217662080 GPa.",
+  "paired": "Within-family adapted minus pretrained per parent_group, then equal weight per paired parent; negative favors adaptation. Descriptive units, with no assumption of statistical independence.",
+  "groups": "parent=extxyz parent_group; source=source_directory (legacy uses original parent_group). stage_control_* includes only Zr-free selected host families. legacy_49 is the canonical historical test; per-file counts are in scores.csv. Stage and legacy source protocols differ.",
+  "prediction_alignment": "Exact ID set and tensor shape for every supplied split. GRACE species and embedded DFT labels additionally verified. DPA supplies tensors in ASE atom order and has no independent species information in its output.",
+  "offsets": [
+    {
+      "family": "DPA4",
+      "model": "finetuned",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": 0.008218264544888484,
+        "Al": 0.0026167895529080627,
+        "Zr": 7.631566006214264e-05
+      }
+    },
+    {
+      "family": "DPA4",
+      "model": "pretrained",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": -0.009988610838134848,
+        "Al": -0.0032417910266417747,
+        "Zr": 0.03408514925466786
+      }
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "finetuned",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": -0.017554736804124418,
+        "Al": 0.009782940782255,
+        "Zr": 0.04502618263783261
+      }
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "lora16",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": -0.011562486353394347,
+        "Al": -9.19675698900814e-05,
+        "Zr": 0.04456626155000545
+      }
+    },
+    {
+      "family": "DPA4-Air",
+      "model": "pretrained",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": -0.005880649354654279,
+        "Al": 0.0002793360000007401,
+        "Zr": 0.0230961580845642
+      }
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "finetuned",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": -0.029196581506936617,
+        "Al": 0.004564513347853586,
+        "Zr": 0.24492079107228173
+      }
+    },
+    {
+      "family": "DPA4C-Air",
+      "model": "pretrained",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": -0.01910304234395559,
+        "Al": -0.012466071872311827,
+        "Zr": 0.14141579299593957
+      }
+    },
+    {
+      "family": "GRACE",
+      "model": "finetuned",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": 4.217905081497259e-08,
+        "Al": -1.2278183251675632e-08,
+        "Zr": 4.885841341202577e-07
+      }
+    },
+    {
+      "family": "GRACE",
+      "model": "pretrained",
+      "n_train": 332,
+      "n_train_Zr": 18,
+      "max_Zr_train_at_fraction": 0.1171875,
+      "rank": 3,
+      "singular_values": [
+        13.451412106116235,
+        8.909321931424584,
+        0.23594654573073556
+      ],
+      "status": "ok",
+      "condition_number": 57.01042184981642,
+      "add_eV_per_element_atom": {
+        "Ti": 0.08653127601113648,
+        "Al": 0.001412462528914219,
+        "Zr": 0.057475058029275015
+      }
+    }
+  ],
+  "path_base": "study_tialzr",
+  "original_score_predictions_sha256": "d448420da1752d6fc263457be646ef5d44d2b1edc13f04f9ee5f12b3f0973713",
+  "complete": true,
+  "includes_lora16": true,
+  "verified_joint_states": [
+    [
+      "DPA4-Air",
+      "pretrained"
+    ],
+    [
+      "DPA4-Air",
+      "finetuned"
+    ],
+    [
+      "DPA4-Air",
+      "lora16"
+    ],
+    [
+      "DPA4C-Air",
+      "pretrained"
+    ],
+    [
+      "DPA4C-Air",
+      "finetuned"
+    ]
+  ]
+}

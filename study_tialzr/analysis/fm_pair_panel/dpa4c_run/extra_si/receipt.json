@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "tolerances_max_abs": {
+    "energy_eV_atom": 1e-05,
+    "force_eV_A": 0.0002,
+    "stress_eV_A3": 1e-06
+  },
+  "probes": [
+    {
+      "config_id": "strain/Ti5Si3_prototype_volume_0.96_3571",
+      "errors": {
+        "energy_eV_atom": 2.2491440176963806e-07,
+        "force_eV_A": 1.537885601435307e-06,
+        "stress_eV_A3": 3.791879738673787e-08
+      }
+    },
+    {
+      "config_id": "designed/Ti94Al26Zr6Si2_hcp_base",
+      "errors": {
+        "energy_eV_atom": 2.1886080503463745e-08,
+        "force_eV_A": 9.737263955422737e-07,
+        "stress_eV_A3": 2.8131743625564587e-08
+      }
+    },
+    {
+      "config_id": "strain/Ti5Si3_prototype_volume_0.96_3571/periodic-image",
+      "errors": {
+        "energy_eV_atom": 2.2631138563156128e-07,
+        "force_eV_A": 1.537885601435307e-06,
+        "stress_eV_A3": 3.7694428176027195e-08
+      }
+    }
+  ],
+  "source_model": "/misc/home6/u2626/ml_models/deepmd/dpa4c/models/DPA4C-Air-OMat24-v20260819.pt",
+  "checkpoint_sha256": "ff596ce704c9b4bc7149fbb0a0f12df611924cccb045917e8abb95b6a6cd4ad8",
+  "export_sha256": "c847e18663bc50ec0896d22ef7a196399a12d76395642b81179cbaebf5f72fe1",
+  "input_sha256": "c3e37f6388a95c9f0ef1e7f750080ac5bf431d8c9f04daa6d7d66a8b6f261dbd",
+  "versions": {
+    "ase": "3.29.0",
+    "torch": "2.11.0",
+    "deepmd-kit": "3.2.0"
+  },
+  "platform": "Linux-4.18.0-193.19.1.el8_2.centos.plus.x86_64-x86_64-with-glibc2.28",
+  "host": "tesla-a101",
+  "device": "cpu",
+  "slurm_job": "21040089",
+  "freeze_flags": {
+    "DP_TRITON_INFER": "2",
+    "DP_CUDA_INFER": "0",
+    "DP_TF32_INFER": "0",
+    "DP_AMP_INFER": "0"
+  },
+  "frame_count": 10,
+  "predictions_sha256": "f15680891c0b44b53027bed5bcdabdbafaf8f95c6ead65c915e2fb197ebf2b9f"
+}

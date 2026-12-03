@@ -1,0 +1,26 @@
+{
+  "selected": "lora16",
+  "scores": {
+    "pretrained": 0.055391580268029504,
+    "full_finetuned": 0.052726785921361465,
+    "lora16": 0.052608800172844965
+  },
+  "candidate_sha256": {
+    "pretrained": "c4f53a2c37923c96d4f19c6aa965b220c6aeb1776ee649a47d5aff6a71a4f42a",
+    "full_finetuned": "8dd2333948b6cf49f06e6f0a32c08424a824b972d096d01638a38a8540db581b",
+    "lora16": "77af885893df0dbdf8bac9e89fed26f3d97687a33342f48e0dcba55f3e2c078d"
+  },
+  "evaluated_candidate": "lora16",
+  "validation_sha256": "38051209f11b4d540764eeb65b40f9274f579c113e618e97020279d8136fd588",
+  "prediction_sha256": {
+    "pretrained": "00e00e71804c5a7c46d18786b43fb32857c20a59ec9c58800793d05820a0f436",
+    "full_finetuned": "1af8b0bf3f041188a7138c9a66c01aabdc617a91281353fbb1bc655808f17e5b",
+    "lora16": "e11087b292d53e2fe32c5e5f003c0e8c4c68736ef7a2e457fd489e961ac72080"
+  },
+  "criterion": "Group-balanced force component RMSE on 51 frozen validation frames.",
+  "tie_order": [
+    "pretrained",
+    "full_finetuned",
+    "lora16"
+  ]
+}

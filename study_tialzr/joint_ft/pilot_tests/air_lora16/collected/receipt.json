@@ -1,0 +1,32 @@
+{
+  "job": "21040334",
+  "slurm": "21040334|COMPLETED|0:0|00:01:02",
+  "workdir": "/misc/home6/u2626/tialzr-lora16-pilot-20261203-01/job-21040334",
+  "files": {
+    "lora16-gamma.json": "15d3abee9fec16c43cd357ed6239f544f2d1f5f2293475b8800f5a9bfa78dd4a",
+    "lora16-properties.json": "0f3f13d5b59c8ce17404e27a24fd20cba7bb2fd6d6d493d5a8f3e2d0365c158a",
+    "lora16-warmup.json": "fbfcf8938d088c0107458216a88e5c72eb0c7fa8fe2df428b84608b02d89789f",
+    "lora16-legacy_test.jsonl": "b4a98ab4f9335bdf626d14c28e13f6ba676be9afa8891b59e8caabb56d903446",
+    "lora16-test.jsonl": "40a8f6e71a05569cad5dd309c63f93b83e469720c81d8181fc932a62b30c9a20",
+    "lora16-train.jsonl": "64c73ecddf148896eb73496fb0db34aeeab076e4ee1dbc42d2e36e5c3c0164d1",
+    "lora16-validation.jsonl": "f85d003d4db04f54c17f6ee520d047a551c1df16649d005084703cf50779b557",
+    "hardware.txt": "50d2b8d915dd35bc819261c292a7971ca10c690a89e018bc0ab6375521937547",
+    "completed.txt": "b38c075b56b4970406110cdc0fa226c9727178d59becd4cb1446d646777f0cf4"
+  },
+  "coverage": {
+    "lora16": {
+      "model_sha256": "77af885893df0dbdf8bac9e89fed26f3d97687a33342f48e0dcba55f3e2c078d",
+      "splits": {
+        "train": 332,
+        "validation": 91,
+        "test": 91,
+        "legacy_test": 49
+      },
+      "phases": 17,
+      "phase_errors": [],
+      "relaxed": 17,
+      "tensors": 12,
+      "gamma_converged": 6
+    }
+  }
+}

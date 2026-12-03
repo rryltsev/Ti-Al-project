@@ -1,0 +1,867 @@
+{
+  "manifest_sha256": "ea586bfb8d79e508cb2a52928ac6e13f43a4ae9f73cdc66dd4099937253fe0cf",
+  "units_forces": "eV/angstrom",
+  "proper_rotation_max_degrees": 1.2074182697257333e-06,
+  "non_identity_permutations": 0,
+  "all_near": {
+    "n": 262,
+    "F_component_rmse": {
+      "median": 0.0520958806929221,
+      "p90": 0.10039539290450464,
+      "p95": 0.11486156475179497,
+      "max": 0.1845823617688029
+    },
+    "F_max_site": {
+      "median": 0.19978573785395032,
+      "p90": 0.5976074585930589,
+      "p95": 0.8553631098570543,
+      "max": 2.8900172025850095
+    },
+    "stress_max_GPa": {
+      "median": 0.07925298793375105,
+      "p90": 0.21956133169999992,
+      "p95": 0.3849439113316166,
+      "max": 0.7669493952318585
+    },
+    "stress_rms_six_GPa": {
+      "median": 0.04142168015111317,
+      "p90": 0.11607457544450545,
+      "p95": 0.2470312060364118,
+      "max": 0.463246385729997
+    },
+    "F_pooled_component_rmse": 0.0662091726610983
+  },
+  "by_source_pair": {
+    "december-december": {
+      "n": 62,
+      "F_component_rmse": {
+        "median": 0.08732012868321552,
+        "p90": 0.12662714818353912,
+        "p95": 0.14034089982187156,
+        "max": 0.1845823617688029
+      },
+      "F_max_site": {
+        "median": 0.5214137025523111,
+        "p90": 0.8750911206294644,
+        "p95": 1.2982233025496068,
+        "max": 2.8900172025850095
+      },
+      "stress_max_GPa": {
+        "median": 0.04920550381818563,
+        "p90": 0.09160315001492725,
+        "p95": 0.09652134131892603,
+        "max": 0.10624029299999864
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.02691138709994973,
+        "p90": 0.052040695481997905,
+        "p95": 0.05430217194887351,
+        "max": 0.0552022291170286
+      },
+      "F_pooled_component_rmse": 0.09131780238523901
+    },
+    "october-december": {
+      "n": 24,
+      "F_component_rmse": {
+        "median": 0.05693393148574781,
+        "p90": 0.101514696162562,
+        "p95": 0.11549463035823648,
+        "max": 0.12087632547804125
+      },
+      "F_max_site": {
+        "median": 0.29103836097033975,
+        "p90": 0.6518814590771179,
+        "p95": 0.8258651044234652,
+        "max": 0.8594936150991223
+      },
+      "stress_max_GPa": {
+        "median": 0.3954871204843925,
+        "p90": 0.6217651328634384,
+        "p95": 0.7119065163059564,
+        "max": 0.7669493952318585
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.2501201133872908,
+        "p90": 0.4265248195687693,
+        "p95": 0.458131687115331,
+        "max": 0.463246385729997
+      },
+      "F_pooled_component_rmse": 0.0700483122294155
+    },
+    "october-october": {
+      "n": 176,
+      "F_component_rmse": {
+        "median": 0.04174762247203906,
+        "p90": 0.07953514748322243,
+        "p95": 0.09245106113165424,
+        "max": 0.13879210603799969
+      },
+      "F_max_site": {
+        "median": 0.16936176065149217,
+        "p90": 0.33361417257878023,
+        "p95": 0.49771411435881585,
+        "max": 0.8899134667263056
+      },
+      "stress_max_GPa": {
+        "median": 0.08230824900000011,
+        "p90": 0.16739234399999997,
+        "p95": 0.1990509714999998,
+        "max": 0.3211733629999997
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.04317680983124837,
+        "p90": 0.08642692782262917,
+        "p95": 0.10584384718502061,
+        "max": 0.15886832994840178
+      },
+      "F_pooled_component_rmse": 0.05344925342216133
+    }
+  },
+  "by_domain": {
+    "defect": {
+      "n": 96,
+      "F_component_rmse": {
+        "median": 0.08171690040387769,
+        "p90": 0.10430184088329084,
+        "p95": 0.13070561792298313,
+        "max": 0.1845823617688029
+      },
+      "F_max_site": {
+        "median": 0.4163087695667297,
+        "p90": 0.8610319233670313,
+        "p95": 0.9886382136766443,
+        "max": 2.8900172025850095
+      },
+      "stress_max_GPa": {
+        "median": 0.060811686003259154,
+        "p90": 0.4211259479224963,
+        "p95": 0.45905400497894333,
+        "max": 0.7669493952318585
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.03262418682052033,
+        "p90": 0.250390848637778,
+        "p95": 0.276528891875674,
+        "max": 0.463246385729997
+      },
+      "F_pooled_component_rmse": 0.08168210321323155
+    },
+    "sqs_mod": {
+      "n": 152,
+      "F_component_rmse": {
+        "median": 0.04360702135576857,
+        "p90": 0.07931288300883112,
+        "p95": 0.09479415048293896,
+        "max": 0.13879210603799969
+      },
+      "F_max_site": {
+        "median": 0.1719909408194609,
+        "p90": 0.32944879018282897,
+        "p95": 0.4482453515550825,
+        "max": 0.8899134667263056
+      },
+      "stress_max_GPa": {
+        "median": 0.08471635650000009,
+        "p90": 0.16358288880000033,
+        "p95": 0.19833394024999984,
+        "max": 0.3211733629999997
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.044544626255732106,
+        "p90": 0.08523983543034304,
+        "p95": 0.10601217769510168,
+        "max": 0.15886832994840178
+      },
+      "F_pooled_component_rmse": 0.053985495814085044
+    },
+    "strain": {
+      "n": 14,
+      "F_component_rmse": {
+        "median": 0.05755482779909145,
+        "p90": 0.08460230795591568,
+        "p95": 0.10118202175795445,
+        "max": 0.13071606578011374
+      },
+      "F_max_site": {
+        "median": 0.17518054884790257,
+        "p90": 0.38251897400818274,
+        "p95": 0.5240121995760316,
+        "max": 0.7021700501608841
+      },
+      "stress_max_GPa": {
+        "median": 0.14412182999999967,
+        "p90": 0.19925367209999997,
+        "p95": 0.2247151303999997,
+        "max": 0.2719599669999992
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.07008904173131278,
+        "p90": 0.09817172791395017,
+        "p95": 0.11159765649475624,
+        "max": 0.1326788629721031
+      },
+      "F_pooled_component_rmse": 0.06347990652907737
+    }
+  },
+  "by_split": {
+    "test": {
+      "n": 47,
+      "F_component_rmse": {
+        "median": 0.03939433486635805,
+        "p90": 0.06355222689951782,
+        "p95": 0.07605370468629435,
+        "max": 0.13071606578011374
+      },
+      "F_max_site": {
+        "median": 0.1669675014626532,
+        "p90": 0.28375619170493566,
+        "p95": 0.3153407432483354,
+        "max": 0.7021700501608841
+      },
+      "stress_max_GPa": {
+        "median": 0.05005198600000032,
+        "p90": 0.17288837339999988,
+        "p95": 0.3943685933654244,
+        "max": 0.6699738967451377
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.03136880953345417,
+        "p90": 0.08411150063697588,
+        "p95": 0.2599446626006376,
+        "max": 0.4582815595244646
+      },
+      "F_pooled_component_rmse": 0.046224052496464364
+    },
+    "train": {
+      "n": 149,
+      "F_component_rmse": {
+        "median": 0.05700215570085793,
+        "p90": 0.10178182818483375,
+        "p95": 0.11419066622265965,
+        "max": 0.1845823617688029
+      },
+      "F_max_site": {
+        "median": 0.21014911182109908,
+        "p90": 0.8487576173188603,
+        "p95": 0.8745957382109908,
+        "max": 2.8900172025850095
+      },
+      "stress_max_GPa": {
+        "median": 0.09650016359031556,
+        "p90": 0.18335018854615057,
+        "p95": 0.23782266159999976,
+        "max": 0.7669493952318585
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.05187560498140036,
+        "p90": 0.1031321195014008,
+        "p95": 0.1276054183326522,
+        "max": 0.463246385729997
+      },
+      "F_pooled_component_rmse": 0.07085439830405409
+    },
+    "validation": {
+      "n": 66,
+      "F_component_rmse": {
+        "median": 0.047069895540793785,
+        "p90": 0.09504602731732326,
+        "p95": 0.1292784255670525,
+        "max": 0.1478717461561588
+      },
+      "F_max_site": {
+        "median": 0.24036011554076164,
+        "p90": 0.559123603552352,
+        "p95": 0.5737917571882167,
+        "max": 0.8134411680352782
+      },
+      "stress_max_GPa": {
+        "median": 0.05272870913017785,
+        "p90": 0.3954871204843925,
+        "p95": 0.4272579821442728,
+        "max": 0.46265791097894327
+      },
+      "stress_rms_six_GPa": {
+        "median": 0.029860886493110236,
+        "p90": 0.2501201133872908,
+        "p95": 0.25087368281692957,
+        "max": 0.2638761397823237
+      },
+      "F_pooled_component_rmse": 0.06739816590083318
+    }
+  },
+  "exact_geometry": {
+    "n": 13,
+    "F_component_rmse": {
+      "median": 0.001238819535374684,
+      "p90": 0.005273958006598824,
+      "p95": 0.0054744054891979615,
+      "max": 0.005495734161389827
+    },
+    "F_max_site": {
+      "median": 0.006968206524011022,
+      "p90": 0.017818736677630037,
+      "p95": 0.02030170145958525,
+      "max": 0.02342291626613021
+    },
+    "stress_max_GPa": {
+      "median": 0.40702321486604925,
+      "p90": 0.5152802830001558,
+      "p95": 0.5377692620371701,
+      "max": 0.5698489817451378
+    },
+    "stress_rms_six_GPa": {
+      "median": 0.2598985784896064,
+      "p90": 0.3410985042552143,
+      "p95": 0.36660003710201866,
+      "max": 0.4022627839403118
+    },
+    "F_pooled_component_rmse": 0.0029685878000673656
+  },
+  "sensitivity_original_pairs": {
+    "rmse_above_0.025_OR_site_above_0.1": {
+      "count": 201,
+      "by_split": {
+        "train": 119,
+        "test": 27,
+        "validation": 55
+      },
+      "by_domain": {
+        "sqs_mod": 112,
+        "strain": 10,
+        "defect": 79
+      }
+    },
+    "rmse_above_0.05_OR_site_above_0.25": {
+      "count": 140,
+      "by_split": {
+        "train": 88,
+        "test": 18,
+        "validation": 34
+      },
+      "by_domain": {
+        "sqs_mod": 66,
+        "strain": 9,
+        "defect": 65
+      }
+    },
+    "rmse_above_0.1_OR_site_above_0.5": {
+      "count": 54,
+      "by_split": {
+        "train": 29,
+        "validation": 23,
+        "test": 2
+      },
+      "by_domain": {
+        "sqs_mod": 8,
+        "strain": 1,
+        "defect": 45
+      }
+    },
+    "geometry_limits_scaled_0.5": {
+      "still_near_original_representative": 110,
+      "forces_of_still_near": {
+        "n": 110,
+        "F_component_rmse": {
+          "median": 0.024979918320649486,
+          "p90": 0.06165785081967328,
+          "p95": 0.07727363885354871,
+          "max": 0.10082301804246156
+        },
+        "F_max_site": {
+          "median": 0.10307608207755833,
+          "p90": 0.28550075750019943,
+          "p95": 0.4097176231420666,
+          "max": 1.2420862879413266
+        },
+        "stress_max_GPa": {
+          "median": 0.040916118499999946,
+          "p90": 0.27165474977651305,
+          "p95": 0.3864846274648806,
+          "max": 0.5092780171394734
+        },
+        "stress_rms_six_GPa": {
+          "median": 0.023118651838650084,
+          "p90": 0.18077316918705244,
+          "p95": 0.248960160256947,
+          "max": 0.3547571082586705
+        },
+        "F_pooled_component_rmse": 0.03832630210399098
+      }
+    },
+    "geometry_limits_scaled_0.75": {
+      "still_near_original_representative": 188,
+      "forces_of_still_near": {
+        "n": 188,
+        "F_component_rmse": {
+          "median": 0.03878174076711559,
+          "p90": 0.09081269410741168,
+          "p95": 0.11160508776756159,
+          "max": 0.1737892381095403
+        },
+        "F_max_site": {
+          "median": 0.16147473409802718,
+          "p90": 0.5411715632136255,
+          "p95": 0.6256205913309771,
+          "max": 2.149591660221185
+        },
+        "stress_max_GPa": {
+          "median": 0.060811686003259154,
+          "p90": 0.2704114116000001,
+          "p95": 0.39783905447389956,
+          "max": 0.7669493952318585
+        },
+        "stress_rms_six_GPa": {
+          "median": 0.03224952627776058,
+          "p90": 0.13880735819166495,
+          "p95": 0.2501415779202729,
+          "max": 0.463246385729997
+        },
+        "F_pooled_component_rmse": 0.0574024337998841
+      }
+    }
+  },
+  "largest_site_forces": [
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@7a08cc84f7cb5058",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@69c9c35fdf37d568",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.01466198314077557,
+      "distance_max_A": 0.0837876688015144,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.1845823617688029,
+      "F_max_site": 2.8900172025850095,
+      "max_site": {
+        "index0": 144,
+        "element": "Ti"
+      },
+      "stress_rms_six_GPa": 0.05477307288428978,
+      "stress_max_GPa": 0.10624029299999864,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@e9310b65bcd801bf",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.013658362137416594,
+      "distance_max_A": 0.05600637223290192,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.1737892381095403,
+      "F_max_site": 2.149591660221185,
+      "max_site": {
+        "index0": 2,
+        "element": "Al"
+      },
+      "stress_rms_six_GPa": 0.0552022291170286,
+      "stress_max_GPa": 0.08866090399999935,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@40670391d37c82b3",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@b084a778268ec989",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.018557394462097233,
+      "distance_max_A": 0.0854063957376612,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.08361342565593315,
+      "F_max_site": 1.3140079087720773,
+      "max_site": {
+        "index0": 99,
+        "element": "Ti"
+      },
+      "stress_rms_six_GPa": 0.040036377607573746,
+      "stress_max_GPa": 0.0680996509999989,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@64fc0d7d21ad46ae",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@7342b83becf9c6c3",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.021334260817157707,
+      "distance_max_A": 0.0871650758232557,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.14064231251598797,
+      "F_max_site": 1.3011778822658324,
+      "max_site": {
+        "index0": 218,
+        "element": "Zr"
+      },
+      "stress_rms_six_GPa": 0.051924269139459675,
+      "stress_max_GPa": 0.07738617599999975,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@ba14ff03dd331c5a",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.007875282111447966,
+      "distance_max_A": 0.032292813467708376,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.10082301804246156,
+      "F_max_site": 1.2420862879413266,
+      "max_site": {
+        "index0": 2,
+        "element": "Al"
+      },
+      "stress_rms_six_GPa": 0.029418567355633696,
+      "stress_max_GPa": 0.04356629199999909,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@a72cb6459e309b62",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@7a51786fc85aca79",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.026859408417315603,
+      "distance_max_A": 0.0949302288823871,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.09650843818367472,
+      "F_max_site": 0.9041555222550836,
+      "max_site": {
+        "index0": 99,
+        "element": "Ti"
+      },
+      "stress_rms_six_GPa": 0.03847642336971953,
+      "stress_max_GPa": 0.062435215000000016,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "oct/sqs_mod/alpha_Ti_Al32Ti88Zr8/1@5fe446206ecd8414",
+      "representative": "oct/sqs_mod/alpha_Ti_Al32Ti88Zr8/0@13856cc853d9a055",
+      "decision": "near_duplicate",
+      "domain": "sqs_mod",
+      "split": "train",
+      "atoms": 128,
+      "source_pair": "october-october",
+      "distance_rms_A": 0.02094697692581985,
+      "distance_max_A": 0.056757438605428936,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.11495740739881433,
+      "F_max_site": 0.8899134667263056,
+      "max_site": {
+        "index0": 122,
+        "element": "Zr"
+      },
+      "stress_rms_six_GPa": 0.10647508659782468,
+      "stress_max_GPa": 0.1990004619999998,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@72209a0ebdcc7837",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@7a51786fc85aca79",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.012734327340550482,
+      "distance_max_A": 0.043338397061864195,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.07925747703894823,
+      "F_max_site": 0.8752562481022889,
+      "max_site": {
+        "index0": 17,
+        "element": "Al"
+      },
+      "stress_rms_six_GPa": 0.02021179606332509,
+      "stress_max_GPa": 0.039540910000000325,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@68fb1472518cb0d2",
+      "representative": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 144,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.01730544703650104,
+      "distance_max_A": 0.08395596402859336,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.1061238789459511,
+      "F_max_site": 0.8736049733740436,
+      "max_site": {
+        "index0": 32,
+        "element": "Al"
+      },
+      "stress_rms_six_GPa": 0.04265029905120981,
+      "stress_max_GPa": 0.07520144198215038,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@96ed7619f6bdf4db",
+      "representative": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 144,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.023087015030491452,
+      "distance_max_A": 0.09810244758434379,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.1023722000460724,
+      "F_max_site": 0.8702413964351406,
+      "max_site": {
+        "index0": 32,
+        "element": "Al"
+      },
+      "stress_rms_six_GPa": 0.05438286542513988,
+      "stress_max_GPa": 0.09650016359031556,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    }
+  ],
+  "largest_frame_rmse": [
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@7a08cc84f7cb5058",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@69c9c35fdf37d568",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.01466198314077557,
+      "distance_max_A": 0.0837876688015144,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.1845823617688029,
+      "F_max_site": 2.8900172025850095,
+      "max_site": {
+        "index0": 144,
+        "element": "Ti"
+      },
+      "stress_rms_six_GPa": 0.05477307288428978,
+      "stress_max_GPa": 0.10624029299999864,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@e9310b65bcd801bf",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.013658362137416594,
+      "distance_max_A": 0.05600637223290192,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.1737892381095403,
+      "F_max_site": 2.149591660221185,
+      "max_site": {
+        "index0": 2,
+        "element": "Al"
+      },
+      "stress_rms_six_GPa": 0.0552022291170286,
+      "stress_max_GPa": 0.08866090399999935,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/gamma_TiAl_sqs_substitution_base_3104@53d6a229b32eda0c",
+      "representative": "dec/defect/gamma_TiAl_sqs_substitution_base_3104@3995ffa6580c8550",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "validation",
+      "atoms": 128,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.03045887966169315,
+      "distance_max_A": 0.09857512921960744,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.1478717461561588,
+      "F_max_site": 0.8134411680352782,
+      "max_site": {
+        "index0": 118,
+        "element": "Ti"
+      },
+      "stress_rms_six_GPa": 0.03241870470859211,
+      "stress_max_GPa": 0.06872906074391268,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@64fc0d7d21ad46ae",
+      "representative": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@7342b83becf9c6c3",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "train",
+      "atoms": 220,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.021334260817157707,
+      "distance_max_A": 0.0871650758232557,
+      "log_strain": 1.1102230246251565e-16,
+      "F_component_rmse": 0.14064231251598797,
+      "F_max_site": 1.3011778822658324,
+      "max_site": {
+        "index0": 218,
+        "element": "Zr"
+      },
+      "stress_rms_six_GPa": 0.051924269139459675,
+      "stress_max_GPa": 0.07738617599999975,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "oct/sqs_mod/alpha_Ti_Al26Ti83Zr19/1@0625bc75d408abcc",
+      "representative": "oct/sqs_mod/alpha_Ti_Al26Ti83Zr19/0@a47789a799cbd16a",
+      "decision": "near_duplicate",
+      "domain": "sqs_mod",
+      "split": "train",
+      "atoms": 128,
+      "source_pair": "october-october",
+      "distance_rms_A": 0.024562155363756402,
+      "distance_max_A": 0.05863801678356188,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.13879210603799969,
+      "F_max_site": 0.8389098200237871,
+      "max_site": {
+        "index0": 111,
+        "element": "Zr"
+      },
+      "stress_rms_six_GPa": 0.15886832994840178,
+      "stress_max_GPa": 0.3211733629999997,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/gamma_TiAl_sqs_substitution_0.02_3148@2865b2be06fd2643",
+      "representative": "dec/defect/gamma_TiAl_sqs_substitution_0.02_3148@50f272aedda6ee4a",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "validation",
+      "atoms": 128,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.024487576163091235,
+      "distance_max_A": 0.05496296695174159,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.13461405863366033,
+      "F_max_site": 0.518173702603705,
+      "max_site": {
+        "index0": 109,
+        "element": "Ti"
+      },
+      "stress_rms_six_GPa": 0.03844032137667737,
+      "stress_max_GPa": 0.07904734486750184,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "oct/strain/alpha_Ti_sqs_normal_-0.005_1302/1@dea28963c47905f4",
+      "representative": "oct/strain/alpha_Ti_sqs_normal_-0.005_1302/0@f3920a7cd19d0c4f",
+      "decision": "near_duplicate",
+      "domain": "strain",
+      "split": "test",
+      "atoms": 128,
+      "source_pair": "october-october",
+      "distance_rms_A": 0.022326322163223413,
+      "distance_max_A": 0.05105212724268122,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.13071606578011374,
+      "F_max_site": 0.7021700501608841,
+      "max_site": {
+        "index0": 115,
+        "element": "Zr"
+      },
+      "stress_rms_six_GPa": 0.1326788629721031,
+      "stress_max_GPa": 0.2719599669999992,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "oct/sqs_mod/alpha_Ti_Al6Ti103Zr19/1@6ac6658ab68a0082",
+      "representative": "oct/sqs_mod/alpha_Ti_Al6Ti103Zr19/0@88cf46b4c3caad85",
+      "decision": "near_duplicate",
+      "domain": "sqs_mod",
+      "split": "validation",
+      "atoms": 128,
+      "source_pair": "october-october",
+      "distance_rms_A": 0.022436780014691994,
+      "distance_max_A": 0.05241661456356815,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.12969585806900868,
+      "F_max_site": 0.5726902676738473,
+      "max_site": {
+        "index0": 116,
+        "element": "Zr"
+      },
+      "stress_rms_six_GPa": 0.13566317500379346,
+      "stress_max_GPa": 0.2697477450000004,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/gamma_TiAl_sqs_substitution_0.02_3148@394b2415bb0f2a77",
+      "representative": "dec/defect/gamma_TiAl_sqs_substitution_0.02_3148@50f272aedda6ee4a",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "validation",
+      "atoms": 128,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.027325161275467906,
+      "distance_max_A": 0.06271596653811036,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.1294028043527574,
+      "F_max_site": 0.5209049740222018,
+      "max_site": {
+        "index0": 109,
+        "element": "Ti"
+      },
+      "stress_rms_six_GPa": 0.040615820384835924,
+      "stress_max_GPa": 0.0686905984299749,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    },
+    {
+      "config_id": "dec/defect/gamma_TiAl_sqs_substitution_0.02_3148@227a85583a44c649",
+      "representative": "dec/defect/gamma_TiAl_sqs_substitution_0.02_3148@50f272aedda6ee4a",
+      "decision": "near_duplicate",
+      "domain": "defect",
+      "split": "validation",
+      "atoms": 128,
+      "source_pair": "december-december",
+      "distance_rms_A": 0.03401706498827357,
+      "distance_max_A": 0.08018328981712011,
+      "log_strain": 0.0,
+      "F_component_rmse": 0.12890528920993782,
+      "F_max_site": 0.5557821465923081,
+      "max_site": {
+        "index0": 21,
+        "element": "Al"
+      },
+      "stress_rms_six_GPa": 0.04672224164820262,
+      "stress_max_GPa": 0.08038493489669091,
+      "reorder": false,
+      "rotation_degrees": 0.0
+    }
+  ]
+}

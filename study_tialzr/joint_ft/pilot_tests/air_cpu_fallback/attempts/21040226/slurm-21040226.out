@@ -1,0 +1,9 @@
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1203 15:12:06.481000 2244099 /misc/home4/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+terminate called after throwing an instance of 'c10::Error'
+terminate called recursively
+terminate called recursively
+terminate called after throwing an instance of 'c10::Error'
+terminate called recursively
+/tmp/slurmd/job21040226/slurm_script: line 33: 2244099 Aborted                 "$ENV/bin/python" "$R/worker.py" "$name" accepted

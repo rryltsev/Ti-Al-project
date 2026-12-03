@@ -1,0 +1,69 @@
+2026-12-03T16:32:30+05:00
+tesla-a101
+Slurm allocated 0, CUDA_VISIBLE_DEVICES=0
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  620.70.10  Sat Nov 14 00:11:33 UTC 2026
+GCC version:  gcc version 8.5.0 20210514 (Red Hat 8.5.0-22) (GCC) 
+620.70.10
+Model: 		 NVIDIA A100-PCIE-40GB
+IRQ:   		 258
+GPU UUID: 	 GPU-b5e078e3-4081-f2c5-f8b5-cf03a593bf9c
+Video BIOS: 	 92.00.25.00.08
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+Bus Location: 	 0000:18:00.0
+Device Minor: 	 0
+GPU Firmware: 	 N/A
+GPU Excluded:	 No
+Model: 		 NVIDIA A100-PCIE-40GB
+IRQ:   		 403
+GPU UUID: 	 GPU-9de121c5-6e69-818a-2ace-225ee601989c
+Video BIOS: 	 92.00.25.00.08
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+Bus Location: 	 0000:af:00.0
+Device Minor: 	 1
+GPU Firmware: 	 N/A
+GPU Excluded:	 No
+/usr/bin/nvidia-smi
+Default NVIDIA libraries
+	libnvidia-ml.so.1 (libc6,x86-64) => /lib64/libnvidia-ml.so.1
+	libnvidia-ml.so.1 (libc6) => /lib/libnvidia-ml.so.1
+	libnvidia-ml.so (libc6,x86-64) => /lib64/libnvidia-ml.so
+	libnvidia-ml.so (libc6) => /lib/libnvidia-ml.so
+	libcuda.so.1 (libc6,x86-64) => /lib64/libcuda.so.1
+	libcuda.so.1 (libc6) => /lib/libcuda.so.1
+	libcuda.so (libc6,x86-64) => /lib64/libcuda.so
+	libcuda.so (libc6) => /lib/libcuda.so
+/usr/lib64/libcuda.so.620.70.10
+/usr/lib64/libcuda.so.620.70.10
+/usr/lib64/libnvidia-ml.so.620.70.10
+/usr/lib64/libnvidia-ml.so.620.70.10
+/usr/lib/libcuda.so.620.70.10
+/usr/lib/libcuda.so.620.70.10
+/usr/lib/libnvidia-ml.so.620.70.10
+/usr/lib/libnvidia-ml.so.620.70.10
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-b5e078e3-4081-f2c5-f8b5-cf03a593bf9c)
+System NVML rc=0
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-b5e078e3-4081-f2c5-f8b5-cf03a593bf9c)
+Clean library path NVML rc=0
+Installed driver-library files
+/usr/lib64/libnvidia-ml.so.620.70.10
+/usr/lib64/libnvidia-ml.so
+/usr/lib64/libcuda.so.620.70.10
+/usr/lib64/libnvidia-ml.so.1
+/usr/lib64/libcuda.so.1
+/usr/lib64/libcuda.so
+Accepted environment
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-b5e078e3-4081-f2c5-f8b5-cf03a593bf9c)
+Conda NVML rc=0
+Slurm: 0 CUDA_VISIBLE_DEVICES: 0
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  620.70.10  Sat Nov 14 00:11:33 UTC 2026
+GCC version:  gcc version 8.5.0 20210514 (Red Hat 8.5.0-22) (GCC)
+cuDriverGetVersion 0 13050
+CUDA initialization 0 b'no error'
+PyTorch 2.11.0+cu130 CUDA 13.0
+Torch device count 1
+Torch GPU NVIDIA A100-PCIE-40GB single tensor tensor([1.])
+2026-12-03T16:33:00+05:00

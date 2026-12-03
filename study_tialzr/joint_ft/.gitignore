@@ -1,0 +1,21 @@
+# Intermediate weights are preserved on UMT. The adjacent receipts record their SHA-256.
+learning_curves/validation500/air/*.pt2
+learning_curves/validation500/lora16/*.pt2
+learning_curves/validation500/cair/collected/*.pt
+learning_curves/validation500/cair/collected/*.pt2
+lora16_air/attempts/*/*.pt
+ft5000/cair/assessment/collected/step-*/*.pt
+ft5000/cair/assessment/collected/step-*/*.pt2
+!ft5000/cair/assessment/collected/step-4000/native.pt
+!ft5000/cair/assessment/collected/step-4000/model.pt2
+ft5000/cair/collected/checkpoints/*.pt
+!ft5000/cair/collected/checkpoints/model.ckpt-4000.pt
+!ft5000/cair/collected/checkpoints/model.ckpt-5000.pt
+ft5000/lora16/collected/checkpoints/*.pt
+!ft5000/lora16/collected/checkpoints/model.ckpt-500.pt
+!ft5000/lora16/collected/checkpoints/model.ckpt-5000.pt
+ft5000/lora16/collected/milestones/*/*.pt
+!ft5000/lora16/collected/milestones/0500/adapter.pt
+!ft5000/lora16/collected/milestones/0500/merged.pt
+ft5000/lora16/validation/collected/*/*.pt2
+!ft5000/lora16/validation/collected/0500/adapted.pt2

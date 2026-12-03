@@ -1,0 +1,14 @@
+{
+  "job": "21040245",
+  "name": "tialzr-air-cascade",
+  "host": "umt-u2626",
+  "account": "u2626",
+  "verified_before": "21040245|u2626|tialzr-air-cascade|PENDING|(Priority)",
+  "command": "scancel --state=PENDING --user=u2626 --name=tialzr-air-cascade 21040245",
+  "sacct_after": "21040245|tialzr-air-cascade|u2626|CANCELLED by 12626|None|2026-12-03T16:34:58|00:00:00|None assigned",
+  "reason": "Original A100 runner recovered and started the primary pilot, so the unstarted backup CPU acceptance was cancelled.",
+  "gpu_after": "21040225|u2626|tialzr-air-pilot|RUNNING|tesla-a101",
+  "node_allocated": false,
+  "cascade_export_created": false,
+  "scientific_result": null
+}

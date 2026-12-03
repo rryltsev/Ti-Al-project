@@ -1,0 +1,54 @@
+{
+  "model_sha256": "c4f53a2c37923c96d4f19c6aa965b220c6aeb1776ee649a47d5aff6a71a4f42a",
+  "source_sha256": "7ac5fb696fc057229ceebc33f31f7a96b2f3616ac5b63a512acd1848f2d41a09",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "passed": true,
+  "original_acceptance_job": "21040209",
+  "limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  },
+  "rows": [
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 5.356139583214928e-07,
+        "force_max_eV_per_A": 3.2546784026754594e-06,
+        "stress_max_eV_per_A3": 9.211447552989749e-08
+      }
+    },
+    {
+      "id": "oct/strain/alpha_Ti_sqs_random_0.01_916/0@bc42962b3b887be9",
+      "errors": {
+        "energy_eV_per_atom": 1.7549609765410423e-07,
+        "force_max_eV_per_A": 2.6616079651375912e-06,
+        "stress_max_eV_per_A3": 6.524480218247919e-08
+      }
+    },
+    {
+      "id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a",
+      "errors": {
+        "energy_eV_per_atom": 6.594050389069777e-07,
+        "force_max_eV_per_A": 1.3229154024685386e-05,
+        "stress_max_eV_per_A3": 2.7810953141110817e-07
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 5.468933095029469e-07,
+        "force_max_eV_per_A": 2.825735951339503e-06,
+        "stress_max_eV_per_A3": 9.721128393577749e-08
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 5.290947002991844e-07,
+        "force_max_eV_per_A": 3.3112210552355137e-06,
+        "stress_max_eV_per_A3": 9.592433195329542e-08
+      }
+    }
+  ]
+}

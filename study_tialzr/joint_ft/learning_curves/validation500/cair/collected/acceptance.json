@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "source_sha256": "80340681ad5874d08a385230d8b82e91af796335871bf7edad071cd25274327f",
+  "model_sha256": "235ba8209df777d081c7c289b38a82e35829cb989a1e886981b5e8c6ccfc2f10",
+  "source": "/misc/home6/u2626/tialzr-joint-val500-cair-20261203-01/job-21040316/native.pt",
+  "model": "/misc/home6/u2626/tialzr-joint-val500-cair-20261203-01/job-21040316/step500.pt2",
+  "train_sha256": "b22d8e527fe260bba28e59d12a199e1192770fb4677aa1a30f67024607d3bb0a",
+  "limits": {
+    "energy_eV_atom": 1e-05,
+    "force_eV_A": 0.0002,
+    "stress_eV_A3": 1e-06
+  },
+  "probes": [
+    {
+      "config_id": "dec/defect/fcc_Al_sqs_substitution_0.02_4541@eb12a79803663764",
+      "errors": {
+        "energy_eV_atom": 1.1037897180627893e-08,
+        "force_eV_A": 8.40643720190215e-07,
+        "stress_eV_A3": 9.288247925344842e-09
+      }
+    },
+    {
+      "config_id": "oct/strain/alpha_Ti_sqs_random_0.01_916/0@bc42962b3b887be9",
+      "errors": {
+        "energy_eV_atom": 2.8219074010849e-07,
+        "force_eV_A": 1.8330792954657227e-06,
+        "stress_eV_A3": 5.562550651344589e-08
+      }
+    },
+    {
+      "config_id": "dec/defect/fcc_Al_sqs_substitution_0.02_4541@eb12a79803663764/periodic-image",
+      "errors": {
+        "energy_eV_atom": 1.1037897180627893e-08,
+        "force_eV_A": 8.40643720190215e-07,
+        "stress_eV_A3": 9.288247925344842e-09
+      }
+    },
+    {
+      "config_id": "oct/liquid/Ti7Al2Zr_compressed_4057/0@357c0bc365d113b1",
+      "errors": {
+        "energy_eV_atom": 1.1026859283447265e-08,
+        "force_eV_A": 9.846472181607169e-06,
+        "stress_eV_A3": 3.531452028027182e-08
+      }
+    },
+    {
+      "config_id": "oct/sqs_md/alpha_Ti_sqs_10078/0@6472c60712ae2a10",
+      "errors": {
+        "energy_eV_atom": 1.862645149230957e-08,
+        "force_eV_A": 1.1114218068541959e-05,
+        "stress_eV_A3": 1.3324963934004987e-08
+      }
+    },
+    {
+      "config_id": "oct/sqs_mod/alpha_Ti_Al12Ti104Zr12/0@de229cbd3b7ff60e",
+      "errors": {
+        "energy_eV_atom": 1.0174699127674103e-07,
+        "force_eV_A": 4.483295600543613e-06,
+        "stress_eV_A3": 3.6541250674620995e-07
+      }
+    }
+  ],
+  "device": "cpu",
+  "host": "tesla46",
+  "machine": "x86_64",
+  "job": "21040316",
+  "freeze_triton_level": 2,
+  "versions": {
+    "torch": "2.11.0",
+    "ase": "3.29.0",
+    "deepmd-kit": "3.2.0"
+  },
+  "flags": {
+    "DP_TRITON_INFER": "2",
+    "DP_CUDA_INFER": "0",
+    "DP_TF32_INFER": "0",
+    "DP_AMP_INFER": "0"
+  }
+}

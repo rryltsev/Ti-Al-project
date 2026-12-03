@@ -1,0 +1,18 @@
+{
+  "account": "u2626",
+  "cluster": "umt.imm.uran.ru",
+  "remote_run_dir": "/misc/home6/u2626/tial-fm-panel-20261203-cair-01",
+  "remote_export": "/misc/home6/u2626/tial-fm-panel-20261203-cair-01/model.pt2",
+  "source_architecture": "DPA4C-Air-OMat24-v20260819",
+  "environment": "/home/u2626/.conda/envs/ase_deepmd_fit_dp4",
+  "primary_and_unlabelled_host": "tesla-a101",
+  "target_device": "CPU",
+  "backend": "pt_expt",
+  "export_kind": "graph",
+  "jobs": [
+    {"id": "21040083", "frames": 310, "cpus_per_task": 8, "gpus": 0, "state": "COMPLETED", "elapsed": "00:02:27", "exit_code": "0:0", "receipt": "receipt.json"},
+    {"id": "21040089", "frames": 10, "cpus_per_task": 4, "gpus": 0, "state": "COMPLETED", "elapsed": "00:00:30", "exit_code": "0:0", "receipt": "extra_si/receipt.json"},
+    {"id": "21040111", "frames": 40, "target_host": "tesla31", "partition": "debug", "cpus_per_task": 4, "gpus": 0, "state": "COMPLETED", "elapsed": "00:03:08", "exit_code": "0:0", "remote_export": "/misc/home6/u2626/tial-fm-panel-20261203-cair-01/secondary/model.pt2", "receipt": "secondary/receipt.json"}
+  ],
+  "units": {"energy_eV": "eV/cell", "forces_eV_A": "eV/Angstrom", "stress_eV_A3": "eV/Angstrom^3, ASE tensile-positive, xx yy zz yz xz xy"}
+}

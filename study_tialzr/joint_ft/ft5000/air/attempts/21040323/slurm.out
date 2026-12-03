@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/u2626/SOFT/anaconda3/bin/conda", line 12, in <module>
+    from conda.cli import main
+  File "/home/u2626/SOFT/anaconda3/lib/python3.7/site-packages/conda/cli/__init__.py", line 3, in <module>
+    from .main import main  # NOQA
+  File "/home/u2626/SOFT/anaconda3/lib/python3.7/site-packages/conda/cli/main.py", line 34, in <module>
+    from .conda_argparse import generate_parser
+  File "/home/u2626/SOFT/anaconda3/lib/python3.7/site-packages/conda/cli/conda_argparse.py", line 17, in <module>
+    from subprocess import Popen
+  File "/home/u2626/SOFT/anaconda3/lib/python3.7/subprocess.py", line 153, in <module>
+    import select
+  File "/misc/home6/u2626/tialzr-v2-5000-air-20261203-01/select.py", line 8, in <module>
+    from score_holdout import measure, references, summarize
+  File "/misc/home6/u2626/tialzr-v2-5000-air-20261203-01/score_holdout.py", line 10, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

@@ -1,0 +1,40 @@
+[
+  {
+    "frozen_as": "model.pt2",
+    "opened_as": "model.pt2",
+    "internal_roots": [
+      "model"
+    ],
+    "outcome": "UnicodeDecodeError",
+    "detail": "'utf-8' codec can't decode byte 0xbe in position 210: invalid start byte"
+  },
+  {
+    "frozen_as": "model.pt2",
+    "opened_as": "adapted.pt2",
+    "internal_roots": [
+      "model"
+    ],
+    "outcome": "UnicodeDecodeError",
+    "detail": "'utf-8' codec can't decode byte 0xbe in position 210: invalid start byte"
+  },
+  {
+    "frozen_as": "adapted.pt2",
+    "opened_as": "model.pt2",
+    "internal_roots": [
+      "adapted",
+      "model"
+    ],
+    "outcome": "RuntimeError",
+    "detail": "[enforce fail at inline_container.cc:340] . file in archive is not in a subdirectory adapted/: model/extra/metadata.json"
+  },
+  {
+    "frozen_as": "adapted.pt2",
+    "opened_as": "adapted.pt2",
+    "internal_roots": [
+      "adapted",
+      "model"
+    ],
+    "outcome": "RuntimeError",
+    "detail": "[enforce fail at inline_container.cc:340] . file in archive is not in a subdirectory adapted/: model/extra/metadata.json"
+  }
+]

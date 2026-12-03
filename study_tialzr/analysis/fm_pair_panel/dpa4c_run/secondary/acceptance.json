@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "tolerances_max_abs": {
+    "energy_eV_atom": 1e-05,
+    "force_eV_A": 0.0002,
+    "stress_eV_A3": 1e-06
+  },
+  "probes": [
+    {
+      "config_id": "defect/alpha_Ti_sqs_vacancy_0.02_2316@0373344c648a2038",
+      "errors": {
+        "energy_eV_atom": 1.400236099485367e-07,
+        "force_eV_A": 1.4467457134514916e-06,
+        "stress_eV_A3": 7.622896248254962e-08
+      }
+    },
+    {
+      "config_id": "liquid/Ti14Al5Si_equilibrium_1833@993e98e7ab183382",
+      "errors": {
+        "energy_eV_atom": 4.813075065612793e-08,
+        "force_eV_A": 3.6520522481708895e-06,
+        "stress_eV_A3": 6.430163823059262e-09
+      }
+    },
+    {
+      "config_id": "strain/alpha_Ti_sqs_random_0.01_916@bc42962b3b887be9",
+      "errors": {
+        "energy_eV_atom": 2.8638169169425964e-08,
+        "force_eV_A": 1.2901964510092512e-06,
+        "stress_eV_A3": 1.001163971760255e-07
+      }
+    },
+    {
+      "config_id": "defect/alpha_Ti_sqs_vacancy_0.02_2316@0373344c648a2038/periodic-image",
+      "errors": {
+        "energy_eV_atom": 1.400236099485367e-07,
+        "force_eV_A": 1.4467457134514916e-06,
+        "stress_eV_A3": 7.622896248254962e-08
+      }
+    }
+  ],
+  "source_model": "/misc/home6/u2626/ml_models/deepmd/dpa4c/models/DPA4C-Air-OMat24-v20260819.pt",
+  "checkpoint_sha256": "ff596ce704c9b4bc7149fbb0a0f12df611924cccb045917e8abb95b6a6cd4ad8",
+  "export_sha256": "7d8539a2cad77f5ce050d4533f0ef646fc7c2951588f12bf8b73421692878293",
+  "input_sha256": "c01c8b6fdf1577113095e14defb0970f1964de57af21d27dd6630db2689e55c7",
+  "versions": {
+    "ase": "3.29.0",
+    "torch": "2.11.0",
+    "deepmd-kit": "3.2.0"
+  },
+  "platform": "Linux-4.18.0-553.el8_10.x86_64-x86_64-with-glibc2.28",
+  "host": "tesla31",
+  "device": "cpu",
+  "slurm_job": "21040111",
+  "freeze_flags": {
+    "DP_TRITON_INFER": "2",
+    "DP_CUDA_INFER": "0",
+    "DP_TF32_INFER": "0",
+    "DP_AMP_INFER": "0"
+  }
+}

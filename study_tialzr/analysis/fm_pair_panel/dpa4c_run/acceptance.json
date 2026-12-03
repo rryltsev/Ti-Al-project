@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "tolerances_max_abs": {
+    "energy_eV_atom": 1e-05,
+    "force_eV_A": 0.0002,
+    "stress_eV_A3": 1e-06
+  },
+  "probes": [
+    {
+      "config_id": "defect/fcc_Al_sqs_vacancy_0.04_4513@14b6380f72c9a847",
+      "errors": {
+        "energy_eV_atom": 1.9486133868877704e-07,
+        "force_eV_A": 7.673512776307234e-07,
+        "stress_eV_A3": 3.2992444735837484e-08
+      }
+    },
+    {
+      "config_id": "defect/gamma_TiAl_prototype_complexes_complexes_53@9ca87fca297490c2",
+      "errors": {
+        "energy_eV_atom": 1.24222764344973e-07,
+        "force_eV_A": 8.56827779741054e-07,
+        "stress_eV_A3": 5.290339727404003e-08
+      }
+    },
+    {
+      "config_id": "defect/fcc_Al_sqs_substitution_0.04_4543@07f2b815bf6930e2",
+      "errors": {
+        "energy_eV_atom": 1.9813025439227068e-07,
+        "force_eV_A": 9.497537540315015e-07,
+        "stress_eV_A3": 2.0189307914277727e-08
+      }
+    },
+    {
+      "config_id": "basic_md/alpha2_Ti3Al_prototype_175@2be0252a9f8174bb",
+      "errors": {
+        "energy_eV_atom": 4.235793043065954e-08,
+        "force_eV_A": 1.3496671904533741e-06,
+        "stress_eV_A3": 8.671402202189982e-09
+      }
+    },
+    {
+      "config_id": "defect/fcc_Al_sqs_vacancy_0.04_4513@14b6380f72c9a847/periodic-image",
+      "errors": {
+        "energy_eV_atom": 1.9486133868877704e-07,
+        "force_eV_A": 7.673512776307234e-07,
+        "stress_eV_A3": 3.2992444735837484e-08
+      }
+    }
+  ],
+  "source_model": "/misc/home6/u2626/ml_models/deepmd/dpa4c/models/DPA4C-Air-OMat24-v20260819.pt",
+  "checkpoint_sha256": "ff596ce704c9b4bc7149fbb0a0f12df611924cccb045917e8abb95b6a6cd4ad8",
+  "export_sha256": "c847e18663bc50ec0896d22ef7a196399a12d76395642b81179cbaebf5f72fe1",
+  "input_sha256": "ebc45a88bd10c2b43065a01fc42882e734bc1d664edbab05823837f3d2c6a0c5",
+  "versions": {
+    "ase": "3.29.0",
+    "torch": "2.11.0",
+    "deepmd-kit": "3.2.0"
+  },
+  "platform": "Linux-4.18.0-193.19.1.el8_2.centos.plus.x86_64-x86_64-with-glibc2.28",
+  "host": "tesla-a101",
+  "device": "cpu",
+  "slurm_job": "21040083",
+  "freeze_flags": {
+    "DP_TRITON_INFER": "2",
+    "DP_CUDA_INFER": "0",
+    "DP_TF32_INFER": "0",
+    "DP_AMP_INFER": "0"
+  }
+}

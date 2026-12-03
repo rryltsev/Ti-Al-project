@@ -1,0 +1,155 @@
+{
+  "passed": true,
+  "model": "/misc/home6/u2626/tialzr-joint-v2-lora16-5000-val-20261203-02/persist/2500/adapted.pt2",
+  "model_sha256": "7650b32443bb73c291a855480773a7ba02e4634bcc3d7e8b25dfee72792e64ea",
+  "source": "/misc/home6/u2626/tialzr-joint-v2-lora16-5000-20261203-01/job-21040322/milestones/2500/merged.pt",
+  "source_sha256": "fff82aed6ba8ab07e088bc682f1a3cc2e98a58a01c4fa95e9f6ed5bb065d275b",
+  "geometry_file_sha256": "b22d8e527fe260bba28e59d12a199e1192770fb4677aa1a30f67024607d3bb0a",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "host": "tesla-a101",
+  "job": "21040347",
+  "step": 2500,
+  "limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  },
+  "versions": {
+    "deepmd-kit": "3.2.0",
+    "torch": "2.11.0",
+    "ase": "3.29.0"
+  },
+  "checks": [
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 4.4962184059866354e-07,
+        "force_max_eV_per_A": 2.689303832736911e-06,
+        "stress_max_eV_per_A3": 1.1172687052266039e-07
+      }
+    },
+    {
+      "id": "oct/strain/alpha_Ti_sqs_random_0.01_916/0@bc42962b3b887be9",
+      "errors": {
+        "energy_eV_per_atom": 1.966254785656929e-07,
+        "force_max_eV_per_A": 2.4908238174248254e-06,
+        "stress_max_eV_per_A3": 1.4268333169489833e-07
+      }
+    },
+    {
+      "id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a",
+      "errors": {
+        "energy_eV_per_atom": 7.442270333950336e-07,
+        "force_max_eV_per_A": 1.6440007977180926e-05,
+        "stress_max_eV_per_A3": 1.6717247527248125e-07
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 4.516914463200313e-07,
+        "force_max_eV_per_A": 2.4202168510401023e-06,
+        "stress_max_eV_per_A3": 1.1022511647168498e-07
+      }
+    },
+    {
+      "id": "dec/defect/fcc_Al_sqs_substitution_0.02_4541@eb12a79803663764",
+      "errors": {
+        "energy_eV_per_atom": 6.981470177278324e-08,
+        "force_max_eV_per_A": 2.2371957471567505e-06,
+        "stress_max_eV_per_A3": 1.9483903747992068e-07
+      }
+    },
+    {
+      "id": "oct/liquid/Ti7Al2Zr_compressed_4057/0@357c0bc365d113b1",
+      "errors": {
+        "energy_eV_per_atom": 1.1026859283447265e-08,
+        "force_max_eV_per_A": 6.235652347738596e-06,
+        "stress_max_eV_per_A3": 2.8352688502542023e-08
+      }
+    },
+    {
+      "id": "oct/sqs_md/alpha_Ti_sqs_10078/0@6472c60712ae2a10",
+      "errors": {
+        "energy_eV_per_atom": 1.3271348464627408e-08,
+        "force_max_eV_per_A": 4.534996607241659e-06,
+        "stress_max_eV_per_A3": 5.57575872586584e-08
+      }
+    },
+    {
+      "id": "oct/sqs_mod/alpha_Ti_Al12Ti104Zr12/0@de229cbd3b7ff60e",
+      "errors": {
+        "energy_eV_per_atom": 7.052440205157495e-07,
+        "force_max_eV_per_A": 2.1589972314661754e-06,
+        "stress_max_eV_per_A3": 1.9418905784426843e-07
+      }
+    }
+  ],
+  "freeze_triton_level": 2,
+  "rows": [
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 4.4962184059866354e-07,
+        "force_max_eV_per_A": 2.689303832736911e-06,
+        "stress_max_eV_per_A3": 1.1172687052266039e-07
+      }
+    },
+    {
+      "id": "oct/strain/alpha_Ti_sqs_random_0.01_916/0@bc42962b3b887be9",
+      "errors": {
+        "energy_eV_per_atom": 1.966254785656929e-07,
+        "force_max_eV_per_A": 2.4908238174248254e-06,
+        "stress_max_eV_per_A3": 1.4268333169489833e-07
+      }
+    },
+    {
+      "id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a",
+      "errors": {
+        "energy_eV_per_atom": 7.442270333950336e-07,
+        "force_max_eV_per_A": 1.6440007977180926e-05,
+        "stress_max_eV_per_A3": 1.6717247527248125e-07
+      }
+    },
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 4.516914463200313e-07,
+        "force_max_eV_per_A": 2.4202168510401023e-06,
+        "stress_max_eV_per_A3": 1.1022511647168498e-07
+      }
+    },
+    {
+      "id": "dec/defect/fcc_Al_sqs_substitution_0.02_4541@eb12a79803663764",
+      "errors": {
+        "energy_eV_per_atom": 6.981470177278324e-08,
+        "force_max_eV_per_A": 2.2371957471567505e-06,
+        "stress_max_eV_per_A3": 1.9483903747992068e-07
+      }
+    },
+    {
+      "id": "oct/liquid/Ti7Al2Zr_compressed_4057/0@357c0bc365d113b1",
+      "errors": {
+        "energy_eV_per_atom": 1.1026859283447265e-08,
+        "force_max_eV_per_A": 6.235652347738596e-06,
+        "stress_max_eV_per_A3": 2.8352688502542023e-08
+      }
+    },
+    {
+      "id": "oct/sqs_md/alpha_Ti_sqs_10078/0@6472c60712ae2a10",
+      "errors": {
+        "energy_eV_per_atom": 1.3271348464627408e-08,
+        "force_max_eV_per_A": 4.534996607241659e-06,
+        "stress_max_eV_per_A3": 5.57575872586584e-08
+      }
+    },
+    {
+      "id": "oct/sqs_mod/alpha_Ti_Al12Ti104Zr12/0@de229cbd3b7ff60e",
+      "errors": {
+        "energy_eV_per_atom": 7.052440205157495e-07,
+        "force_max_eV_per_A": 2.1589972314661754e-06,
+        "stress_max_eV_per_A3": 1.9418905784426843e-07
+      }
+    }
+  ]
+}

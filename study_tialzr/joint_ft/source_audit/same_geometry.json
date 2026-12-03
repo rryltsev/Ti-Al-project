@@ -1,0 +1,398 @@
+{
+  "strict_ternary_october_frames": {
+    "PARTIAL": 344,
+    "DONE": 401
+  },
+  "strict_ternary_october_directories": 175,
+  "strict_ternary_october_header_fields": [
+    [
+      "Lattice",
+      "Properties",
+      "domain",
+      "energy",
+      "pbc",
+      "source",
+      "step",
+      "stress",
+      "total_steps"
+    ]
+  ],
+  "units_forces": "eV/angstrom",
+  "summary": {
+    "all": {
+      "frames": 17,
+      "F_oct_vs_Dec_component_rmse": {
+        "n": 17,
+        "median": 0.0022356222265908546,
+        "min": 0.0005771460438251123,
+        "max": 0.005495734161389818,
+        "pooled_atom_component_rmse": 0.003421848210135952
+      },
+      "F_oct_vs_GRACE_component_rmse": {
+        "n": 17,
+        "median": 0.0772698275131104,
+        "min": 0.008628351263805116,
+        "max": 0.11193898364309463,
+        "pooled_atom_component_rmse": 0.07011817113358805
+      },
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": {
+        "n": 17,
+        "median": 0.1855086659039173,
+        "min": 0.07837192093468899,
+        "max": 0.9879934575790825,
+        "pooled_atom_component_rmse": 0.37193454805810744
+      },
+      "oct_minus_Dec_TOTEN_meV_atom": {
+        "n": 17,
+        "median": 2.9140629685089596,
+        "min": 1.5845160457101954,
+        "max": 3.551172536155889
+      },
+      "oct_minus_Dec_sigma0_meV_atom": {
+        "n": 17,
+        "median": 2.1942635567172584,
+        "min": 0.9438378080248601,
+        "max": 2.937938537422191
+      },
+      "stress_maxabs_GPa": {
+        "n": 17,
+        "median": 0.4121154739590748,
+        "min": 0.1908098101803135,
+        "max": 0.5839063315153606
+      }
+    },
+    "DONE": {
+      "frames": 13,
+      "F_oct_vs_Dec_component_rmse": {
+        "n": 13,
+        "median": 0.0012388195353746888,
+        "min": 0.0005771460438251123,
+        "max": 0.005495734161389818,
+        "pooled_atom_component_rmse": 0.002968587800067364
+      },
+      "F_oct_vs_GRACE_component_rmse": {
+        "n": 13,
+        "median": 0.04629340174053895,
+        "min": 0.008628351263805116,
+        "max": 0.11193898364309463,
+        "pooled_atom_component_rmse": 0.06515872420785108
+      },
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": {
+        "n": 13,
+        "median": 0.1264019241745135,
+        "min": 0.07837192093468899,
+        "max": 0.9879934575790825,
+        "pooled_atom_component_rmse": 0.3257582028916353
+      },
+      "oct_minus_Dec_TOTEN_meV_atom": {
+        "n": 13,
+        "median": 2.758912690839388,
+        "min": 1.5845160457101954,
+        "max": 3.551172536155889
+      },
+      "oct_minus_Dec_sigma0_meV_atom": {
+        "n": 13,
+        "median": 2.0301254838683587,
+        "min": 0.9438378080248601,
+        "max": 2.937938537422191
+      },
+      "stress_maxabs_GPa": {
+        "n": 13,
+        "median": 0.40702321486604925,
+        "min": 0.1908098101803135,
+        "max": 0.5698489817451378
+      }
+    },
+    "PARTIAL": {
+      "frames": 4,
+      "F_oct_vs_Dec_component_rmse": {
+        "n": 4,
+        "median": 0.00490912290965336,
+        "min": 0.002821479306884993,
+        "max": 0.005266491508827099,
+        "pooled_atom_component_rmse": 0.004586840771776132
+      },
+      "F_oct_vs_GRACE_component_rmse": {
+        "n": 4,
+        "median": 0.08485165157601118,
+        "min": 0.07957695690639979,
+        "max": 0.08718157389938262,
+        "pooled_atom_component_rmse": 0.08412847182882335
+      },
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": {
+        "n": 4,
+        "median": 0.3030471604750408,
+        "min": 0.28212059135935896,
+        "max": 0.8324689589591261,
+        "pooled_atom_component_rmse": 0.4920464097616227
+      },
+      "oct_minus_Dec_TOTEN_meV_atom": {
+        "n": 4,
+        "median": 3.4413124628923932,
+        "min": 3.144982237781215,
+        "max": 3.468622343749672
+      },
+      "oct_minus_Dec_sigma0_meV_atom": {
+        "n": 4,
+        "median": 2.6381083202725595,
+        "min": 2.421166211662254,
+        "max": 2.8303412846613085
+      },
+      "stress_maxabs_GPa": {
+        "n": 4,
+        "median": 0.5127529308450738,
+        "min": 0.358806420528111,
+        "max": 0.5839063315153606
+      }
+    }
+  },
+  "same_geometry": [
+    {
+      "config_id": "sqs_mod/alpha_Ti_Al19Ti94Zr15@bec70cc0cda77fdb",
+      "source": "sqs_mod/alpha_Ti_Al19Ti94Zr15",
+      "geometry_sha256": "bec70cc0cda77fdb433ee6e5e447821040e328bcbf18ddd595571b8295e03b05",
+      "step0": 0,
+      "october_status": "PARTIAL",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 2.825752968750095,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.468622343749672,
+      "F_oct_vs_Dec_component_rmse": 0.004833292674473619,
+      "stress_maxabs_GPa": 0.5517021259999998,
+      "F_oct_vs_GRACE_component_rmse": 0.07957695690639979,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.3002065581437884
+    },
+    {
+      "config_id": "defect/gamma_TiAl_prototype_complexes_complexes_53@9ca87fca297490c2",
+      "source": "defect/gamma_TiAl_prototype_complexes_complexes_53",
+      "geometry_sha256": "9ca87fca297490c226bf295dd68d3c664e6af479f9a03dfb437933f7a90ed8b7",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 107,
+      "oct_minus_Dec_sigma0_meV_atom": 1.5948696044280406,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.1412885203965732,
+      "F_oct_vs_Dec_component_rmse": 0.0007738666109441153,
+      "stress_maxabs_GPa": 0.4057952389789433,
+      "F_oct_vs_GRACE_component_rmse": 0.020455836434718287,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.0797611459349676
+    },
+    {
+      "config_id": "defect/gamma_TiAl_prototype_substitution_single_41@14033ebf083f13cc",
+      "source": "defect/gamma_TiAl_prototype_substitution_single_41",
+      "geometry_sha256": "14033ebf083f13cc5b2e22024c6015a11f40e37c13bb4819e19cdab56d2752c1",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 108,
+      "oct_minus_Dec_sigma0_meV_atom": 1.6227905235647693,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.1822310246509207,
+      "F_oct_vs_Dec_component_rmse": 0.0007175971076956746,
+      "stress_maxabs_GPa": 0.40702321486604925,
+      "F_oct_vs_GRACE_component_rmse": 0.008628351263805116,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.08393333307269975
+    },
+    {
+      "config_id": "defect/gamma_TiAl_sqs_substitution_base_3104@3995ffa6580c8550",
+      "source": "defect/gamma_TiAl_sqs_substitution_base_3104",
+      "geometry_sha256": "3995ffa6580c85508bf661361f8f922b915de5a58123422be36f094b09a0ca55",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 2.218224777107203,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.7532881308145463,
+      "F_oct_vs_Dec_component_rmse": 0.0011566390077768554,
+      "stress_maxabs_GPa": 0.344271835033108,
+      "F_oct_vs_GRACE_component_rmse": 0.03486803536099868,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.12068784681711671
+    },
+    {
+      "config_id": "defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "source": "defect/D022_Al3Ti_prototype_substitution_single_148",
+      "geometry_sha256": "957a84f8874eab46bc1dc2c8571e2266257b1c64f0133716b7952963ff9ff47a",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 144,
+      "oct_minus_Dec_sigma0_meV_atom": 2.6053334128440673,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.9140629685089596,
+      "F_oct_vs_Dec_component_rmse": 0.004529044535380578,
+      "stress_maxabs_GPa": 0.22879143402406615,
+      "F_oct_vs_GRACE_component_rmse": 0.02151342631680563,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.0926989502620188
+    },
+    {
+      "config_id": "defect/beta_Ti_sqs_vacancy_0.04_1477@63d258d64036be8f",
+      "source": "defect/beta_Ti_sqs_vacancy_0.04_1477",
+      "geometry_sha256": "63d258d64036be8f2176e37f056fb4ec4061cf9538de7872fc3628da51a563c6",
+      "step0": 0,
+      "october_status": "PARTIAL",
+      "natoms": 123,
+      "oct_minus_Dec_sigma0_meV_atom": 2.421166211662254,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.4252061581313002,
+      "F_oct_vs_Dec_component_rmse": 0.002821479306884993,
+      "stress_maxabs_GPa": 0.358806420528111,
+      "F_oct_vs_GRACE_component_rmse": 0.08446222069992683,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.30588776280629326
+    },
+    {
+      "config_id": "defect/alpha_Ti_sqs_interstitial_base_1609@574760980f25b273",
+      "source": "defect/alpha_Ti_sqs_interstitial_base_1609",
+      "geometry_sha256": "574760980f25b273b2486cd4ff16f60e93773a10db31ecbe22156c6c46578791",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 129,
+      "oct_minus_Dec_sigma0_meV_atom": 0.9438378080248601,
+      "oct_minus_Dec_TOTEN_meV_atom": 1.5845160457101954,
+      "F_oct_vs_Dec_component_rmse": 0.0036152969946590227,
+      "stress_maxabs_GPa": 0.510870286073346,
+      "F_oct_vs_GRACE_component_rmse": 0.11193898364309463,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.9879934575790825
+    },
+    {
+      "config_id": "defect/gamma_TiAl_sqs_complexes_complexes_3115@9d21761ce30963e9",
+      "source": "defect/gamma_TiAl_sqs_complexes_complexes_3115",
+      "geometry_sha256": "9d21761ce30963e9cf942759d947dfdc147ce6d7ba0f51eb76ca5944a658aba6",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 127,
+      "oct_minus_Dec_sigma0_meV_atom": 2.1942635567172584,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.7626878262525874,
+      "F_oct_vs_Dec_component_rmse": 0.001199567696598202,
+      "stress_maxabs_GPa": 0.3440259065193694,
+      "F_oct_vs_GRACE_component_rmse": 0.037977804953392896,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.1264019241745135
+    },
+    {
+      "config_id": "defect/alpha_Ti_sqs_antisite_0.02_2776@e62af4634f4f1830",
+      "source": "defect/alpha_Ti_sqs_antisite_0.02_2776",
+      "geometry_sha256": "e62af4634f4f1830467313349420bf4f256949adbda4957c393d9a02888f063e",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 2.575610089731839,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.185385117825845,
+      "F_oct_vs_Dec_component_rmse": 0.005495734161389818,
+      "stress_maxabs_GPa": 0.5163827822318595,
+      "F_oct_vs_GRACE_component_rmse": 0.08948881361293258,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.2882788102962859
+    },
+    {
+      "config_id": "defect/gamma_TiAl_sqs_substitution_0.02_3148@50f272aedda6ee4a",
+      "source": "defect/gamma_TiAl_sqs_substitution_0.02_3148",
+      "geometry_sha256": "50f272aedda6ee4ade2d7a713f569b95682edb5b0a2012ad63ad733a0f40a0fd",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 2.083863474880765,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.758912690839388,
+      "F_oct_vs_Dec_component_rmse": 0.0009355513965524959,
+      "stress_maxabs_GPa": 0.38261268297066064,
+      "F_oct_vs_GRACE_component_rmse": 0.04629340174053895,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.10397691946245208
+    },
+    {
+      "config_id": "defect/alpha_Ti_sqs_antisite_base_2013@093e2cbe4abe2f02",
+      "source": "defect/alpha_Ti_sqs_antisite_base_2013",
+      "geometry_sha256": "093e2cbe4abe2f0228ece089076f7d9b000dffec9920d8b743a5b36c3ad86ac2",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 2.937938537422191,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.551172536155889,
+      "F_oct_vs_Dec_component_rmse": 0.005460186374403374,
+      "stress_maxabs_GPa": 0.49129805834610213,
+      "F_oct_vs_GRACE_component_rmse": 0.08269638882186378,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.31445591348349244
+    },
+    {
+      "config_id": "defect/fcc_Al_sqs_substitution_0.02_4541@eb12a79803663764",
+      "source": "defect/fcc_Al_sqs_substitution_0.02_4541",
+      "geometry_sha256": "eb12a79803663764d30e38ad79e6983b264907dcac3a6cd35ebfa57d62ce08ad",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 108,
+      "oct_minus_Dec_sigma0_meV_atom": 2.0301254838683587,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.346725115681162,
+      "F_oct_vs_Dec_component_rmse": 0.0005771460438251123,
+      "stress_maxabs_GPa": 0.1908098101803135,
+      "F_oct_vs_GRACE_component_rmse": 0.03753188587413082,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.07837192093468899
+    },
+    {
+      "config_id": "defect/alpha_Ti_sqs_vacancy_0.04_2487@891a7c739b25d273",
+      "source": "defect/alpha_Ti_sqs_vacancy_0.04_2487",
+      "geometry_sha256": "891a7c739b25d273e75709b58eaf333005bec0fe9f037d5df20a2e65873820ed",
+      "step0": 0,
+      "october_status": "PARTIAL",
+      "natoms": 123,
+      "oct_minus_Dec_sigma0_meV_atom": 2.450463671795024,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.144982237781215,
+      "F_oct_vs_Dec_component_rmse": 0.005266491508827099,
+      "stress_maxabs_GPa": 0.4738037356901478,
+      "F_oct_vs_GRACE_component_rmse": 0.08718157389938262,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.28212059135935896
+    },
+    {
+      "config_id": "defect/beta_Ti_sqs_substitution_0.02_1463@7c4892965aa382c2",
+      "source": "defect/beta_Ti_sqs_substitution_0.02_1463",
+      "geometry_sha256": "7c4892965aa382c2160b19d83c3e6562d5466ae3c5abecae2e67d1b42c862346",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 1.452606118524713,
+      "oct_minus_Dec_TOTEN_meV_atom": 2.612388703980173,
+      "F_oct_vs_Dec_component_rmse": 0.0012388195353746888,
+      "stress_maxabs_GPa": 0.4121154739590748,
+      "F_oct_vs_GRACE_component_rmse": 0.08790043094924926,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.15547142994052637
+    },
+    {
+      "config_id": "defect/beta_Ti_sqs_antisite_0.02_1086@affdbc6f68d0fe39",
+      "source": "defect/beta_Ti_sqs_antisite_0.02_1086",
+      "geometry_sha256": "affdbc6f68d0fe39d86c8d8b803df9626d42f1c53e3269034de7a32d0af279d1",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 1.83482657387124,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.035557532403921,
+      "F_oct_vs_Dec_component_rmse": 0.001936442770913021,
+      "stress_maxabs_GPa": 0.4669582103927167,
+      "F_oct_vs_GRACE_component_rmse": 0.0772698275131104,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.1855086659039173
+    },
+    {
+      "config_id": "defect/alpha_Ti_sqs_complexes_complexes_2567@7d5ff9ed299b5ac4",
+      "source": "defect/alpha_Ti_sqs_complexes_complexes_2567",
+      "geometry_sha256": "7d5ff9ed299b5ac4beade5447c94a1109cd7d7b93d6b1e04003e7acac2842581",
+      "step0": 0,
+      "october_status": "PARTIAL",
+      "natoms": 128,
+      "oct_minus_Dec_sigma0_meV_atom": 2.8303412846613085,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.457418767653486,
+      "F_oct_vs_Dec_component_rmse": 0.0049849531448331,
+      "stress_maxabs_GPa": 0.5839063315153606,
+      "F_oct_vs_GRACE_component_rmse": 0.08524108245209555,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.8324689589591261
+    },
+    {
+      "config_id": "defect/beta_Ti_sqs_vacancy_0.02_416@52d546301922e7f0",
+      "source": "defect/beta_Ti_sqs_vacancy_0.02_416",
+      "geometry_sha256": "52d546301922e7f0435cc9d220974e6a19a890abaf9ce2aa7776709d81d9477d",
+      "step0": 0,
+      "october_status": "DONE",
+      "natoms": 126,
+      "oct_minus_Dec_sigma0_meV_atom": 2.0198916787593126,
+      "oct_minus_Dec_TOTEN_meV_atom": 3.365099115642676,
+      "F_oct_vs_Dec_component_rmse": 0.0022356222265908546,
+      "stress_maxabs_GPa": 0.5698489817451378,
+      "F_oct_vs_GRACE_component_rmse": 0.07509132593141056,
+      "F_oct_vs_Dec_plus_GRACE_component_rmse": 0.22288977213210068
+    }
+  ],
+  "source_sha256": {
+    "analysis/fm_pair_panel/refs/legacy_fast_202610/fast_dataset_log.extxyz.gz": "93f852d9cdcfc7e8da18345945813229ccd3be536d0de3f7ef67eec9fe442820",
+    "analysis/fm_pair_panel/refs/legacy_fast_202610/fast_dataset_collector.py": "79c0ddf42c2af9697ac8a93441fa02b3333018e15c514c6cd93af2c50d5b91fc",
+    "analysis/fm_pair_panel/refs/legacy_fast_202610/dft_analysis_step2.csv": "4b362020e15fff599dd7e16c3d2377d1a6568957b746d6813f06183ac22f9a6c",
+    "analysis/fm_pair_panel/refs/legacy_fast_202610/overlap_vs_primary.csv": "7a066f02d4a78d47c5708e00c7b5ffa1a47550fe390f64c21c8a57bfaa07190b",
+    "joint_ft/source_audit/accepted_sqs/holdout.extxyz": "7ec964766c1f2cf1d78dd52205bc766b3f0e4f8b95e06677cb4465503d85dada",
+    "analysis/fm_pair_panel/grace_run/evaluation.jsonl": "3313598f6cc768b3c6aa4ac5c76a40c4cbc2acbc0ae702c37fa6e7fef8f19057",
+    "analysis/fm_pair_panel/grace_run/secondary/secondary_inputs.jsonl": "e33f8d1e206b54e3871b743cdf66c69adc7dab4104d58682387dd1638eedc547"
+  }
+}

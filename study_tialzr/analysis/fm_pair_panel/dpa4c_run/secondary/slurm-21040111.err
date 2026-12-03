@@ -1,0 +1,8 @@
+[2026-12-03 12:07:07,348] DEEPMD INFO    DeePMD-kit backend: pt_expt (PyTorch Exportable)
+[2026-12-03 12:07:07,913] DEEPMD WARNING Requested lower_kind='nlist' is being OVERRIDDEN to 'graph': the dense (nlist) lower is deprecated in the pt_expt backend and this model is graph-lower capable. The frozen artifact will be a graph-kind .pt2, and its outputs may differ slightly from the dense lower.
+[2026-12-03 12:07:31,011] DEEPMD INFO    Compiling the AOTInductor package for cpu (the slowest freeze stage; typically several minutes)...
+/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[2026-12-03 12:08:46,567] DEEPMD INFO    Saved frozen model to model.pt2 (lower_kind=graph)
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.

@@ -1,0 +1,27 @@
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1203 15:37:17.766000 2265856 /misc/home4/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+Fatal Python error: Segmentation fault
+
+Current thread 0x0000145cb577f400 (most recent call first):
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/torch/export/pt2_archive/_package.py", line 733 in __call__
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/pt_expt/infer/deep_eval.py", line 2530 in _eval_model_graph
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/pt_expt/infer/deep_eval.py", line 1950 in _eval_model
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/utils/batch_size.py", line 199 in execute_with_batch_size
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/utils/batch_size.py", line 126 in execute
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/utils/batch_size.py", line 228 in execute_all
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/pt_expt/infer/deep_eval.py", line 1358 in eval_func
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/pt_expt/infer/deep_eval.py", line 1319 in eval
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/infer/deep_pot.py", line 206 in eval
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/deepmd/calculator.py", line 143 in calculate
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/ase/calculators/calculator.py", line 517 in get_property
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/ase/calculators/abc.py", line 25 in get_potential_energy
+  File "/home/u2626/.conda/envs/ase_deepmd_fit_dp4/lib/python3.13/site-packages/ase/atoms.py", line 1971 in get_potential_energy
+  File "/misc/home6/u2626/tialzr-air-cpu-graph-20261203-01/evaluate.py", line 23 in prediction
+  File "/misc/home6/u2626/tialzr-air-cpu-graph-20261203-01/graph_check.py", line 38 in one
+  File "/misc/home6/u2626/tialzr-air-cpu-graph-20261203-01/graph_check.py", line 81 in main
+  File "/misc/home6/u2626/tialzr-air-cpu-graph-20261203-01/graph_check.py", line 107 in <module>
+
+Extension modules: numpy._core._multiarray_umath, numpy.linalg._umath_linalg, torch._C, torch._C._dynamo.autograd_compiler, torch._C._dynamo.eval_frame, torch._C._dynamo.guards, torch._C._dynamo.utils, torch._C._fft, torch._C._linalg, torch._C._nested, torch._C._nn, torch._C._sparse, torch._C._special, _cyutility, scipy._cyutility, scipy._lib._ccallback_c, scipy.special._ufuncs_cxx, scipy.linalg._fblas, scipy.linalg._flapack, scipy.linalg._batched_linalg, numpy.random._common, numpy.random.bit_generator, numpy.random._bounded_integers, numpy.random._pcg64, numpy.random._generator, numpy.random._mt19937, numpy.random._philox, numpy.random._sfc64, numpy.random.mtrand, charset_normalizer.md, charset_normalizer.cd, scipy.linalg._cythonized_array_utils, scipy.linalg._solve_toeplitz, scipy.linalg._internal_matfuncs, scipy.linalg._linalg_pythran, scipy.linalg.cython_blas, scipy.linalg.cython_lapack, scipy.linalg._decomp_update, scipy.special._ellip_harm_2, scipy.special._special_ufuncs, scipy.special._gufuncs, scipy.special._ufuncs, scipy.special._specfun, scipy.special._comb, scipy.integrate._odepack, scipy.integrate._quadpack, scipy.integrate._vode, scipy.integrate._dop, scipy.sparse._sparsetools, _csparsetools, scipy.sparse._csparsetools, scipy.sparse.linalg._dsolve._superlu, scipy.sparse.linalg._eigen.arpack._arpacklib, scipy.sparse.linalg._propack, scipy.optimize._group_columns, scipy._lib.messagestream, scipy.optimize._trlib._trlib, scipy.optimize._lbfgsb, _moduleTNC, scipy.optimize._moduleTNC, scipy.optimize._slsqplib, scipy.optimize._minpack, scipy.optimize._lsq.givens_elimination, scipy.optimize._zeros, scipy._lib._uarray._uarray, scipy.linalg._decomp_interpolative, scipy.optimize._bglu_dense, scipy.optimize._lsap, scipy.spatial._ckdtree, scipy.spatial._hausdorff, scipy.spatial._distance_wrap, scipy.spatial._qhull, scipy.spatial._voronoi, scipy.spatial.transform._rotation_cy, scipy.spatial.transform._rigid_transform_cy, scipy.optimize._direct, yaml._yaml, h5py._errors, h5py.defs, h5py._objects, h5py.h5, h5py.utils, h5py.h5t, h5py.h5s, h5py.h5ac, h5py.h5p, h5py.h5r, h5py._npystrings, h5py._proxy, h5py._conv, h5py.h5z, h5py.h5a, h5py.h5d, h5py.h5ds, h5py.h5g, h5py.h5i, h5py.h5o, h5py.h5f, h5py.h5fd, h5py.h5pl, h5py.h5l, h5py._selector, lmdb.cpython, msgpack._cmsgpack, scipy.interpolate._fitpack, scipy.interpolate._dierckx, scipy.interpolate._ppoly, scipy.interpolate._interpnd, scipy.interpolate._rbfinterp_pythran, scipy.interpolate._rgi_cython, markupsafe._speedups (total: 111)
+/misc/home6/u2626/tialzr-air-cpu-graph-20261203-01/graph_stage.sh: line 15: 2265856 Segmentation fault      (core dumped) "$ENV/bin/python" "$R/graph_check.py" "$name" accepted
+srun: error: tesla31: task 0: Exited with exit code 139

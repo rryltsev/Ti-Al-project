@@ -1,0 +1,61 @@
+{
+  "VASP_export": "fast_dataset_log.extxyz, 2026-10-17, values from ASE vasp-xml; exact historical energy convention and per-step SCF unverified",
+  "generator_allowed_status": [
+    "DONE",
+    "PARTIAL"
+  ],
+  "no_SCF_filter": true,
+  "matched_six_all_audit_status": "DONE",
+  "four_liquids_single_step_final_energy_matches_october_audit": true,
+  "two_strains_initial_of_four_steps": true,
+  "geometry_match": "identical species under one-to-one periodic permutation, max site distance <=2e-6 Angstrom and cell component <=2e-6 Angstrom",
+  "original_output_for_six_in_current_directories": false,
+  "current_DEC_template_not_proof_of_legacy_settings": true,
+  "template_notes": "INCAR_SPE (mtime 2026-11-19) ENCUT=520 eV, PREC=Accurate, ISMEAR=0, SIGMA=0.05 eV, EDIFF=1e-6. April templates PAW Al, Ti_pv, Zr_sv, Si. October audit checks POSCAR/POTCAR species. Original source PAW hashes, cutoff, kpoints and smearing are unconfirmed for these six.",
+  "old_grace_comparison": {
+    "archived_full_log_comparison.extxyz.gz": {
+      "strain/Ti5Si3_prototype_volume_0.96_3571": {
+        "source_archived": "POSCAR_Ti5Si3_prototype_volume_0.96_3571",
+        "secondary_minus_archive_meV_atom": 49.7275672634796,
+        "forces_component_rmse_eV_A": 0.008432029641024307
+      },
+      "liquid/TiAlZrSi_equilibrium_5458": {
+        "source_archived": "POSCAR_TiAlZrSi_equilibrium_5458",
+        "secondary_minus_archive_meV_atom": 40.67649788179665,
+        "forces_component_rmse_eV_A": 0.09216023336425921
+      },
+      "liquid/TiAlZrSi_compressed_3848": {
+        "source_archived": "POSCAR_TiAlZrSi_compressed_3848",
+        "secondary_minus_archive_meV_atom": 38.80855239493826,
+        "forces_component_rmse_eV_A": 0.10507416468449678
+      },
+      "liquid/TiAlZrSi_compressed_6161": {
+        "source_archived": "POSCAR_TiAlZrSi_compressed_6161",
+        "secondary_minus_archive_meV_atom": 41.78908074010451,
+        "forces_component_rmse_eV_A": 0.10731903650782539
+      }
+    },
+    "archived_grace_final_comparison.extxyz.gz": {
+      "strain/Ti5Si3_prototype_volume_0.96_3571": {
+        "source_archived": "POSCAR_Ti5Si3_prototype_volume_0.96_3571",
+        "secondary_minus_archive_meV_atom": 49.7275672634796,
+        "forces_component_rmse_eV_A": 0.008432029641024307
+      },
+      "liquid/TiAlZrSi_equilibrium_5458": {
+        "source_archived": "POSCAR_TiAlZrSi_equilibrium_5458",
+        "secondary_minus_archive_meV_atom": 40.67649788179665,
+        "forces_component_rmse_eV_A": 0.09216023336425921
+      },
+      "liquid/TiAlZrSi_compressed_3848": {
+        "source_archived": "POSCAR_TiAlZrSi_compressed_3848",
+        "secondary_minus_archive_meV_atom": 38.80855239493826,
+        "forces_component_rmse_eV_A": 0.10507416468449678
+      },
+      "liquid/TiAlZrSi_compressed_6161": {
+        "source_archived": "POSCAR_TiAlZrSi_compressed_6161",
+        "secondary_minus_archive_meV_atom": 41.78908074010451,
+        "forces_component_rmse_eV_A": 0.10731903650782539
+      }
+    }
+  }
+}

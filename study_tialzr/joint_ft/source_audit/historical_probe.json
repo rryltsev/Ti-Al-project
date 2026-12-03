@@ -1,0 +1,50 @@
+{
+  "sha256": {
+    "/misc/home6/u2626/vasp_grace_pipline/gamma_Ti0.5Al0.5/INCAR": "92cf8876b3630adf446e8924b5e66def7a4b2e75e1050dee39f02b225e97a2d7",
+    "/misc/home6/u2626/vasp_grace_pipline/gamma_Ti0.5Al0.5/OUTCAR": "4cf284553408b728eded515fa80b4c1189396986ce377a9d3e982316e7e4f6f3",
+    "/misc/home6/u2626/vasp_grace_pipline/gamma_Ti0.5Al0.5/vasprun.xml": "c13883793499639e1ca5ede7ce8558f68b6c03e539dcca52ff7d13e685cfea8e",
+    "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_initial/INCAR_FULL": "92cf8876b3630adf446e8924b5e66def7a4b2e75e1050dee39f02b225e97a2d7",
+    "/misc/home4/u2626/SOFT/vasp.6.6.1_grace/src/main.F": "205f3b9c6b31d1237347762c64c6aec136b0f9f8d513207503c03e1f69277d82"
+  },
+  "incar_trial": [
+    "PREC   = Normal #Accurate",
+    "ENCUT  = 300    #520",
+    "EDIFF  = 1E-6",
+    "EDIFFG = -0.02",
+    "ISMEAR = 0",
+    "SIGMA  = 0.05",
+    "NELM   = 100",
+    "NELMIN = 2",
+    "ML_MODE = delta",
+    "ML_TYPE = grace",
+    "ML_GRACE_MODEL = /home/u2626/_scratch2/ml_models/grace/GRACE-2L-OMAT-large-ft-AM"
+  ],
+  "incar_template": [
+    "PREC   = Normal #Accurate",
+    "ENCUT  = 300    #520",
+    "EDIFF  = 1E-6",
+    "EDIFFG = -0.02",
+    "ISMEAR = 0",
+    "SIGMA  = 0.05",
+    "NELM   = 100",
+    "NELMIN = 2",
+    "ML_MODE = delta",
+    "ML_TYPE = grace",
+    "ML_GRACE_MODEL = /home/u2626/_scratch2/ml_models/grace/GRACE-2L-OMAT-large-ft-AM"
+  ],
+  "slurm_job": "20929738",
+  "ionic_steps": [
+    {
+      "n_scf": 34,
+      "energies": {
+        "e_fr_energy": -1544.51374277,
+        "e_wo_entrp": -1544.24484594,
+        "e_0_energy": -1544.37929436
+      }
+    }
+  ],
+  "ase_version": "3.29.0",
+  "ase_default_energy_eV": -1544.37929436,
+  "ase_force_consistent_eV": -1544.51374277,
+  "XML_OUTCAR_force_maxdiff_eV_A": 5.00000000000002e-07
+}

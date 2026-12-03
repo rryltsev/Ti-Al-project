@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "model": "/misc/home6/u2626/tial-fm-panel-20261203-air-01/job-21040084/air-t2.pt2",
+  "model_sha256": "c4f53a2c37923c96d4f19c6aa965b220c6aeb1776ee649a47d5aff6a71a4f42a",
+  "source": "/misc/home4/u2626/scratch2_store/ml_models/deepmd/dpa4/models/DPA4-Air-OMat24-v20260805.pt",
+  "source_sha256": "7ac5fb696fc057229ceebc33f31f7a96b2f3616ac5b63a512acd1848f2d41a09",
+  "limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  },
+  "rows": [
+    {
+      "id": "defect/C11b_Al2Ti_sqs_substitution_0.02_3908@03dc74c9bb9b37d4",
+      "errors": {
+        "energy_eV_per_atom": 2.8036687638177682e-08,
+        "force_max_eV_per_A": 5.485293107954092e-06,
+        "stress_max_eV_per_A3": 5.4744335412082457e-08
+      }
+    },
+    {
+      "id": "defect/C11b_Al2Ti_sqs_substitution_0.02_3908@03dc74c9bb9b37d4",
+      "errors": {
+        "energy_eV_per_atom": 2.8036687638177682e-08,
+        "force_max_eV_per_A": 5.485293107954092e-06,
+        "stress_max_eV_per_A3": 5.4744335412082457e-08
+      }
+    },
+    {
+      "id": "defect/C11b_Al2Ti_sqs_interstitial_base_3761@69e79bf62610bed0",
+      "errors": {
+        "energy_eV_per_atom": 1.3337695033626072e-08,
+        "force_max_eV_per_A": 1.3434652762267518e-05,
+        "stress_max_eV_per_A3": 7.24355689388223e-08
+      }
+    },
+    {
+      "id": "basic/Al@3095bf0e97be3380",
+      "errors": {
+        "energy_eV_per_atom": 3.8626603915403734e-07,
+        "force_max_eV_per_A": 6.036428754587533e-07,
+        "stress_max_eV_per_A3": 3.459275437015415e-07
+      }
+    },
+    {
+      "id": "defect/C11b_Al2Ti_sqs_substitution_0.02_3908@03dc74c9bb9b37d4/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 1.4066849018945504e-08,
+        "force_max_eV_per_A": 5.35275530910706e-06,
+        "stress_max_eV_per_A3": 6.157544490265066e-08
+      }
+    }
+  ],
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "versions": {
+    "torch": "2.11.0",
+    "deepmd-kit": "3.2.0",
+    "ase": "3.29.0"
+  },
+  "freeze_triton_level": 2,
+  "job": "21040084"
+}

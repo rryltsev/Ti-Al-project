@@ -1,0 +1,58 @@
+{
+  "job": "21040234",
+  "status": [
+    "97684146315b85f6d1912b5fc4ab9c5b20231042f87dd8ce152566d7952fe352  finetuned-graph.pt2",
+    "d6653854af8bd7ae567ab8f0cea08da177ad9a6a06f7e553c99b6e1133ccee07  pretrained-graph.pt2",
+    "21040234|FAILED|00:12:16|1:0"
+  ],
+  "source_probes": {
+    "pretrained": {
+      "native_cpu_vs_a100": {
+        "energy_eV_atom": 3.324105171906502e-07,
+        "max_force_eV_A": 7.481240153595081e-06,
+        "max_stress_eV_A3": 2.856856275920694e-07
+      },
+      "native_sizes": [
+        144,
+        128,
+        130,
+        144,
+        144,
+        1,
+        2,
+        256
+      ]
+    },
+    "finetuned": {
+      "native_cpu_vs_a100": {
+        "energy_eV_atom": 1.4184759038471385e-07,
+        "max_force_eV_A": 1.5748126138248608e-05,
+        "max_stress_eV_A3": 4.5711071294807226e-07
+      },
+      "native_sizes": [
+        144,
+        128,
+        130,
+        144,
+        144,
+        1,
+        2,
+        256
+      ]
+    }
+  },
+  "files": {
+    "slurm-21040234.out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "persist/hardware.txt": "9bb482d2bb105d04c265f1014e75c1ffca0c5462b0cfb8c5ed928caae586bd28",
+    "persist/pretrained-native.json": "11188cca8022b12d9671bb55c71233a369b04699b301fadba3f84bcc732cded1",
+    "persist/pretrained-21040234.log": "c9008974ac63852d0dbd24cbb0e067b9b6e176ec45731a4180346f3d7f6466c2",
+    "persist/pretrained-convert-21040234.log": "81bda49d032401c7f53568a815197d2539e85bac3c8897796f0a597407bea296",
+    "persist/finetuned-native.json": "4d70ae3988d56b6f52f07116503439d72e6b348c96416e7fac062d154fe3644f",
+    "persist/finetuned-21040234.log": "741027df4da4fd830948d67366378e0367a5ba81b82a1b955b11c0eaf25a5d02",
+    "persist/finetuned-convert-21040234.log": "9d8ffe2cbeb50d9289f29b6bbc1d45bb6fda120e802f651b6714977ae3d731c5"
+  },
+  "remote": "/misc/home6/u2626/tialzr-air-cpu-graph-20261203-01",
+  "passed": false,
+  "code_path": "deepmd.pt_expt.infer.deep_eval._eval_model_graph:2530 > torch.export.pt2_archive._package:733",
+  "result": "Both completed conversion and loaded graph exports, then SIGSEGV before first repetition of the complete 8-row sequence. No pilot products."
+}

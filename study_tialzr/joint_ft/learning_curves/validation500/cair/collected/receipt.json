@@ -1,0 +1,67 @@
+{
+  "job": "21040316",
+  "upstream_job": "21040188",
+  "step": 500,
+  "workdir": "/misc/home6/u2626/tialzr-joint-val500-cair-20261203-01/job-21040316",
+  "slurm": "21040316|COMPLETED|00:02:29|0:0|tesla46",
+  "files": {
+    "checkpoint-with-optimizer.pt": "d998f7575a2ce73962b6d04d1d77b308828330834d3ea89e86ec7796edd7befc",
+    "native.pt": "80340681ad5874d08a385230d8b82e91af796335871bf7edad071cd25274327f",
+    "step500.pt2": "235ba8209df777d081c7c289b38a82e35829cb989a1e886981b5e8c6ccfc2f10",
+    "freeze.log": "a1dce578e3bdeb9e6ae3dc3beb0a231cd21c3680082baf1fb78f46faf09d290f",
+    "acceptance.json": "771b70e11ebb9b5856a26c61c208ee3631f70c658cfb47b6663dd5c983b2aba2",
+    "accept.log": "2373874ff3029fd5c5360f4bd8dc5f47e457b479b29fb63a9c92769e0187642e",
+    "validation.jsonl": "758c7095997ddd97352513e23c728f596bb146835db71d7c422686b6af96bd0c",
+    "validation.log": "1b7998a13c6b6f9fe377a2a8ab92bb3e62383a5857bd30d2a73ceb88cf7eef88",
+    "hardware.txt": "ebaf5fbdeaa710614f705c50fbb44629eea40d386ebda63436d44574ec24f6e3"
+  },
+  "validation_sha256": "38051209f11b4d540764eeb65b40f9274f579c113e618e97020279d8136fd588",
+  "scoring_script_sha256": "79dec73fa87b34f3f3893a223b8e40e102932a7f9313fb2a34aa396113784d56",
+  "metrics": [
+    {
+      "model": "step0",
+      "dimension": "all",
+      "subset": "all",
+      "frames": "51",
+      "groups": "11",
+      "atoms": "7559",
+      "F_RMSE_eV_A": "0.13464077224338622",
+      "F_group_RMSE_eV_A": "0.11903474219185438",
+      "F_Zr_RMSE_eV_A": "0.1840181065471381",
+      "max_site_error_eV_A": "2.0499104508540134",
+      "E_MAE_meV_atom": "",
+      "S_RMSE_GPa": "",
+      "P_RMSE_GPa": ""
+    },
+    {
+      "model": "step500",
+      "dimension": "all",
+      "subset": "all",
+      "frames": "51",
+      "groups": "11",
+      "atoms": "7559",
+      "F_RMSE_eV_A": "0.13172056400027846",
+      "F_group_RMSE_eV_A": "0.11246987293641596",
+      "F_Zr_RMSE_eV_A": "0.17712784339792093",
+      "max_site_error_eV_A": "1.8562834485370991",
+      "E_MAE_meV_atom": "",
+      "S_RMSE_GPa": "",
+      "P_RMSE_GPa": ""
+    },
+    {
+      "model": "step1000",
+      "dimension": "all",
+      "subset": "all",
+      "frames": "51",
+      "groups": "11",
+      "atoms": "7559",
+      "F_RMSE_eV_A": "0.12967043801433256",
+      "F_group_RMSE_eV_A": "0.1096774372942234",
+      "F_Zr_RMSE_eV_A": "0.17613748183649655",
+      "max_site_error_eV_A": "1.3600357680398856",
+      "E_MAE_meV_atom": "",
+      "S_RMSE_GPa": "",
+      "P_RMSE_GPa": ""
+    }
+  ]
+}

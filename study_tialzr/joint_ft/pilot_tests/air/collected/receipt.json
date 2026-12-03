@@ -1,0 +1,53 @@
+{
+  "job": "21040225",
+  "slurm": "21040225|COMPLETED|0:0|00:02:41",
+  "workdir": "/misc/home6/u2626/tialzr-pilot-retest-air-20261203-03/job-21040225",
+  "files": {
+    "finetuned-gamma.json": "4ac6c98b2a9881cf2e325bd5a7c95368a1ebf0d01e768b95948cb1c9003c4382",
+    "finetuned-properties.json": "9bd54c00ba9e9a22e90d6efe923060b2159018016b9123002a46d767ef7194a0",
+    "finetuned-warmup.json": "c0d3e0fbba29ea695324ba82fce3ac5b2c7389d53ac8f25a539557a7e9600594",
+    "pretrained-gamma.json": "ba63350a6eb48c50a2b293c290e1e55930375fe9c54eb8fbd8e172f30bf90607",
+    "pretrained-properties.json": "cbe2c7435289433e90fcc1fb60cb8b613a7a8944c7b9dc0227d95c876e53b636",
+    "pretrained-warmup.json": "078e53387c37ecd957043d5ca6b127bcbea3eb3b0b73a6e95576d2caac823815",
+    "finetuned-legacy_test.jsonl": "d911b49f7f2c36f4321334e787abecc8878952a7fdce52b84c6e425e0653cd03",
+    "finetuned-test.jsonl": "96193058ebc722b23d8a8c5abcf290fd8d189e3080417d5f2557bb145ac867e1",
+    "finetuned-train.jsonl": "40afa0499bc78d6b91fdf71c80eec7203f325b3346fcab03c6f22c1109847838",
+    "finetuned-validation.jsonl": "aa7ab0257f3cc05445d933d8f364695781ae687ad8ac2c70958d107e703000a0",
+    "pretrained-legacy_test.jsonl": "22f88fb94880226809580e1014aa271996e673b4d56c88623ebf6b44f71c3d8d",
+    "pretrained-test.jsonl": "a9e071d726e84a35d4510de0e43915cfc425d73b9d956b55ea34fe4db957e3a2",
+    "pretrained-train.jsonl": "f72660d11fbc2386442181c04fad0df0104bd7c8ea4296eb2ce566c41145a472",
+    "pretrained-validation.jsonl": "169315225c216334acd48a7407fcaefcb42f0d8448abfcc691f314d1b4edb37c",
+    "hardware.txt": "23d92e0908d08616df6052410044b83193b4236be00ac3ae2d921f1b6b946328",
+    "completed.txt": "d97a43edee51a610039afd413b7c82af24e9f7692fac85fbadaee3b239e8e19b"
+  },
+  "coverage": {
+    "pretrained": {
+      "model_sha256": "c4f53a2c37923c96d4f19c6aa965b220c6aeb1776ee649a47d5aff6a71a4f42a",
+      "splits": {
+        "train": 332,
+        "validation": 91,
+        "test": 91,
+        "legacy_test": 49
+      },
+      "phases": 17,
+      "phase_errors": [],
+      "relaxed": 17,
+      "tensors": 12,
+      "gamma_converged": 6
+    },
+    "finetuned": {
+      "model_sha256": "8dd2333948b6cf49f06e6f0a32c08424a824b972d096d01638a38a8540db581b",
+      "splits": {
+        "train": 332,
+        "validation": 91,
+        "test": 91,
+        "legacy_test": 49
+      },
+      "phases": 17,
+      "phase_errors": [],
+      "relaxed": 17,
+      "tensors": 12,
+      "gamma_converged": 6
+    }
+  }
+}

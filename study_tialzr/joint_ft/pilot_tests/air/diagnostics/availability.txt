@@ -1,0 +1,14 @@
+2026-12-03T15:01:46+05:00
+users umtv100 umt umt6 imet-2019-1
+tesla-a101 v100 gpu:a100:2,shard:a100:12 down Node unexpectedly rebooted
+21040225 PENDING N/A (Dependency) afterok:21040223(unfulfilled)
+21040223 PENDING N/A (Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions) (null)
+   State=DOWN ThreadsPerCore=2 TmpDisk=0 Weight=1 Owner=N/A MCS_label=N/A
+   BootTime=2026-12-03T14:51:25 SlurmdStartTime=2026-12-03T14:52:51
+   Reason=Node unexpectedly rebooted [slurm@2026-12-03T14:52:51]
+ReturnToService         = 1
+
+Alternate node eligibility
+test-only exit 1
+sbatch: error: partition hiperf is not available for your account
+allocation failure: Access/permission denied

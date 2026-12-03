@@ -1,0 +1,241 @@
+{
+  "DPA4-Air": {
+    "pretrained": {
+      "model_sha256": "c4f53a2c37923c96d4f19c6aa965b220c6aeb1776ee649a47d5aff6a71a4f42a",
+      "joint_model_sha256": "c4f53a2c37923c96d4f19c6aa965b220c6aeb1776ee649a47d5aff6a71a4f42a",
+      "maxima": {
+        "E_eV_atom": 4.648016049311711e-08,
+        "F_max_component_eV_A": 7.944156492467602e-06,
+        "stress_max_component_eV_A3": 7.165679029742106e-09
+      },
+      "frames": [
+        {
+          "config_id": "defect/C11b_Al2Ti_prototype_interstitial_single_109@6362b0cc2e561df1",
+          "E_eV_atom": 3.278942152102422e-09,
+          "F_max_component_eV_A": 4.4028600435543075e-06,
+          "stress_max_component_eV_A3": 3.624664002971345e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_antisite_0.02_1086@affdbc6f68d0fe39",
+          "E_eV_atom": 4.557659849524498e-08,
+          "F_max_component_eV_A": 1.6969409202260977e-06,
+          "stress_max_component_eV_A3": 7.165679029742106e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_interstitial_0.02_727@5a91c9594ca11365",
+          "E_eV_atom": 4.648016049311711e-08,
+          "F_max_component_eV_A": 7.944156492467602e-06,
+          "stress_max_component_eV_A3": 5.910960003364593e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_substitution_0.02_1463@7c4892965aa382c2",
+          "E_eV_atom": 1.5832483768463135e-08,
+          "F_max_component_eV_A": 1.307600143718446e-06,
+          "stress_max_component_eV_A3": 2.5110106606843208e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.02_416@52d546301922e7f0",
+          "E_eV_atom": 4.375737810891772e-09,
+          "F_max_component_eV_A": 1.5032025260097726e-06,
+          "stress_max_component_eV_A3": 4.207987866142182e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.04_1477@63d258d64036be8f",
+          "E_eV_atom": 2.6046745176237774e-09,
+          "F_max_component_eV_A": 1.0815156201715581e-06,
+          "stress_max_component_eV_A3": 2.792579425515973e-09
+        }
+      ]
+    },
+    "finetuned": {
+      "model_sha256": "8dd2333948b6cf49f06e6f0a32c08424a824b972d096d01638a38a8540db581b",
+      "joint_model_sha256": "8dd2333948b6cf49f06e6f0a32c08424a824b972d096d01638a38a8540db581b",
+      "maxima": {
+        "E_eV_atom": 4.3872457284193775e-08,
+        "F_max_component_eV_A": 4.850335285147556e-06,
+        "stress_max_component_eV_A3": 1.0885218428013932e-08
+      },
+      "frames": [
+        {
+          "config_id": "defect/C11b_Al2Ti_prototype_interstitial_single_109@6362b0cc2e561df1",
+          "E_eV_atom": 6.8840617957752425e-09,
+          "F_max_component_eV_A": 4.850335285147556e-06,
+          "stress_max_component_eV_A3": 5.030897452101835e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_antisite_0.02_1086@affdbc6f68d0fe39",
+          "E_eV_atom": 2.523302100598812e-08,
+          "F_max_component_eV_A": 1.5057692337450135e-06,
+          "stress_max_component_eV_A3": 3.06815785711817e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_interstitial_0.02_727@5a91c9594ca11365",
+          "E_eV_atom": 4.3872457284193775e-08,
+          "F_max_component_eV_A": 2.9155383458601136e-06,
+          "stress_max_component_eV_A3": 1.0885218428013932e-08
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_substitution_0.02_1463@7c4892965aa382c2",
+          "E_eV_atom": 8.789356797933578e-09,
+          "F_max_component_eV_A": 1.2877252828502606e-06,
+          "stress_max_component_eV_A3": 7.49583112637578e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.02_416@52d546301922e7f0",
+          "E_eV_atom": 2.8028374626522972e-08,
+          "F_max_component_eV_A": 1.1981446732534096e-06,
+          "stress_max_component_eV_A3": 6.393571002488718e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.04_1477@63d258d64036be8f",
+          "E_eV_atom": 4.0584463414137926e-08,
+          "F_max_component_eV_A": 1.0103649401571602e-06,
+          "stress_max_component_eV_A3": 5.259697306056292e-09
+        }
+      ]
+    },
+    "lora16": {
+      "model_sha256": "77af885893df0dbdf8bac9e89fed26f3d97687a33342f48e0dcba55f3e2c078d",
+      "joint_model_sha256": "77af885893df0dbdf8bac9e89fed26f3d97687a33342f48e0dcba55f3e2c078d",
+      "maxima": {
+        "E_eV_atom": 3.1364540899953536e-08,
+        "F_max_component_eV_A": 3.171516084421455e-06,
+        "stress_max_component_eV_A3": 1.0632751673046725e-08
+      },
+      "frames": [
+        {
+          "config_id": "defect/C11b_Al2Ti_prototype_interstitial_single_109@6362b0cc2e561df1",
+          "E_eV_atom": 3.1364540899953536e-08,
+          "F_max_component_eV_A": 2.1689838778371495e-06,
+          "stress_max_component_eV_A3": 3.2365097997136503e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_antisite_0.02_1086@affdbc6f68d0fe39",
+          "E_eV_atom": 3.346940502524376e-09,
+          "F_max_component_eV_A": 1.3207406936999178e-06,
+          "stress_max_component_eV_A3": 1.0632751673046725e-08
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_interstitial_0.02_727@5a91c9594ca11365",
+          "E_eV_atom": 7.851765705988958e-09,
+          "F_max_component_eV_A": 3.171516084421455e-06,
+          "stress_max_component_eV_A3": 6.433047615439502e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_substitution_0.02_1463@7c4892965aa382c2",
+          "E_eV_atom": 2.9103830456733704e-11,
+          "F_max_component_eV_A": 1.272519739359268e-06,
+          "stress_max_component_eV_A3": 7.174444049268258e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.02_416@52d546301922e7f0",
+          "E_eV_atom": 1.3777660945105175e-08,
+          "F_max_component_eV_A": 1.3632206901093014e-06,
+          "stress_max_component_eV_A3": 2.9151085902817675e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.04_1477@63d258d64036be8f",
+          "E_eV_atom": 8.540909464766339e-09,
+          "F_max_component_eV_A": 1.0829863867911627e-06,
+          "stress_max_component_eV_A3": 7.263635470931926e-09
+        }
+      ]
+    }
+  },
+  "DPA4C-Air": {
+    "pretrained": {
+      "model_sha256": "37f06df90e2962c65c22722013c7e22023170ce8f2cb069a200f8ce482d66bb7",
+      "joint_model_sha256": "37f06df90e2962c65c22722013c7e22023170ce8f2cb069a200f8ce482d66bb7",
+      "maxima": {
+        "E_eV_atom": 5.572791991195058e-09,
+        "F_max_component_eV_A": 5.071306077297777e-07,
+        "stress_max_component_eV_A3": 1.2263919463295636e-09
+      },
+      "frames": [
+        {
+          "config_id": "defect/C11b_Al2Ti_prototype_interstitial_single_109@6362b0cc2e561df1",
+          "E_eV_atom": 5.218839865126368e-09,
+          "F_max_component_eV_A": 5.071306077297777e-07,
+          "stress_max_component_eV_A3": 1.2263919463295636e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_antisite_0.02_1086@affdbc6f68d0fe39",
+          "E_eV_atom": 4.190951585769653e-09,
+          "F_max_component_eV_A": 3.1705712899565697e-07,
+          "stress_max_component_eV_A3": 5.295649154108718e-10
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_interstitial_0.02_727@5a91c9594ca11365",
+          "E_eV_atom": 2.750983605018029e-09,
+          "F_max_component_eV_A": 2.2754102246835828e-07,
+          "stress_max_component_eV_A3": 9.126011682458746e-10
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_substitution_0.02_1463@7c4892965aa382c2",
+          "E_eV_atom": 3.725290298461914e-09,
+          "F_max_component_eV_A": 3.226159606128931e-07,
+          "stress_max_component_eV_A3": 2.9951950294981877e-10
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.02_416@52d546301922e7f0",
+          "E_eV_atom": 3.784421890500992e-09,
+          "F_max_component_eV_A": 2.477318048477173e-07,
+          "stress_max_component_eV_A3": 6.29317828751419e-10
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.04_1477@63d258d64036be8f",
+          "E_eV_atom": 5.572791991195058e-09,
+          "F_max_component_eV_A": 3.7224890547804534e-07,
+          "stress_max_component_eV_A3": 3.2199072748373414e-10
+        }
+      ]
+    },
+    "finetuned": {
+      "model_sha256": "03256c18d6a4e0d528899c2e1c20b3c9b4768efe1e29ee2483d452acde044d0e",
+      "joint_model_sha256": "03256c18d6a4e0d528899c2e1c20b3c9b4768efe1e29ee2483d452acde044d0e",
+      "maxima": {
+        "E_eV_atom": 1.7029898507254463e-08,
+        "F_max_component_eV_A": 1.0726635082392022e-06,
+        "stress_max_component_eV_A3": 1.8421911773813804e-09
+      },
+      "frames": [
+        {
+          "config_id": "defect/C11b_Al2Ti_prototype_interstitial_single_109@6362b0cc2e561df1",
+          "E_eV_atom": 2.74675782375072e-09,
+          "F_max_component_eV_A": 1.0726635082392022e-06,
+          "stress_max_component_eV_A3": 9.322206340200978e-10
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_antisite_0.02_1086@affdbc6f68d0fe39",
+          "E_eV_atom": 3.725290298461914e-09,
+          "F_max_component_eV_A": 1.988428266486153e-07,
+          "stress_max_component_eV_A3": 1.358052569705448e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_interstitial_0.02_727@5a91c9594ca11365",
+          "E_eV_atom": 4.5849726750300483e-10,
+          "F_max_component_eV_A": 2.731030690483749e-07,
+          "stress_max_component_eV_A3": 2.925519329826515e-10
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_substitution_0.02_1463@7c4892965aa382c2",
+          "E_eV_atom": 3.725290298461914e-09,
+          "F_max_component_eV_A": 4.4822809286415577e-07,
+          "stress_max_component_eV_A3": 1.237926487880625e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.02_416@52d546301922e7f0",
+          "E_eV_atom": 1.7029898507254463e-08,
+          "F_max_component_eV_A": 5.739179655961379e-07,
+          "stress_max_component_eV_A3": 1.8421911773813804e-09
+        },
+        {
+          "config_id": "defect/beta_Ti_sqs_vacancy_0.04_1477@63d258d64036be8f",
+          "E_eV_atom": 5.815087295160061e-09,
+          "F_max_component_eV_A": 6.624613888561726e-07,
+          "stress_max_component_eV_A3": 1.4167392880051234e-09
+        }
+      ]
+    }
+  }
+}

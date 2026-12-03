@@ -1,0 +1,47 @@
+{
+  "acceptance_sha256": "cb5705a56975b1c3760c93bbcb7cdf64516ad07a8137874f1a52451206ed9990",
+  "model_sha256": "03256c18d6a4e0d528899c2e1c20b3c9b4768efe1e29ee2483d452acde044d0e",
+  "job": "21040220",
+  "name": "finetuned",
+  "host": "tesla31",
+  "driver_sha256": "17e87a681ac03bcbe6eae657bad560756344d16671c05f17a695064f286ffae7",
+  "phases": [
+    "mp-134",
+    "mp-72",
+    "mp-131",
+    "mp-46",
+    "mp-1953",
+    "mp-1823",
+    "mp-395",
+    "mp-1008568",
+    "mp-1064892",
+    "mp-1215242",
+    "JVASP-189064",
+    "JVASP-190307",
+    "JVASP-193032",
+    "JVASP-187922",
+    "JVASP-187189",
+    "APS2016-gamma-Zr-on-Ti",
+    "APS2016-gamma-Zr-on-Al"
+  ],
+  "n_panels": {
+    "train": 332,
+    "validation": 91,
+    "test": 91,
+    "legacy_test": 49
+  },
+  "versions": {
+    "torch": "2.11.0",
+    "ase": "3.29.0",
+    "deepmd-kit": "3.2.0"
+  },
+  "gamma_case_ids": [
+    "Z5-s1729",
+    "Z5-s9173",
+    "Z6-s1729",
+    "Z6-s9173",
+    "Z4-s1729",
+    "Z4-s9173"
+  ],
+  "gamma_continued": []
+}
