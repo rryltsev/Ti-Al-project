@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "version": "2026-12-03a",
+  "snapshot_time": "2026-12-03T11:56:04.967635+05:00",
+  "role": "external_holdout",
+  "baseline_membership_sha256": "fd9b4665c80add23e3c9bebd541bd6a8ab0c3c9a784833887db11030a854413c",
+  "n_frames": 1,
+  "records": [
+    {
+      "directory": "sqs_mod/alpha_Ti_Al19Ti94Zr15",
+      "old_job": "21037058",
+      "job": "21039064",
+      "status": "DONE",
+      "pair": "sqs_mod/alpha_Ti_Al19Ti94Zr15",
+      "host": "alpha_Ti",
+      "baseline_host_split": "train",
+      "slurm": {
+        "allocation": "COMPLETED",
+        "exit": "0:0",
+        "derived": "0:0",
+        "step": [
+          "vasp_std",
+          "COMPLETED",
+          "0:0"
+        ],
+        "start_utc": "2026-12-03T03:06:04",
+        "workdir": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast/sqs_mod/alpha_Ti_Al19Ti94Zr15"
+      },
+      "state": "exported",
+      "geometry_sha256": "bec70cc0cda77fdb433ee6e5e447821040e328bcbf18ddd595571b8295e03b05",
+      "composition": {
+        "Al": 19,
+        "Ti": 94,
+        "Zr": 15
+      },
+      "input_sha256": {
+        "INCAR": "899ea42ace1ac078d0c7bd5cb38aa480ada16a00b72063862add8f2a559ecdae",
+        "KPOINTS": "e16470b33d9301d71414ebfbbc61604c6f42da45a872cfa271d053a69fc851ea",
+        "POSCAR": "edba75937af52188af1a22767fa11caa202d19993baeccb81f426393ceaa6dc2",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "run_vasp.sh": "0c3c2fb2acfdbe604045393810bf8395617db8cead0229dd8a1f0658fdc6031b"
+      },
+      "source_xml_sha256": "6a70e3e7ac2320c91ef66b6bd9256397c575a5130cb79524808e864aef5ba090",
+      "outcar_sha256": "ded955e69e9ddf33d743a9171d5558eaa30c912d7a5f8b8a0aa9eb947b4d58ca",
+      "slurm_log_sha256": "19a40d6b6b6b5e5b7e4872cb7acf934151847906e31e1468ff5e234150ba4bab",
+      "source_step_1based": 1,
+      "electronic_iterations": 44,
+      "NELM": 200,
+      "EDIFF_eV": 1e-06,
+      "max_poscar_xml_displacement_A": 6.77978279299134e-08,
+      "energy_eV_cell": -941.32672867,
+      "E_sigma0_eV_cell": -941.24444139,
+      "volume_A3": 2216.876515671275
+    },
+    {
+      "directory": "strain/alpha_Ti_sqs_normal_-0.005_1302",
+      "old_job": "21037062",
+      "job": null,
+      "status": "FAILED",
+      "pair": "sqs_mod/alpha_Ti_Al19Ti94Zr15",
+      "host": "alpha_Ti",
+      "baseline_host_split": "train",
+      "state": "awaiting_recovery_receipt"
+    },
+    {
+      "directory": "sqs_mod/beta_Ti_Al15Ti93Zr20",
+      "old_job": "21037059",
+      "job": "21040092",
+      "status": "PENDING 21040092",
+      "pair": "sqs_mod/beta_Ti_Al15Ti93Zr20",
+      "host": "beta_Ti",
+      "baseline_host_split": "test",
+      "state": "not_ready"
+    },
+    {
+      "directory": "strain/beta_Ti_sqs_shear_0.02_1927",
+      "old_job": "21037063",
+      "job": null,
+      "status": "FAILED",
+      "pair": "sqs_mod/beta_Ti_Al15Ti93Zr20",
+      "host": "beta_Ti",
+      "baseline_host_split": "test",
+      "state": "awaiting_recovery_receipt"
+    },
+    {
+      "directory": "sqs_mod/alpha_Ti_Al6Ti114Zr8",
+      "old_job": "21037060",
+      "job": null,
+      "status": "FAILED",
+      "pair": "sqs_mod/alpha_Ti_Al6Ti114Zr8",
+      "host": "alpha_Ti",
+      "baseline_host_split": "train",
+      "state": "awaiting_recovery_receipt"
+    },
+    {
+      "directory": "strain/alpha_Ti_sqs_random_0.01_916",
+      "old_job": "21037064",
+      "job": null,
+      "status": "FAILED",
+      "pair": "sqs_mod/alpha_Ti_Al6Ti114Zr8",
+      "host": "alpha_Ti",
+      "baseline_host_split": "train",
+      "state": "awaiting_recovery_receipt"
+    },
+    {
+      "directory": "sqs_mod/beta_Ti_Al31Ti82Zr15",
+      "old_job": "21037061",
+      "job": null,
+      "status": "FAILED",
+      "pair": "sqs_mod/beta_Ti_Al31Ti82Zr15",
+      "host": "beta_Ti",
+      "baseline_host_split": "test",
+      "state": "awaiting_recovery_receipt"
+    },
+    {
+      "directory": "strain/beta_Ti_sqs_volume_1.04_1669",
+      "old_job": "21037065",
+      "job": null,
+      "status": "FAILED",
+      "pair": "sqs_mod/beta_Ti_Al31Ti82Zr15",
+      "host": "beta_Ti",
+      "baseline_host_split": "test",
+      "state": "awaiting_recovery_receipt"
+    }
+  ],
+  "extxyz_sha256": "7ec964766c1f2cf1d78dd52205bc766b3f0e4f8b95e06677cb4465503d85dada"
+}

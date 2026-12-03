@@ -1,49 +1,51 @@
 {
-  "observed_at": "2026-12-03T08:19:55.763122+05:00",
+  "observed_at": "2026-12-03T11:56:01.856023+05:00",
   "account": "u2626",
   "host": "umt.imm.uran.ru",
   "root": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast",
   "operations_dir": "/misc/home6/u2626/sacred_anchor_dataset/logs/tialzr_recovery_20261202",
   "managers": {
-    "21039474": [
+    "21040086": [
       "dft_batcher_fast",
       "RUNNING",
       "None",
-      "2026-12-03T07:46:27"
+      "2026-12-03T11:47:21"
     ]
   },
   "manager_library_checks": {
-    "21039474": "2026-12-03T07:46:35+05:00"
+    "21040086": "2026-12-03T11:47:29+05:00"
   },
   "selected": [
     {
       "original": "21037058",
       "workdir": "sqs_mod/alpha_Ti_Al19Ti94Zr15",
       "retry_job": "21039064",
-      "status": "RUNNING 21039064",
-      "outcome": null,
+      "status": "DONE",
+      "outcome": "DONE 21039064",
       "slurm": [
-        "21039064|vasp_grace|RUNNING|0:0|0:0|2026-12-03T08:06:04|Unknown",
-        "21039064.batch|batch|RUNNING|0:0||2026-12-03T08:06:04|Unknown",
-        "21039064.extern|extern|RUNNING|0:0||2026-12-03T08:06:04|Unknown",
-        "21039064.0|vasp_std|RUNNING|0:0||2026-12-03T08:06:06|Unknown"
+        "21039064|vasp_grace|COMPLETED|0:0|0:0|2026-12-03T08:06:04|2026-12-03T11:51:58",
+        "21039064.batch|batch|COMPLETED|0:0||2026-12-03T08:06:04|2026-12-03T11:51:58",
+        "21039064.extern|extern|COMPLETED|0:0||2026-12-03T08:06:04|2026-12-03T11:51:58",
+        "21039064.0|vasp_std|COMPLETED|0:0||2026-12-03T08:06:06|2026-12-03T11:51:58"
       ],
-      "queue": [
-        "vasp_grace",
-        "RUNNING",
-        "None",
-        "2026-12-03T08:06:04"
-      ],
-      "recent_scf": [
-        "DAV:   2     0.953710298233E+03   -0.16541E+05   -0.16219E+05 11944   0.612E+02"
-      ]
+      "queue": null,
+      "recent_scf": []
     },
     {
       "original": "21037059",
       "workdir": "sqs_mod/beta_Ti_Al15Ti93Zr20",
-      "retry_job": null,
-      "status": "FAILED",
-      "outcome": null
+      "retry_job": "21040092",
+      "status": "PENDING 21040092",
+      "outcome": null,
+      "slurm": [
+        "21040092|vasp_grace|PENDING|0:0|0:0|Unknown|Unknown"
+      ],
+      "queue": [
+        "vasp_grace",
+        "PENDING",
+        "Priority",
+        "N/A"
+      ]
     },
     {
       "original": "21037060",
@@ -88,8 +90,55 @@
       "outcome": null
     }
   ],
-  "control_accepted": null,
-  "verification": null,
+  "control_accepted": "21039064",
+  "verification": {
+    "atoms": 128,
+    "composition": {
+      "Al": 19,
+      "Ti": 94,
+      "Zr": 15
+    },
+    "delta_energy_eV": 0.0,
+    "electronic_iterations": 44,
+    "energy_sigma0_eV": -941.24444139,
+    "job": "21039064",
+    "max_delta_force_eV_A": 5.000000000143778e-07,
+    "max_delta_stress_kbar": 6.409999999956728e-06,
+    "max_force_eV_A": 1.2856519906008594,
+    "ok": true,
+    "slurm": {
+      "allocation": "COMPLETED",
+      "derived": "0:0",
+      "exit": "0:0",
+      "start_utc": "2026-12-03T03:06:04",
+      "step": [
+        "vasp_std",
+        "COMPLETED",
+        "0:0"
+      ],
+      "workdir": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast/sqs_mod/alpha_Ti_Al19Ti94Zr15"
+    },
+    "status": "DONE",
+    "stress_kbar": [
+      [
+        26.53457314,
+        -0.26902104,
+        -0.41665473
+      ],
+      [
+        -0.2690215,
+        25.82545975,
+        -1.06124506
+      ],
+      [
+        -0.41665641,
+        -1.06124609,
+        47.72082236
+      ]
+    ],
+    "toten_eV": -941.32672867,
+    "workdir": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast/sqs_mod/alpha_Ti_Al19Ti94Zr15"
+  },
   "six_held": {
     "21038255": [
       "vasp_grace",
