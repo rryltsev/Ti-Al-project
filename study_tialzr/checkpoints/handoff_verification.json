@@ -1,0 +1,21 @@
+{
+  "verified_at": "2026-12-03T08:31:21.603944+05:00",
+  "git_commit": "8784313c9c993ef25b4440b8e4d57e1fe4d7d708",
+  "tag": "tialzr-pilot-2026-12-03",
+  "source": "independent GitHub checkout and public GitHub Release download",
+  "grace_release_sha256": "25346b277864e561e3d984797989a4c629e127dbc0b7da5bbbfb1f001f8238e8",
+  "verification_command": "python study_tialzr/scripts/verify_handoff.py --require-grace",
+  "checks": [
+    "Dataset: 10 SHA-256 digests matched",
+    "DPA4: native weights, optimizer checkpoint, frozen Triton2, input and both acceptance records matched",
+    "GRACE: native checkpoint and SavedModel bundle SHA-256 matched",
+    "GRACE pretrained test: 91 IDs and E/F/stress RMSE matched",
+    "GRACE finetuned test: 91 IDs and E/F/stress RMSE matched",
+    "DPA4 pretrained test: 91 IDs and E/F/stress RMSE matched",
+    "DPA4 finetuned test: 91 IDs and E/F/stress RMSE matched",
+    "GRACE pretrained legacy_test: 49 IDs and E/F/stress RMSE matched",
+    "GRACE finetuned legacy_test: 49 IDs and E/F/stress RMSE matched",
+    "DPA4 pretrained legacy_test: 49 IDs and E/F/stress RMSE matched",
+    "DPA4 finetuned legacy_test: 49 IDs and E/F/stress RMSE matched"
+  ]
+}
