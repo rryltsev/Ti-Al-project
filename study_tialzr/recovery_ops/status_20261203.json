@@ -1,19 +1,19 @@
 {
-  "observed_at": "2026-12-03T11:56:01.856023+05:00",
+  "observed_at": "2026-12-03T18:29:42.591854+05:00",
   "account": "u2626",
   "host": "umt.imm.uran.ru",
   "root": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast",
   "operations_dir": "/misc/home6/u2626/sacred_anchor_dataset/logs/tialzr_recovery_20261202",
   "managers": {
-    "21040086": [
+    "21040370": [
       "dft_batcher_fast",
       "RUNNING",
       "None",
-      "2026-12-03T11:47:21"
+      "2026-12-03T17:10:35"
     ]
   },
   "manager_library_checks": {
-    "21040086": "2026-12-03T11:47:29+05:00"
+    "21040370": "2026-12-03T17:11:19+05:00"
   },
   "selected": [
     {
@@ -50,44 +50,98 @@
     {
       "original": "21037060",
       "workdir": "sqs_mod/alpha_Ti_Al6Ti114Zr8",
-      "retry_job": null,
-      "status": "FAILED",
-      "outcome": null
+      "retry_job": "21040166",
+      "status": "PENDING 21040166",
+      "outcome": null,
+      "slurm": [
+        "21040166|vasp_grace|PENDING|0:0|0:0|Unknown|Unknown"
+      ],
+      "queue": [
+        "vasp_grace",
+        "PENDING",
+        "Priority",
+        "N/A"
+      ]
     },
     {
       "original": "21037061",
       "workdir": "sqs_mod/beta_Ti_Al31Ti82Zr15",
-      "retry_job": null,
-      "status": "FAILED",
-      "outcome": null
+      "retry_job": "21040178",
+      "status": "PENDING 21040178",
+      "outcome": null,
+      "slurm": [
+        "21040178|vasp_grace|PENDING|0:0|0:0|Unknown|Unknown"
+      ],
+      "queue": [
+        "vasp_grace",
+        "PENDING",
+        "Priority",
+        "N/A"
+      ]
     },
     {
       "original": "21037062",
       "workdir": "strain/alpha_Ti_sqs_normal_-0.005_1302",
-      "retry_job": null,
-      "status": "FAILED",
-      "outcome": null
+      "retry_job": "21040211",
+      "status": "PENDING 21040211",
+      "outcome": null,
+      "slurm": [
+        "21040211|vasp_grace|PENDING|0:0|0:0|Unknown|Unknown"
+      ],
+      "queue": [
+        "vasp_grace",
+        "PENDING",
+        "Priority",
+        "N/A"
+      ]
     },
     {
       "original": "21037063",
       "workdir": "strain/beta_Ti_sqs_shear_0.02_1927",
-      "retry_job": null,
-      "status": "FAILED",
-      "outcome": null
+      "retry_job": "21040251",
+      "status": "PENDING 21040251",
+      "outcome": null,
+      "slurm": [
+        "21040251|vasp_grace|PENDING|0:0|0:0|Unknown|Unknown"
+      ],
+      "queue": [
+        "vasp_grace",
+        "PENDING",
+        "Priority",
+        "N/A"
+      ]
     },
     {
       "original": "21037064",
       "workdir": "strain/alpha_Ti_sqs_random_0.01_916",
-      "retry_job": null,
-      "status": "FAILED",
-      "outcome": null
+      "retry_job": "21040252",
+      "status": "PENDING 21040252",
+      "outcome": null,
+      "slurm": [
+        "21040252|vasp_grace|PENDING|0:0|0:0|Unknown|Unknown"
+      ],
+      "queue": [
+        "vasp_grace",
+        "PENDING",
+        "Priority",
+        "N/A"
+      ]
     },
     {
       "original": "21037065",
       "workdir": "strain/beta_Ti_sqs_volume_1.04_1669",
-      "retry_job": null,
-      "status": "FAILED",
-      "outcome": null
+      "retry_job": "21040451",
+      "status": "PENDING 21040451",
+      "outcome": null,
+      "slurm": [
+        "21040451|vasp_grace|PENDING|0:0|0:0|Unknown|Unknown"
+      ],
+      "queue": [
+        "vasp_grace",
+        "PENDING",
+        "Priority",
+        "N/A"
+      ]
     }
   ],
   "control_accepted": "21039064",
