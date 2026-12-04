@@ -1,0 +1,131 @@
+{
+  "timestamp": "2026-12-04T09:29:01.425299+05:00",
+  "root": "/misc/home6/u2626/tialzr-gpu-dft-20261204-02",
+  "blocks": [
+    {
+      "index": 1,
+      "job": "21043708",
+      "squeue": {
+        "name": "tazg26120402b01",
+        "state": "PENDING",
+        "elapsed": "0:00",
+        "start": "2026-12-05T02:39:00",
+        "node_or_reason": "(Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions)",
+        "requested_gres": "gres:gpu:a100:2",
+        "workdir": "/misc/home6/u2626/tialzr-gpu-dft-20261204-02"
+      },
+      "sacct": {
+        "state": "PENDING",
+        "start": "Unknown",
+        "end": "Unknown",
+        "elapsed": "00:00:00",
+        "exit": "0:0",
+        "allocated_tres": "",
+        "node": "None assigned"
+      },
+      "allocation": null
+    }
+  ],
+  "control": {
+    "state": "waiting",
+    "qualification": null,
+    "error": null
+  },
+  "accepted_production": 0,
+  "production_total": 30,
+  "production_states": {
+    "waiting": 30
+  },
+  "in_progress": [],
+  "cpu_scheduler_states": {
+    "PENDING": 14,
+    "RUNNING": 3
+  },
+  "cpu_jobs": [
+    {
+      "job": "21040092",
+      "source": "sqs_mod/beta_Ti_Al15Ti93Zr20",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040166",
+      "source": "sqs_mod/alpha_Ti_Al6Ti114Zr8",
+      "scheduler_state": "RUNNING"
+    },
+    {
+      "job": "21040178",
+      "source": "sqs_mod/beta_Ti_Al31Ti82Zr15",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040211",
+      "source": "strain/alpha_Ti_sqs_normal_-0.005_1302",
+      "scheduler_state": "RUNNING"
+    },
+    {
+      "job": "21040251",
+      "source": "strain/beta_Ti_sqs_shear_0.02_1927",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040252",
+      "source": "strain/alpha_Ti_sqs_random_0.01_916",
+      "scheduler_state": "RUNNING"
+    },
+    {
+      "job": "21040451",
+      "source": "strain/beta_Ti_sqs_volume_1.04_1669",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040901",
+      "source": "sqs_mod/alpha_Ti_Al32Ti77Zr19",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040902",
+      "source": "sqs_mod/alpha_Ti_Al19Ti97Zr12",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040903",
+      "source": "sqs_mod/alpha_Ti_Al13Ti100Zr15",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040904",
+      "source": "sqs_mod/alpha_Ti_Al26Ti83Zr19",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040905",
+      "source": "sqs_md/alpha_Ti_sqs_9046",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040906",
+      "source": "liquid/TiAlZr_equilibrium_1051",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040907",
+      "source": "liquid/TiAlZr_compressed_2301",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040908",
+      "source": "liquid/Ti7Al2Zr_equilibrium_3725",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040909",
+      "source": "liquid/Ti7Al2Zr_compressed_4090",
+      "scheduler_state": "PENDING"
+    },
+    {
+      "job": "21040910",
+      "source": "sqs_mod/beta_Ti_Al30Ti72Zr26",
+      "scheduler_state": "PENDING"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+﻿cohort,rank_within_cohort,directory,Ti,Al,Zr,Ti_at_pct,Al_at_pct,Zr_at_pct,split,split_group,target_K,volume_A3_per_atom,slurm_job,status,purpose,snapshot_time
+queued,1,sqs_mod/alpha_Ti_Al6Ti114Zr8,114,6,8,89.06,4.69,6.25,train,alpha_Ti|Ti114Al6Zr8,,,21040166,PENDING 21040166,alpha reference,2026-12-03T23:46:23.700538+05:00
+queued,2,strain/alpha_Ti_sqs_random_0.01_916,114,6,8,89.06,4.69,6.25,train,alpha_Ti|Ti114Al6Zr8,,,21040252,PENDING 21040252,alpha random strain,2026-12-03T23:46:23.700538+05:00
+queued,3,strain/alpha_Ti_sqs_normal_-0.005_1302,94,19,15,73.44,14.84,11.72,test,alpha_Ti|Ti94Al19Zr15,,,21040211,PENDING 21040211,alpha normal strain; reference already accepted,2026-12-03T23:46:23.700538+05:00
+queued,4,sqs_mod/beta_Ti_Al15Ti93Zr20,93,15,20,72.66,11.72,15.62,test,beta_Ti|Ti93Al15Zr20,,,21040092,PENDING 21040092,beta reference for shear,2026-12-03T23:46:23.700538+05:00
+queued,5,strain/beta_Ti_sqs_shear_0.02_1927,93,15,20,72.66,11.72,15.62,test,beta_Ti|Ti93Al15Zr20,,,21040251,PENDING 21040251,beta shear,2026-12-03T23:46:23.700538+05:00
+queued,6,sqs_mod/beta_Ti_Al31Ti82Zr15,82,31,15,64.06,24.22,11.72,test,beta_Ti|Ti82Al31Zr15,,,21040178,PENDING 21040178,beta reference for volume,2026-12-03T23:46:23.700538+05:00
+queued,7,strain/beta_Ti_sqs_volume_1.04_1669,82,31,15,64.06,24.22,11.72,test,beta_Ti|Ti82Al31Zr15,,,21040451,PENDING 21040451,beta volume,2026-12-03T23:46:23.700538+05:00
+new,1,sqs_mod/alpha_Ti_Al32Ti77Zr19,77,32,19,60.16,25.0,14.84,train,alpha_Ti|Ti77Al32Zr19,,,,unmarked,new joint composition; relatively high Al and Zr,2026-12-03T23:46:23.700538+05:00
+new,2,sqs_mod/alpha_Ti_Al19Ti97Zr12,97,19,12,75.78,14.84,9.38,train,alpha_Ti|Ti97Al19Zr12,,,,unmarked,new joint composition; intermediate Ti-rich alpha,2026-12-03T23:46:23.700538+05:00
+new,3,sqs_mod/alpha_Ti_Al13Ti100Zr15,100,13,15,78.12,10.16,11.72,validation,alpha_Ti|Ti100Al13Zr15,,,,unmarked,independent bulk energy and stress validation,2026-12-03T23:46:23.700538+05:00
+new,4,sqs_mod/alpha_Ti_Al26Ti83Zr19,83,26,19,64.84,20.31,14.84,train,alpha_Ti|Ti83Al26Zr19,,,,unmarked,reference for thermal solid,2026-12-03T23:46:23.700538+05:00
+new,5,sqs_md/alpha_Ti_sqs_9046,83,26,19,64.84,20.31,14.84,train,alpha_Ti|Ti83Al26Zr19,,,,unmarked,thermal solid; same composition and topology as preceding reference,2026-12-03T23:46:23.700538+05:00
+new,6,liquid/TiAlZr_equilibrium_1051,67,67,66,33.5,33.5,33.0,train,TiAlZr|2565|1795,1795,20.41357,,unmarked,near-equimolar liquid at equilibrium density,2026-12-03T23:46:23.700538+05:00
+new,7,liquid/TiAlZr_compressed_2301,67,67,66,33.5,33.5,33.0,train,TiAlZr|2565|1795,1795,18.86121,,unmarked,denser liquid at same temperature and composition,2026-12-03T23:46:23.700538+05:00
+new,8,liquid/Ti7Al2Zr_equilibrium_3725,140,40,20,70.0,20.0,10.0,train,Ti7Al2Zr|2783|1948,1948,19.1306,,unmarked,Ti-rich liquid at equilibrium density,2026-12-03T23:46:23.700538+05:00
+new,9,liquid/Ti7Al2Zr_compressed_4090,140,40,20,70.0,20.0,10.0,train,Ti7Al2Zr|2783|1948,1948,17.66888,,unmarked,denser Ti-rich liquid at same temperature,2026-12-03T23:46:23.700538+05:00
+new,10,sqs_mod/beta_Ti_Al30Ti72Zr26,72,30,26,56.25,23.44,20.31,test,beta_Ti|Ti72Al30Zr26,,,,unmarked,new joint composition; Zr-rich end of prepared beta SQS,2026-12-03T23:46:23.700538+05:00
+reserve,1,liquid/Ti7Al2Zr_equilibrium_1767,140,40,20,70.0,20.0,10.0,validation,Ti7Al2Zr|2783|2412,2412,19.68908,,unmarked,held-out temperature density pair,2026-12-03T23:46:23.700538+05:00
+reserve,2,liquid/Ti7Al2Zr_compressed_619,140,40,20,70.0,20.0,10.0,validation,Ti7Al2Zr|2783|2412,2412,17.89896,,unmarked,held-out temperature density pair,2026-12-03T23:46:23.700538+05:00
+reserve,3,liquid/TiAlZr_equilibrium_5996,67,67,66,33.5,33.5,33.0,test,TiAlZr|2565|2223,2223,21.00107,,unmarked,held-out temperature density pair,2026-12-03T23:46:23.700538+05:00
+reserve,4,liquid/TiAlZr_compressed_5932,67,67,66,33.5,33.5,33.0,test,TiAlZr|2565|2223,2223,19.16127,,unmarked,held-out temperature density pair,2026-12-03T23:46:23.700538+05:00

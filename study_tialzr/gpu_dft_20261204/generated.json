@@ -1,0 +1,473 @@
+[
+  {
+    "id": "gamma_L10_Ti29Al32Zr3",
+    "group": "gamma_L10_Zr3_of64",
+    "split": "train",
+    "purpose": "Equilibrium lattice and energy of gamma-TiAl along the 50 at.% Al section.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-1953.vasp",
+        "sha256": "1eedfaadc0f4d9e208f9787f156be5f7108fe6280be0169e1f425fb4402fddf7"
+      },
+      "replication": [
+        4,
+        4,
+        2
+      ],
+      "initial_volume_target_A3_atom": 16.454375,
+      "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 1103,
+        "trials": 128,
+        "trial_selected": 0,
+        "mixing_sites": 32,
+        "shell_cutoff_A": 3.122059,
+        "shell_bonds": 64,
+        "rms_pair_fraction_residual": 0.008554
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/gamma_L10_Ti29Al32Zr3/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 29,
+      "Al": 32,
+      "Zr": 3
+    },
+    "natoms": 64,
+    "min_distance_A": 2.838235,
+    "volume_A3_atom": 16.454375,
+    "sha256": "3891de17a8333d526ddcfedfcff781e1e5d38d82252735bea6e0f222bd1257fa"
+  },
+  {
+    "id": "gamma_L10_Ti23Al32Zr9",
+    "group": "gamma_L10_Zr9_of64",
+    "split": "train",
+    "purpose": "Equilibrium lattice and energy of gamma-TiAl along the 50 at.% Al section.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-1953.vasp",
+        "sha256": "1eedfaadc0f4d9e208f9787f156be5f7108fe6280be0169e1f425fb4402fddf7"
+      },
+      "replication": [
+        4,
+        4,
+        2
+      ],
+      "initial_volume_target_A3_atom": 16.923125,
+      "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 1109,
+        "trials": 128,
+        "trial_selected": 1,
+        "mixing_sites": 32,
+        "shell_cutoff_A": 3.151429,
+        "shell_bonds": 64,
+        "rms_pair_fraction_residual": 0.007841
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/gamma_L10_Ti23Al32Zr9/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 23,
+      "Al": 32,
+      "Zr": 9
+    },
+    "natoms": 64,
+    "min_distance_A": 2.864935,
+    "volume_A3_atom": 16.923125,
+    "sha256": "5770c0c95bb5963c1f6c3f3b8da4d61ab679877119ca0bc7379a13ecc6faf410"
+  },
+  {
+    "id": "gamma_L10_Ti26Al32Zr6",
+    "group": "gamma_L10_Zr6_of64",
+    "split": "validation",
+    "purpose": "Equilibrium lattice and energy of gamma-TiAl along the 50 at.% Al section.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-1953.vasp",
+        "sha256": "1eedfaadc0f4d9e208f9787f156be5f7108fe6280be0169e1f425fb4402fddf7"
+      },
+      "replication": [
+        4,
+        4,
+        2
+      ],
+      "initial_volume_target_A3_atom": 16.68875,
+      "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 1106,
+        "trials": 128,
+        "trial_selected": 4,
+        "mixing_sites": 32,
+        "shell_cutoff_A": 3.136812,
+        "shell_bonds": 64,
+        "rms_pair_fraction_residual": 0.001426
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/gamma_L10_Ti26Al32Zr6/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 26,
+      "Al": 32,
+      "Zr": 6
+    },
+    "natoms": 64,
+    "min_distance_A": 2.851648,
+    "volume_A3_atom": 16.68875,
+    "sha256": "4ac4f3cfe450989fc9afb68e30c04bf27ed724974fabdc6971ac2fdf15053ac9"
+  },
+  {
+    "id": "alpha2_D019_Ti43Al16Zr5",
+    "group": "alpha2_D019_Zr5_of64",
+    "split": "train",
+    "purpose": "Equilibrium volume and mixing energy of Zr-bearing ordered Ti3Al.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-1823.vasp",
+        "sha256": "fcf59771b641df365ad7234ecbd74266cb22385a93871c9868574f29df165c7d"
+      },
+      "replication": [
+        2,
+        2,
+        2
+      ],
+      "initial_volume_target_A3_atom": 17.070625,
+      "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 1905,
+        "trials": 128,
+        "trial_selected": 2,
+        "mixing_sites": 48,
+        "shell_cutoff_A": 3.131179,
+        "shell_bonds": 192,
+        "rms_pair_fraction_residual": 0.002194
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/alpha2_D019_Ti43Al16Zr5/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 43,
+      "Al": 16,
+      "Zr": 5
+    },
+    "natoms": 64,
+    "min_distance_A": 2.846526,
+    "volume_A3_atom": 17.070625,
+    "sha256": "ce9a0fb40cd85110d82b9bb55f03e9f1dab9403a7a98acef06184db7a5b6f1e9"
+  },
+  {
+    "id": "alpha2_D019_Ti38Al16Zr10",
+    "group": "alpha2_D019_Zr10_of64",
+    "split": "train",
+    "purpose": "Equilibrium volume and mixing energy of Zr-bearing ordered Ti3Al.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-1823.vasp",
+        "sha256": "fcf59771b641df365ad7234ecbd74266cb22385a93871c9868574f29df165c7d"
+      },
+      "replication": [
+        2,
+        2,
+        2
+      ],
+      "initial_volume_target_A3_atom": 17.46125,
+      "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 1910,
+        "trials": 128,
+        "trial_selected": 1,
+        "mixing_sites": 48,
+        "shell_cutoff_A": 3.154882,
+        "shell_bonds": 192,
+        "rms_pair_fraction_residual": 0.002507
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/alpha2_D019_Ti38Al16Zr10/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 38,
+      "Al": 16,
+      "Zr": 10
+    },
+    "natoms": 64,
+    "min_distance_A": 2.868075,
+    "volume_A3_atom": 17.46125,
+    "sha256": "e372dc58dda55805668f22eec7842e394b6389834d3ebb11caa0b24c380566f6"
+  },
+  {
+    "id": "alpha_hcp_Ti30Al8Zr16",
+    "group": "alpha_beta_30_8_16",
+    "split": "train",
+    "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-46.vasp",
+        "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+      },
+      "replication": [
+        3,
+        3,
+        3
+      ],
+      "initial_volume_target_A3_atom": 19.061851851851856,
+      "occupations": "Substitutional Ti/Al/Zr on all sites.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 19416,
+        "trials": 128,
+        "trial_selected": 15,
+        "mixing_sites": 54,
+        "shell_cutoff_A": 3.264379,
+        "shell_bonds": 324,
+        "rms_pair_fraction_residual": 0.00204
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/alpha_hcp_Ti30Al8Zr16/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 30,
+      "Al": 8,
+      "Zr": 16
+    },
+    "natoms": 54,
+    "min_distance_A": 2.967617,
+    "volume_A3_atom": 19.061852,
+    "sha256": "7143545829e1501970dee7a7b19f43dd7f197e72294b8914af95e7d00f720c38"
+  },
+  {
+    "id": "beta_bcc_Ti30Al8Zr16",
+    "group": "alpha_beta_30_8_16",
+    "split": "train",
+    "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+    "provenance": {
+      "template": {
+        "prototype": "conventional bcc, two sites"
+      },
+      "replication": [
+        3,
+        3,
+        3
+      ],
+      "initial_volume_target_A3_atom": 19.061851851851856,
+      "occupations": "Substitutional Ti/Al/Zr on all sites.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 22916,
+        "trials": 128,
+        "trial_selected": 73,
+        "mixing_sites": 54,
+        "shell_cutoff_A": 3.206183,
+        "shell_bonds": 216,
+        "rms_pair_fraction_residual": 0.003536
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/beta_bcc_Ti30Al8Zr16/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 30,
+      "Al": 8,
+      "Zr": 16
+    },
+    "natoms": 54,
+    "min_distance_A": 2.914712,
+    "volume_A3_atom": 19.061852,
+    "sha256": "032675611e91761ac1f9ba27f5ca6ed14a2e9ecf2c593634230def4128164ee5"
+  },
+  {
+    "id": "alpha_hcp_Ti40Al8Zr6",
+    "group": "alpha_beta_40_8_6",
+    "split": "test",
+    "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-46.vasp",
+        "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+      },
+      "replication": [
+        3,
+        3,
+        3
+      ],
+      "initial_volume_target_A3_atom": 17.921111111111113,
+      "occupations": "Substitutional Ti/Al/Zr on all sites.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 19406,
+        "trials": 128,
+        "trial_selected": 6,
+        "mixing_sites": 54,
+        "shell_cutoff_A": 3.197917,
+        "shell_bonds": 324,
+        "rms_pair_fraction_residual": 0.001485
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/alpha_hcp_Ti40Al8Zr6/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 40,
+      "Al": 8,
+      "Zr": 6
+    },
+    "natoms": 54,
+    "min_distance_A": 2.907197,
+    "volume_A3_atom": 17.921111,
+    "sha256": "d9ef88a883b90eff80534fe59c4cafe2b787392a63352a786a9928e2ab578b05"
+  },
+  {
+    "id": "beta_bcc_Ti40Al8Zr6",
+    "group": "alpha_beta_40_8_6",
+    "split": "test",
+    "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+    "provenance": {
+      "template": {
+        "prototype": "conventional bcc, two sites"
+      },
+      "replication": [
+        3,
+        3,
+        3
+      ],
+      "initial_volume_target_A3_atom": 17.921111111111113,
+      "occupations": "Substitutional Ti/Al/Zr on all sites.",
+      "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+      "decoration_check": {
+        "seed": 22906,
+        "trials": 128,
+        "trial_selected": 32,
+        "mixing_sites": 54,
+        "shell_cutoff_A": 3.140906,
+        "shell_bonds": 216,
+        "rms_pair_fraction_residual": 0.001796
+      },
+      "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+      "composition_screen_sources_sha256": {
+        "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+        "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+        "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+        "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+      }
+    },
+    "poscar": "inputs/beta_bcc_Ti40Al8Zr6/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 40,
+      "Al": 8,
+      "Zr": 6
+    },
+    "natoms": 54,
+    "min_distance_A": 2.855369,
+    "volume_A3_atom": 17.921111,
+    "sha256": "bff9000221b188d5e01990304a46d21a34d72e8dbb0b3d491480ae2f239459e6"
+  },
+  {
+    "id": "ordered_mp-1215242",
+    "split": "external",
+    "group": "external_mp-1215242",
+    "purpose": "Ordered ternary reference under the project DFT protocol; external-only benchmark.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-1215242.vasp",
+        "sha256": "4979479a2230acd0d9d119c4226522f4af57f33901a4aaab023110394fff8b9c"
+      },
+      "occupations": "Published ordered cell.",
+      "split_policy": "External for all steps; same source as the public benchmark."
+    },
+    "poscar": "inputs/ordered_mp-1215242/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 4,
+      "Al": 2,
+      "Zr": 2
+    },
+    "natoms": 8,
+    "min_distance_A": 2.828723,
+    "volume_A3_atom": 18.26595,
+    "sha256": "13b08df6972c89a35df325b12affd489cbe03668717a391ee1e64ce049054801"
+  },
+  {
+    "id": "ordered_mp-1064892",
+    "split": "external",
+    "group": "external_mp-1064892",
+    "purpose": "Ordered ternary reference under the project DFT protocol; external-only benchmark.",
+    "provenance": {
+      "template": {
+        "file": "references/structures/mp-1064892.vasp",
+        "sha256": "7943c9b25884eb43f7eb1be61a549524afc0e163aed7f08601e53a6cd4ed3f54"
+      },
+      "occupations": "Published ordered cell.",
+      "split_policy": "External for all steps; same source as the public benchmark."
+    },
+    "poscar": "inputs/ordered_mp-1064892/POSCAR",
+    "mode": "relax",
+    "counts": {
+      "Ti": 1,
+      "Al": 1,
+      "Zr": 2
+    },
+    "natoms": 4,
+    "min_distance_A": 2.969542,
+    "volume_A3_atom": 20.157962,
+    "sha256": "b2031aeac47578afe490c157e9a95a1cdba90302481c0fb5e91910d8d2f9ddd1"
+  }
+]

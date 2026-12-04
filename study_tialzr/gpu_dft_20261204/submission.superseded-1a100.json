@@ -1,0 +1,35 @@
+{
+  "argv": [
+    "sbatch",
+    "--parsable",
+    "--job-name=tazg26120401b01",
+    "--chdir=/misc/home6/u2626/tialzr-gpu-dft-20261204-01",
+    "--partition=v100",
+    "--nodes=1",
+    "--gres=gpu:a100:1",
+    "--time=20:00:00",
+    "--no-requeue",
+    "--export=ALL",
+    "/misc/home6/u2626/tialzr-gpu-dft-20261204-01/block.sbatch",
+    "1"
+  ],
+  "hashes": {
+    "block.sbatch": "9d6d0617b3122e71cf4e3091541e94eedcac28a5782a19600a1e28ba99727ac5",
+    "cpu_overlap.py": "c1dd048020e870c42c8e49d660067877ec81c1091ad4b786647f2ba8d587f74a",
+    "export_labels.py": "844f1dc47f8e02b1e94184c6b269802bbd5dcbf0cd5032765a9c56fe03b5ab54",
+    "generate.py": "02939da4200329da8d1c1458ec2e79262691d25a022a97d053f1f77605212afe",
+    "gpu-env.sh": "6d27f73b30954265e4d9a45b4cfd558dd1ce96368d9fd854055f5877b3b9eec2",
+    "manifest.json": "9ed84e1748ff313fc039c0625995a6fc5b074ce0492af344814e265237d2a850",
+    "preflight.py": "a7d439b3095a682634aff761b9ab146b3a293c51b6ab25c05ee517fcdae145d9",
+    "stage.py": "79d3472ff218ce17ebe910dcbf84f61f429bd697f7ffea21709cf62dac1c5851",
+    "submit.py": "587d125d562c7d135a183fc879075ed931c541e34e0d0e483af2586b55f2bbf9",
+    "validate.py": "530ac040752006b12adcc1cb20375b59a50df488dd78c638b286b5e6c89bb664",
+    "worker.py": "3a748e256c700a879f4f8002f1b2a6f0a338adb89da4f680e2d79c91605769ba"
+  },
+  "index": 1,
+  "job_id": "21043666",
+  "job_name": "tazg26120401b01",
+  "previous": null,
+  "submit_time": "2026-12-04T09:02:52",
+  "workdir": "/misc/home6/u2626/tialzr-gpu-dft-20261204-01"
+}

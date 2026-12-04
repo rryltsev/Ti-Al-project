@@ -1,0 +1,1141 @@
+{
+  "rows": [
+    {
+      "id": "cpu_gpu_control",
+      "reference": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast/sqs_mod/alpha_Ti_Al19Ti94Zr15",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti94Al19Zr15",
+      "split": "control",
+      "source": "",
+      "purpose": "CPU/GPU numerical qualification on accepted static cell",
+      "split_group": "alpha_Ti|Ti94Al19Zr15",
+      "parent_group": "alpha_Ti|Ti94Al19Zr15",
+      "counts": {
+        "Al": 19,
+        "Ti": 94,
+        "Zr": 15
+      },
+      "volume_A3_atom": 17.31934777133061,
+      "min_distance_A": 2.873539122165753,
+      "staged_cpu_status": "DONE",
+      "input_sha256": {
+        "POSCAR": "edba75937af52188af1a22767fa11caa202d19993baeccb81f426393ceaa6dc2",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "e16470b33d9301d71414ebfbbc61604c6f42da45a872cfa271d053a69fc851ea"
+      }
+    },
+    {
+      "id": "cpu_alpha_Ti_Al26Ti83Zr19",
+      "source": "sqs_mod/alpha_Ti_Al26Ti83Zr19",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti83Al26Zr19",
+      "split": "train",
+      "purpose": "reference for thermal solid",
+      "cohort": "new",
+      "split_group": "alpha_Ti|Ti83Al26Zr19",
+      "parent_group": "alpha_Ti|Ti83Al26Zr19",
+      "counts": {
+        "Al": 26,
+        "Ti": 83,
+        "Zr": 19
+      },
+      "volume_A3_atom": 17.31934777133061,
+      "min_distance_A": 2.873539122165753,
+      "staged_cpu_status": "PENDING 21040904",
+      "cpu_job": "21040904",
+      "input_sha256": {
+        "POSCAR": "fb0d441a3a862fb3f8f0c9180c7f8d2743e8197c51d255f2db0d801d0ef44cc5",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "e16470b33d9301d71414ebfbbc61604c6f42da45a872cfa271d053a69fc851ea"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "cpu_alpha_Ti_Al32Ti77Zr19",
+      "source": "sqs_mod/alpha_Ti_Al32Ti77Zr19",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti77Al32Zr19",
+      "split": "train",
+      "purpose": "new joint composition; relatively high Al and Zr",
+      "cohort": "new",
+      "split_group": "alpha_Ti|Ti77Al32Zr19",
+      "parent_group": "alpha_Ti|Ti77Al32Zr19",
+      "counts": {
+        "Al": 32,
+        "Ti": 77,
+        "Zr": 19
+      },
+      "volume_A3_atom": 17.31934777133061,
+      "min_distance_A": 2.8735391221657536,
+      "staged_cpu_status": "PENDING 21040901",
+      "cpu_job": "21040901",
+      "input_sha256": {
+        "POSCAR": "59fe2d6ae3a0a42977ab5f506fd384420cbeb96302618a575acc4382f3afa616",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "e16470b33d9301d71414ebfbbc61604c6f42da45a872cfa271d053a69fc851ea"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "liquid_redecorated_55_25_20",
+      "source": "",
+      "parent_source": "liquid/Ti7Al2Zr_equilibrium_3725",
+      "group": "Ti7Al2Zr|2783|1948",
+      "split": "train",
+      "seed": 261204,
+      "mode": "spe",
+      "requested_counts": {
+        "Ti": 110,
+        "Al": 50,
+        "Zr": 40
+      },
+      "purpose": "Liquid-derived chemical environments at fixed parent density",
+      "split_group": "Ti7Al2Zr|2783|1948",
+      "parent_group": "Ti7Al2Zr|2783|1948|equilibrium",
+      "counts": {
+        "Al": 50,
+        "Ti": 110,
+        "Zr": 40
+      },
+      "volume_A3_atom": 19.130603020749565,
+      "min_distance_A": 2.199669892027241,
+      "input_sha256": {
+        "POSCAR": "b305331ae92dcac2a665ba4a43a7c6f6212188f8cc9f3fc0657131b45942470c",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "0f431e87a74fceda6509e20e4ae717956972330549fb290d87c40298ecdbd6cd"
+      },
+      "domain": "liquid_redecorated"
+    },
+    {
+      "id": "gamma_L10_Ti29Al32Zr3",
+      "group": "gamma_L10_Zr3_of64",
+      "split": "train",
+      "purpose": "Equilibrium lattice and energy of gamma-TiAl along the 50 at.% Al section.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-1953.vasp",
+          "sha256": "1eedfaadc0f4d9e208f9787f156be5f7108fe6280be0169e1f425fb4402fddf7"
+        },
+        "replication": [
+          4,
+          4,
+          2
+        ],
+        "initial_volume_target_A3_atom": 16.454375,
+        "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 1103,
+          "trials": 128,
+          "trial_selected": 0,
+          "mixing_sites": 32,
+          "shell_cutoff_A": 3.122059,
+          "shell_bonds": 64,
+          "rms_pair_fraction_residual": 0.008554
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/gamma_L10_Ti29Al32Zr3/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 29,
+        "Al": 32,
+        "Zr": 3
+      },
+      "natoms": 64,
+      "min_distance_A": 2.8382353072259994,
+      "volume_A3_atom": 16.45437499999913,
+      "sha256": "3891de17a8333d526ddcfedfcff781e1e5d38d82252735bea6e0f222bd1257fa",
+      "source": "",
+      "split_group": "gamma_L10_Zr3_of64",
+      "parent_group": "gamma_L10_Zr3_of64",
+      "input_sha256": {
+        "POSCAR": "3891de17a8333d526ddcfedfcff781e1e5d38d82252735bea6e0f222bd1257fa",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "7e8ea56b3fda2231a85c986657a01757f78d800545a3719f7747d9da6da06762"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "cpu_TiAlZr_equilibrium_1051",
+      "source": "liquid/TiAlZr_equilibrium_1051",
+      "mode": "spe",
+      "group": "TiAlZr|2565|1795",
+      "split": "train",
+      "purpose": "near-equimolar liquid at equilibrium density",
+      "cohort": "new",
+      "split_group": "TiAlZr|2565|1795",
+      "parent_group": "TiAlZr|2565|1795|equilibrium",
+      "counts": {
+        "Al": 67,
+        "Ti": 67,
+        "Zr": 66
+      },
+      "volume_A3_atom": 20.4135717328549,
+      "min_distance_A": 2.231373397587509,
+      "staged_cpu_status": "PENDING 21040906",
+      "cpu_job": "21040906",
+      "input_sha256": {
+        "POSCAR": "18c9b2155157d5ab1162ac1a7933fe737af05d0c7bfd4f153b930ca9a66d0a3b",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "46a91536821fef92f1ad6b8bebdbecef888c91bb85765f8b135ec9858aedd05f"
+      },
+      "domain": "liquid"
+    },
+    {
+      "id": "cpu_alpha_Ti_Al6Ti114Zr8",
+      "source": "sqs_mod/alpha_Ti_Al6Ti114Zr8",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti114Al6Zr8",
+      "split": "train",
+      "purpose": "alpha reference",
+      "cohort": "queued",
+      "split_group": "alpha_Ti|Ti114Al6Zr8",
+      "parent_group": "alpha_Ti|Ti114Al6Zr8",
+      "counts": {
+        "Al": 6,
+        "Ti": 114,
+        "Zr": 8
+      },
+      "volume_A3_atom": 17.31934777133061,
+      "min_distance_A": 2.873539122165753,
+      "staged_cpu_status": "PENDING 21040166",
+      "cpu_job": "21040166",
+      "input_sha256": {
+        "POSCAR": "990196973729bd38681f6b2226477cc9d195d3fc68c15dc9508940df6ce1e332",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "e16470b33d9301d71414ebfbbc61604c6f42da45a872cfa271d053a69fc851ea"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "cpu_TiAlZr_compressed_2301",
+      "source": "liquid/TiAlZr_compressed_2301",
+      "mode": "spe",
+      "group": "TiAlZr|2565|1795",
+      "split": "train",
+      "purpose": "denser liquid at same temperature and composition",
+      "cohort": "new",
+      "split_group": "TiAlZr|2565|1795",
+      "parent_group": "TiAlZr|2565|1795|compressed",
+      "counts": {
+        "Al": 67,
+        "Ti": 67,
+        "Zr": 66
+      },
+      "volume_A3_atom": 18.86120736557569,
+      "min_distance_A": 2.1529013314467766,
+      "staged_cpu_status": "PENDING 21040907",
+      "cpu_job": "21040907",
+      "input_sha256": {
+        "POSCAR": "dd59b296b4bcb13b7b178b2ce614199d65d97f4fd5c10e198ab161b65334a736",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "8875d74e3a72023fabb7bb640af24e1bb5875baada0c9b7810808591dbd6fb95"
+      },
+      "domain": "liquid"
+    },
+    {
+      "id": "gamma_L10_Ti23Al32Zr9",
+      "group": "gamma_L10_Zr9_of64",
+      "split": "train",
+      "purpose": "Equilibrium lattice and energy of gamma-TiAl along the 50 at.% Al section.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-1953.vasp",
+          "sha256": "1eedfaadc0f4d9e208f9787f156be5f7108fe6280be0169e1f425fb4402fddf7"
+        },
+        "replication": [
+          4,
+          4,
+          2
+        ],
+        "initial_volume_target_A3_atom": 16.923125,
+        "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 1109,
+          "trials": 128,
+          "trial_selected": 1,
+          "mixing_sites": 32,
+          "shell_cutoff_A": 3.151429,
+          "shell_bonds": 64,
+          "rms_pair_fraction_residual": 0.007841
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/gamma_L10_Ti23Al32Zr9/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 23,
+        "Al": 32,
+        "Zr": 9
+      },
+      "natoms": 64,
+      "min_distance_A": 2.8649351037479995,
+      "volume_A3_atom": 16.923124999998034,
+      "sha256": "5770c0c95bb5963c1f6c3f3b8da4d61ab679877119ca0bc7379a13ecc6faf410",
+      "source": "",
+      "split_group": "gamma_L10_Zr9_of64",
+      "parent_group": "gamma_L10_Zr9_of64",
+      "input_sha256": {
+        "POSCAR": "5770c0c95bb5963c1f6c3f3b8da4d61ab679877119ca0bc7379a13ecc6faf410",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "2d59576438a63c51a46e2529e6dc388e58ed8e199b2798a6202393c685883058"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "alpha2_D019_Ti43Al16Zr5",
+      "group": "alpha2_D019_Zr5_of64",
+      "split": "train",
+      "purpose": "Equilibrium volume and mixing energy of Zr-bearing ordered Ti3Al.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-1823.vasp",
+          "sha256": "fcf59771b641df365ad7234ecbd74266cb22385a93871c9868574f29df165c7d"
+        },
+        "replication": [
+          2,
+          2,
+          2
+        ],
+        "initial_volume_target_A3_atom": 17.070625,
+        "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 1905,
+          "trials": 128,
+          "trial_selected": 2,
+          "mixing_sites": 48,
+          "shell_cutoff_A": 3.131179,
+          "shell_bonds": 192,
+          "rms_pair_fraction_residual": 0.002194
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/alpha2_D019_Ti43Al16Zr5/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 43,
+        "Al": 16,
+        "Zr": 5
+      },
+      "natoms": 64,
+      "min_distance_A": 2.846526097790183,
+      "volume_A3_atom": 17.07062500000063,
+      "sha256": "ce9a0fb40cd85110d82b9bb55f03e9f1dab9403a7a98acef06184db7a5b6f1e9",
+      "source": "",
+      "split_group": "alpha2_D019_Zr5_of64",
+      "parent_group": "alpha2_D019_Zr5_of64",
+      "input_sha256": {
+        "POSCAR": "ce9a0fb40cd85110d82b9bb55f03e9f1dab9403a7a98acef06184db7a5b6f1e9",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "402e689c57c41aaa3bafcc5b79d0f429383d0b53e1b4806c8c4c8a1315ac01b4"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "liquid_redecorated_40_20_40",
+      "source": "",
+      "parent_source": "liquid/TiAlZr_equilibrium_1051",
+      "group": "TiAlZr|2565|1795",
+      "split": "train",
+      "seed": 261205,
+      "mode": "spe",
+      "requested_counts": {
+        "Ti": 80,
+        "Al": 40,
+        "Zr": 80
+      },
+      "purpose": "Liquid-derived chemical environments at fixed parent density",
+      "split_group": "TiAlZr|2565|1795",
+      "parent_group": "TiAlZr|2565|1795|equilibrium",
+      "counts": {
+        "Al": 40,
+        "Ti": 80,
+        "Zr": 80
+      },
+      "volume_A3_atom": 20.4135717328549,
+      "min_distance_A": 2.231373397587509,
+      "input_sha256": {
+        "POSCAR": "885d6408c7efe2b23d6cba8e93f903ad468548f1e578fbc1927bc39750eb9e52",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "46a91536821fef92f1ad6b8bebdbecef888c91bb85765f8b135ec9858aedd05f"
+      },
+      "domain": "liquid_redecorated"
+    },
+    {
+      "id": "cpu_Ti7Al2Zr_equilibrium_3725",
+      "source": "liquid/Ti7Al2Zr_equilibrium_3725",
+      "mode": "spe",
+      "group": "Ti7Al2Zr|2783|1948",
+      "split": "train",
+      "purpose": "Ti-rich liquid at equilibrium density",
+      "cohort": "new",
+      "split_group": "Ti7Al2Zr|2783|1948",
+      "parent_group": "Ti7Al2Zr|2783|1948|equilibrium",
+      "counts": {
+        "Al": 40,
+        "Ti": 140,
+        "Zr": 20
+      },
+      "volume_A3_atom": 19.130603020749565,
+      "min_distance_A": 2.1996698920272415,
+      "staged_cpu_status": "PENDING 21040908",
+      "cpu_job": "21040908",
+      "input_sha256": {
+        "POSCAR": "4ed231137698c55bef6c4f35a731a44402920c21d6967d9e8da252b0caec15cf",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "0f431e87a74fceda6509e20e4ae717956972330549fb290d87c40298ecdbd6cd"
+      },
+      "domain": "liquid"
+    },
+    {
+      "id": "cpu_Ti7Al2Zr_compressed_4090",
+      "source": "liquid/Ti7Al2Zr_compressed_4090",
+      "mode": "spe",
+      "group": "Ti7Al2Zr|2783|1948",
+      "split": "train",
+      "purpose": "denser Ti-rich liquid at same temperature",
+      "cohort": "new",
+      "split_group": "Ti7Al2Zr|2783|1948",
+      "parent_group": "Ti7Al2Zr|2783|1948|compressed",
+      "counts": {
+        "Al": 40,
+        "Ti": 140,
+        "Zr": 20
+      },
+      "volume_A3_atom": 17.66888264033526,
+      "min_distance_A": 1.9427287599169145,
+      "staged_cpu_status": "PENDING 21040909",
+      "cpu_job": "21040909",
+      "input_sha256": {
+        "POSCAR": "bb596d7878315fbb3157b3cd77554e8b86197f968f21fb86a63d163fba875c51",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "fb6dbf1798aad079342de6316da2d063c1dc8fb646c40658bf1c9a6ebfbc104b"
+      },
+      "domain": "liquid"
+    },
+    {
+      "id": "cpu_alpha_Ti_sqs_random_0.01_916",
+      "source": "strain/alpha_Ti_sqs_random_0.01_916",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti114Al6Zr8",
+      "split": "train",
+      "purpose": "alpha random strain",
+      "cohort": "queued",
+      "split_group": "alpha_Ti|Ti114Al6Zr8",
+      "parent_group": "alpha_Ti|Ti114Al6Zr8",
+      "counts": {
+        "Al": 6,
+        "Ti": 114,
+        "Zr": 8
+      },
+      "volume_A3_atom": 17.31934777133061,
+      "min_distance_A": 2.8511488308315345,
+      "staged_cpu_status": "PENDING 21040252",
+      "cpu_job": "21040252",
+      "input_sha256": {
+        "POSCAR": "b2863f3e553731f6f5dc91f7b3e7efe0bbcea7ef815718840651a03f6e1b1152",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "7f10153dd5453ec42bf2453990571c09c2ba3feea4af33a5370adcde090541f7"
+      },
+      "domain": "strain"
+    },
+    {
+      "id": "cpu_alpha_Ti_sqs_9046",
+      "source": "sqs_md/alpha_Ti_sqs_9046",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti83Al26Zr19",
+      "split": "train",
+      "purpose": "thermal solid; same composition and topology as preceding reference",
+      "cohort": "new",
+      "split_group": "alpha_Ti|Ti83Al26Zr19",
+      "parent_group": "alpha_Ti|Ti83Al26Zr19",
+      "counts": {
+        "Al": 26,
+        "Ti": 83,
+        "Zr": 19
+      },
+      "volume_A3_atom": 18.54893415628882,
+      "min_distance_A": 2.088116376308008,
+      "staged_cpu_status": "PENDING 21040905",
+      "cpu_job": "21040905",
+      "input_sha256": {
+        "POSCAR": "094690e3d65bfd8f9128def463efb5ef7426aca934cb7f8ac443e85bf1e8313e",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "3175871e0c68f2bd6875c99964667341e183fd1901437528cf3b13d1d2374a6a"
+      },
+      "domain": "sqs_md"
+    },
+    {
+      "id": "alpha2_D019_Ti38Al16Zr10",
+      "group": "alpha2_D019_Zr10_of64",
+      "split": "train",
+      "purpose": "Equilibrium volume and mixing energy of Zr-bearing ordered Ti3Al.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-1823.vasp",
+          "sha256": "fcf59771b641df365ad7234ecbd74266cb22385a93871c9868574f29df165c7d"
+        },
+        "replication": [
+          2,
+          2,
+          2
+        ],
+        "initial_volume_target_A3_atom": 17.46125,
+        "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 1910,
+          "trials": 128,
+          "trial_selected": 1,
+          "mixing_sites": 48,
+          "shell_cutoff_A": 3.154882,
+          "shell_bonds": 192,
+          "rms_pair_fraction_residual": 0.002507
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/alpha2_D019_Ti38Al16Zr10/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 38,
+        "Al": 16,
+        "Zr": 10
+      },
+      "natoms": 64,
+      "min_distance_A": 2.8680747936411004,
+      "volume_A3_atom": 17.461250000000298,
+      "sha256": "e372dc58dda55805668f22eec7842e394b6389834d3ebb11caa0b24c380566f6",
+      "source": "",
+      "split_group": "alpha2_D019_Zr10_of64",
+      "parent_group": "alpha2_D019_Zr10_of64",
+      "input_sha256": {
+        "POSCAR": "e372dc58dda55805668f22eec7842e394b6389834d3ebb11caa0b24c380566f6",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "b38d632a91392ffab79bb4be04a5cd99f94c86d14b69feec83a2c758c3e49d5c"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "alpha_hcp_Ti30Al8Zr16",
+      "group": "alpha_beta_30_8_16",
+      "split": "train",
+      "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-46.vasp",
+          "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+        },
+        "replication": [
+          3,
+          3,
+          3
+        ],
+        "initial_volume_target_A3_atom": 19.061851851851856,
+        "occupations": "Substitutional Ti/Al/Zr on all sites.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 19416,
+          "trials": 128,
+          "trial_selected": 15,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.264379,
+          "shell_bonds": 324,
+          "rms_pair_fraction_residual": 0.00204
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/alpha_hcp_Ti30Al8Zr16/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 30,
+        "Al": 8,
+        "Zr": 16
+      },
+      "natoms": 54,
+      "min_distance_A": 2.9676170250318425,
+      "volume_A3_atom": 19.061851851852175,
+      "sha256": "7143545829e1501970dee7a7b19f43dd7f197e72294b8914af95e7d00f720c38",
+      "source": "",
+      "split_group": "alpha_beta_30_8_16",
+      "parent_group": "alpha_beta_30_8_16",
+      "input_sha256": {
+        "POSCAR": "7143545829e1501970dee7a7b19f43dd7f197e72294b8914af95e7d00f720c38",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "369a394fbba0ee17708fe0617043aa1b2fd9612650d4f771e1e223c865c99594"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "beta_bcc_Ti30Al8Zr16",
+      "group": "alpha_beta_30_8_16",
+      "split": "train",
+      "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+      "provenance": {
+        "template": {
+          "prototype": "conventional bcc, two sites"
+        },
+        "replication": [
+          3,
+          3,
+          3
+        ],
+        "initial_volume_target_A3_atom": 19.061851851851856,
+        "occupations": "Substitutional Ti/Al/Zr on all sites.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 22916,
+          "trials": 128,
+          "trial_selected": 73,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.206183,
+          "shell_bonds": 216,
+          "rms_pair_fraction_residual": 0.003536
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/beta_bcc_Ti30Al8Zr16/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 30,
+        "Al": 8,
+        "Zr": 16
+      },
+      "natoms": 54,
+      "min_distance_A": 2.914712075415862,
+      "volume_A3_atom": 19.061851851849294,
+      "sha256": "032675611e91761ac1f9ba27f5ca6ed14a2e9ecf2c593634230def4128164ee5",
+      "source": "",
+      "split_group": "alpha_beta_30_8_16",
+      "parent_group": "alpha_beta_30_8_16",
+      "input_sha256": {
+        "POSCAR": "032675611e91761ac1f9ba27f5ca6ed14a2e9ecf2c593634230def4128164ee5",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "a4e245f5443518ab29b62b844bf06a96d5825462513cec26624d87c78f47f705"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "cpu_alpha_Ti_sqs_normal_-0.005_1302",
+      "source": "strain/alpha_Ti_sqs_normal_-0.005_1302",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti94Al19Zr15",
+      "split": "test",
+      "purpose": "alpha normal strain; reference already accepted",
+      "cohort": "queued",
+      "split_group": "alpha_Ti|Ti94Al19Zr15",
+      "parent_group": "alpha_Ti|Ti94Al19Zr15",
+      "counts": {
+        "Al": 19,
+        "Ti": 94,
+        "Zr": 15
+      },
+      "volume_A3_atom": 17.23275103247396,
+      "min_distance_A": 2.864178380600381,
+      "staged_cpu_status": "PENDING 21040211",
+      "cpu_job": "21040211",
+      "input_sha256": {
+        "POSCAR": "f91f59a73c82596574363d1ab08e68e47977285cd6e04f5f47a25c8a8dd6e51c",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "aba6e4689d6ae37b72d4c06969a0a38c4a29904bd5a5c024ed0093c98c7275a1"
+      },
+      "domain": "strain"
+    },
+    {
+      "id": "cpu_beta_Ti_Al15Ti93Zr20",
+      "source": "sqs_mod/beta_Ti_Al15Ti93Zr20",
+      "mode": "spe",
+      "group": "beta_Ti|Ti93Al15Zr20",
+      "split": "test",
+      "purpose": "beta reference for shear",
+      "cohort": "queued",
+      "split_group": "beta_Ti|Ti93Al15Zr20",
+      "parent_group": "beta_Ti|Ti93Al15Zr20",
+      "counts": {
+        "Al": 15,
+        "Ti": 93,
+        "Zr": 20
+      },
+      "volume_A3_atom": 17.18999513212213,
+      "min_distance_A": 2.8159993365587415,
+      "staged_cpu_status": "PENDING 21040092",
+      "cpu_job": "21040092",
+      "input_sha256": {
+        "POSCAR": "7d8f422a72197bd12c5a1f98d9452d69832224e253bbc45f844286dfbccc4828",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "37b72376ef21184c2dc6971cbdfc254e72a7738a4cba1d4cd007204ee5143d12"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "cpu_beta_Ti_sqs_shear_0.02_1927",
+      "source": "strain/beta_Ti_sqs_shear_0.02_1927",
+      "mode": "spe",
+      "group": "beta_Ti|Ti93Al15Zr20",
+      "split": "test",
+      "purpose": "beta shear",
+      "cohort": "queued",
+      "split_group": "beta_Ti|Ti93Al15Zr20",
+      "parent_group": "beta_Ti|Ti93Al15Zr20",
+      "counts": {
+        "Al": 15,
+        "Ti": 93,
+        "Zr": 20
+      },
+      "volume_A3_atom": 17.183119134069283,
+      "min_distance_A": 2.7785795181175423,
+      "staged_cpu_status": "PENDING 21040251",
+      "cpu_job": "21040251",
+      "input_sha256": {
+        "POSCAR": "5f89b32128d98dac07163ed052cce7732fadcb7565159611de9a2150337922bc",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "86129bac191dab67d54bb1ad208cdd39f9355906d46ed35243c8a6d34fa6756b"
+      },
+      "domain": "strain"
+    },
+    {
+      "id": "cpu_beta_Ti_Al31Ti82Zr15",
+      "source": "sqs_mod/beta_Ti_Al31Ti82Zr15",
+      "mode": "spe",
+      "group": "beta_Ti|Ti82Al31Zr15",
+      "split": "test",
+      "purpose": "beta reference for volume",
+      "cohort": "queued",
+      "split_group": "beta_Ti|Ti82Al31Zr15",
+      "parent_group": "beta_Ti|Ti82Al31Zr15",
+      "counts": {
+        "Al": 31,
+        "Ti": 82,
+        "Zr": 15
+      },
+      "volume_A3_atom": 17.18999513212213,
+      "min_distance_A": 2.815999336558741,
+      "staged_cpu_status": "PENDING 21040178",
+      "cpu_job": "21040178",
+      "input_sha256": {
+        "POSCAR": "623bdaa3daa6a4a633a55a051f0377e3030c52961553747d314881a47010ee01",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "4ad52c3f2014450ce87e5ef6f1a96a9795ac6016145c5d1126abc35b248c3d30"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "cpu_beta_Ti_sqs_volume_1.04_1669",
+      "source": "strain/beta_Ti_sqs_volume_1.04_1669",
+      "mode": "spe",
+      "group": "beta_Ti|Ti82Al31Zr15",
+      "split": "test",
+      "purpose": "beta volume",
+      "cohort": "queued",
+      "split_group": "beta_Ti|Ti82Al31Zr15",
+      "parent_group": "beta_Ti|Ti82Al31Zr15",
+      "counts": {
+        "Al": 31,
+        "Ti": 82,
+        "Zr": 15
+      },
+      "volume_A3_atom": 17.87759493740702,
+      "min_distance_A": 2.8530562085162625,
+      "staged_cpu_status": "PENDING 21040451",
+      "cpu_job": "21040451",
+      "input_sha256": {
+        "POSCAR": "2598034476b9f3280da9f0e35985c11f6fdb41e6ec95f5843e47a019f10e62f5",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "1873a80e841f3e12195968c2a14589f2ea03ad757a2641556da465e843a46b0f"
+      },
+      "domain": "strain"
+    },
+    {
+      "id": "cpu_alpha_Ti_Al19Ti97Zr12",
+      "source": "sqs_mod/alpha_Ti_Al19Ti97Zr12",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti97Al19Zr12",
+      "split": "train",
+      "purpose": "new joint composition; intermediate Ti-rich alpha",
+      "cohort": "new",
+      "split_group": "alpha_Ti|Ti97Al19Zr12",
+      "parent_group": "alpha_Ti|Ti97Al19Zr12",
+      "counts": {
+        "Al": 19,
+        "Ti": 97,
+        "Zr": 12
+      },
+      "volume_A3_atom": 17.31934777133061,
+      "min_distance_A": 2.873539122165753,
+      "staged_cpu_status": "PENDING 21040902",
+      "cpu_job": "21040902",
+      "input_sha256": {
+        "POSCAR": "e307b02fb7e8db3194fce7a6d09572efa2ce2858806c7f4a1e4f80a1748d9ae4",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "e16470b33d9301d71414ebfbbc61604c6f42da45a872cfa271d053a69fc851ea"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "cpu_alpha_Ti_Al13Ti100Zr15",
+      "source": "sqs_mod/alpha_Ti_Al13Ti100Zr15",
+      "mode": "spe",
+      "group": "alpha_Ti|Ti100Al13Zr15",
+      "split": "validation",
+      "purpose": "independent bulk energy and stress validation",
+      "cohort": "new",
+      "split_group": "alpha_Ti|Ti100Al13Zr15",
+      "parent_group": "alpha_Ti|Ti100Al13Zr15",
+      "counts": {
+        "Al": 13,
+        "Ti": 100,
+        "Zr": 15
+      },
+      "volume_A3_atom": 17.31934777133061,
+      "min_distance_A": 2.873539122165753,
+      "staged_cpu_status": "PENDING 21040903",
+      "cpu_job": "21040903",
+      "input_sha256": {
+        "POSCAR": "dc283626a68285567c617ff3ec631ff548dc8c735ec115b3add4ca8916516d7b",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "e16470b33d9301d71414ebfbbc61604c6f42da45a872cfa271d053a69fc851ea"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "cpu_beta_Ti_Al30Ti72Zr26",
+      "source": "sqs_mod/beta_Ti_Al30Ti72Zr26",
+      "mode": "spe",
+      "group": "beta_Ti|Ti72Al30Zr26",
+      "split": "test",
+      "purpose": "new joint composition; Zr-rich end of prepared beta SQS",
+      "cohort": "new",
+      "split_group": "beta_Ti|Ti72Al30Zr26",
+      "parent_group": "beta_Ti|Ti72Al30Zr26",
+      "counts": {
+        "Al": 30,
+        "Ti": 72,
+        "Zr": 26
+      },
+      "volume_A3_atom": 17.18999513212213,
+      "min_distance_A": 2.8159993365587415,
+      "staged_cpu_status": "PENDING 21040910",
+      "cpu_job": "21040910",
+      "input_sha256": {
+        "POSCAR": "bd7aa50606b95572631012b78232542b7f5d8aee22f63eff56dd6a8c34a290e1",
+        "POTCAR": "3863189095c28c36c81592658df4f441992bd2cd9c266541c2d6872e92bd86f2",
+        "INCAR": "ab9fd42d1ae69b24329442c6ddd9ce3c3ba9efe295279a0e6dfd9d8d92374605",
+        "KPOINTS": "37b72376ef21184c2dc6971cbdfc254e72a7738a4cba1d4cd007204ee5143d12"
+      },
+      "domain": "sqs_mod"
+    },
+    {
+      "id": "gamma_L10_Ti26Al32Zr6",
+      "group": "gamma_L10_Zr6_of64",
+      "split": "validation",
+      "purpose": "Equilibrium lattice and energy of gamma-TiAl along the 50 at.% Al section.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-1953.vasp",
+          "sha256": "1eedfaadc0f4d9e208f9787f156be5f7108fe6280be0169e1f425fb4402fddf7"
+        },
+        "replication": [
+          4,
+          4,
+          2
+        ],
+        "initial_volume_target_A3_atom": 16.68875,
+        "occupations": "Ti/Zr mixing on Ti sublattice. Al sublattice fully occupied by Al.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 1106,
+          "trials": 128,
+          "trial_selected": 4,
+          "mixing_sites": 32,
+          "shell_cutoff_A": 3.136812,
+          "shell_bonds": 64,
+          "rms_pair_fraction_residual": 0.001426
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/gamma_L10_Ti26Al32Zr6/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 26,
+        "Al": 32,
+        "Zr": 6
+      },
+      "natoms": 64,
+      "min_distance_A": 2.851647702612249,
+      "volume_A3_atom": 16.68874999999899,
+      "sha256": "4ac4f3cfe450989fc9afb68e30c04bf27ed724974fabdc6971ac2fdf15053ac9",
+      "source": "",
+      "split_group": "gamma_L10_Zr6_of64",
+      "parent_group": "gamma_L10_Zr6_of64",
+      "input_sha256": {
+        "POSCAR": "4ac4f3cfe450989fc9afb68e30c04bf27ed724974fabdc6971ac2fdf15053ac9",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "9f7eb2ce21be33c0b62a3b685ff21fc6b6fd0d7b9575b70d201853b24757e167"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "alpha_hcp_Ti40Al8Zr6",
+      "group": "alpha_beta_40_8_6",
+      "split": "test",
+      "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-46.vasp",
+          "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+        },
+        "replication": [
+          3,
+          3,
+          3
+        ],
+        "initial_volume_target_A3_atom": 17.921111111111113,
+        "occupations": "Substitutional Ti/Al/Zr on all sites.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 19406,
+          "trials": 128,
+          "trial_selected": 6,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.197917,
+          "shell_bonds": 324,
+          "rms_pair_fraction_residual": 0.001485
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/alpha_hcp_Ti40Al8Zr6/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 40,
+        "Al": 8,
+        "Zr": 6
+      },
+      "natoms": 54,
+      "min_distance_A": 2.9071970423114952,
+      "volume_A3_atom": 17.921111111110328,
+      "sha256": "d9ef88a883b90eff80534fe59c4cafe2b787392a63352a786a9928e2ab578b05",
+      "source": "",
+      "split_group": "alpha_beta_40_8_6",
+      "parent_group": "alpha_beta_40_8_6",
+      "input_sha256": {
+        "POSCAR": "d9ef88a883b90eff80534fe59c4cafe2b787392a63352a786a9928e2ab578b05",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "f156dc7cb00d64b33986404258aa21f37532a36bc4b391a7e75245e533004ae8"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "beta_bcc_Ti40Al8Zr6",
+      "group": "alpha_beta_40_8_6",
+      "split": "test",
+      "purpose": "Matched hcp/bcc energy and equilibrium volume at fixed composition; inspect relaxed topology.",
+      "provenance": {
+        "template": {
+          "prototype": "conventional bcc, two sites"
+        },
+        "replication": [
+          3,
+          3,
+          3
+        ],
+        "initial_volume_target_A3_atom": 17.921111111111113,
+        "occupations": "Substitutional Ti/Al/Zr on all sites.",
+        "decoration": "First-shell pair-count fit to fixed-composition random occupations.",
+        "decoration_check": {
+          "seed": 22906,
+          "trials": 128,
+          "trial_selected": 32,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.140906,
+          "shell_bonds": 216,
+          "rms_pair_fraction_residual": 0.001796
+        },
+        "split_policy": "v3 new composition group. Preserve v2 member assignments. Training on new gamma/beta compositions changes the interpretation of v2 phase-level holdouts.",
+        "composition_screen_sources_sha256": {
+          "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+          "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+          "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+          "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7"
+        }
+      },
+      "poscar": "inputs/beta_bcc_Ti40Al8Zr6/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 40,
+        "Al": 8,
+        "Zr": 6
+      },
+      "natoms": 54,
+      "min_distance_A": 2.85536922499229,
+      "volume_A3_atom": 17.921111111111856,
+      "sha256": "bff9000221b188d5e01990304a46d21a34d72e8dbb0b3d491480ae2f239459e6",
+      "source": "",
+      "split_group": "alpha_beta_40_8_6",
+      "parent_group": "alpha_beta_40_8_6",
+      "input_sha256": {
+        "POSCAR": "bff9000221b188d5e01990304a46d21a34d72e8dbb0b3d491480ae2f239459e6",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "8e46c7820470cb892d893d0a32ca371037a63ac064e39d318fdcc9fa94f69c3c"
+      },
+      "domain": "bulk_alloy"
+    },
+    {
+      "id": "ordered_mp-1215242",
+      "split": "external",
+      "group": "external_mp-1215242",
+      "purpose": "Ordered ternary reference under the project DFT protocol; external-only benchmark.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-1215242.vasp",
+          "sha256": "4979479a2230acd0d9d119c4226522f4af57f33901a4aaab023110394fff8b9c"
+        },
+        "occupations": "Published ordered cell.",
+        "split_policy": "External for all steps; same source as the public benchmark."
+      },
+      "poscar": "inputs/ordered_mp-1215242/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 4,
+        "Al": 2,
+        "Zr": 2
+      },
+      "natoms": 8,
+      "min_distance_A": 2.8287231272500746,
+      "volume_A3_atom": 18.265949709149083,
+      "sha256": "13b08df6972c89a35df325b12affd489cbe03668717a391ee1e64ce049054801",
+      "source": "",
+      "split_group": "external_mp-1215242",
+      "parent_group": "external_mp-1215242",
+      "input_sha256": {
+        "POSCAR": "13b08df6972c89a35df325b12affd489cbe03668717a391ee1e64ce049054801",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "c0d7b33e1f323d339341d475ed082ff6fb62654f3e27bbbe2a9fc9099526fb0f"
+      },
+      "domain": "ordered"
+    },
+    {
+      "id": "ordered_mp-1064892",
+      "split": "external",
+      "group": "external_mp-1064892",
+      "purpose": "Ordered ternary reference under the project DFT protocol; external-only benchmark.",
+      "provenance": {
+        "template": {
+          "file": "references/structures/mp-1064892.vasp",
+          "sha256": "7943c9b25884eb43f7eb1be61a549524afc0e163aed7f08601e53a6cd4ed3f54"
+        },
+        "occupations": "Published ordered cell.",
+        "split_policy": "External for all steps; same source as the public benchmark."
+      },
+      "poscar": "inputs/ordered_mp-1064892/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 1,
+        "Al": 1,
+        "Zr": 2
+      },
+      "natoms": 4,
+      "min_distance_A": 2.969542219849382,
+      "volume_A3_atom": 20.157961998101378,
+      "sha256": "b2031aeac47578afe490c157e9a95a1cdba90302481c0fb5e91910d8d2f9ddd1",
+      "source": "",
+      "split_group": "external_mp-1064892",
+      "parent_group": "external_mp-1064892",
+      "input_sha256": {
+        "POSCAR": "b2031aeac47578afe490c157e9a95a1cdba90302481c0fb5e91910d8d2f9ddd1",
+        "POTCAR": "12dbb9598bd1838a4c32fce3fee83ac9ed8e5c9d65af4057551526f2e8b2c583",
+        "INCAR": "5ff5cd17b70f4cedf500d0f1790f2c77272ed11961504223b25babb6ddc6eed8",
+        "KPOINTS": "fb16aa354d50cc4dca6f169160ff0aa095e5de41a9bba1283bd7ed0da8105de1"
+      },
+      "domain": "ordered"
+    }
+  ],
+  "control_cpu_xml_sha256": "6a70e3e7ac2320c91ef66b6bd9256397c575a5130cb79524808e864aef5ba090",
+  "gpu_binary": "/misc/home4/u2626/SOFT/vasp.6.6.1_gpu_grace/bin/vasp_std",
+  "gpu_binary_sha256": "c5bf9bdcdd51e2123d33113cdfd4476a84a660d18adb2ad8625cd61346af5421",
+  "runtime_example": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast/defect/alpha_Ti_prototype_vacancy_single_14",
+  "runtime_script_sha256": "f6b849a5930a33b3b082348b1c7f05c2e48266ebadb2d875afb1a1873919606e",
+  "paw_component_sha256": {
+    "Al": "17880443556af62b473fe41b62a467bd001ad55d2cabe504a3f22e34d4e9db96",
+    "Ti": "1a7a8efddf2a5b6c8861aa48543d0531abc8e9b6e54500458b415b06354c25ba",
+    "Zr": "e3d75732e64ed47e733ef12202d7082321f6b043dd450e16fe03b686b180cdc0"
+  }
+}
