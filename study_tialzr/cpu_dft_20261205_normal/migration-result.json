@@ -1,0 +1,269 @@
+{
+  "counts": {
+    "errors": 0,
+    "gpu_reserved": 2,
+    "gpu_transfers": 5,
+    "pending": 26,
+    "skipped": 0,
+    "staged": 97
+  },
+  "errors": {},
+  "gpu_reserved": [
+    "liquid/TiAlZr_compressed_5932",
+    "liquid/TiAlZr_equilibrium_5996"
+  ],
+  "gpu_transfers": {
+    "liquid/Ti7Al2Zr_compressed_619": {
+      "barrier": "2026-12-05T21:44:28",
+      "gpu_job": "21052311",
+      "id": "reserve_Ti7Al2Zr_compressed_619",
+      "job": "21047046",
+      "origin": "CPU-to-GPU queue reconciliation",
+      "source": "liquid/Ti7Al2Zr_compressed_619",
+      "state": "cancel_requested"
+    },
+    "liquid/Ti7Al2Zr_equilibrium_1767": {
+      "barrier": "2026-12-05T21:44:31",
+      "gpu_job": "21052311",
+      "id": "reserve_Ti7Al2Zr_equilibrium_1767",
+      "job": "21050587",
+      "origin": "CPU-to-GPU queue reconciliation",
+      "source": "liquid/Ti7Al2Zr_equilibrium_1767",
+      "state": "cancel_requested"
+    },
+    "sqs_mod/alpha_Ti_Al13Ti100Zr15": {
+      "barrier": "2026-12-05T21:44:31",
+      "gpu_job": "21050606",
+      "id": "cpu_alpha_Ti_Al13Ti100Zr15",
+      "job": "21040903",
+      "origin": "CPU-to-GPU queue reconciliation",
+      "source": "sqs_mod/alpha_Ti_Al13Ti100Zr15",
+      "state": "cancel_requested"
+    },
+    "sqs_mod/alpha_Ti_Al19Ti97Zr12": {
+      "barrier": "2026-12-05T21:44:34",
+      "gpu_job": "21050606",
+      "id": "cpu_alpha_Ti_Al19Ti97Zr12",
+      "job": "21040902",
+      "origin": "CPU-to-GPU queue reconciliation",
+      "source": "sqs_mod/alpha_Ti_Al19Ti97Zr12",
+      "state": "cancel_requested"
+    },
+    "sqs_mod/beta_Ti_Al30Ti72Zr26": {
+      "barrier": "2026-12-05T21:44:34",
+      "gpu_job": "21050606",
+      "id": "cpu_beta_Ti_Al30Ti72Zr26",
+      "job": "21040910",
+      "origin": "CPU-to-GPU queue reconciliation",
+      "source": "sqs_mod/beta_Ti_Al30Ti72Zr26",
+      "state": "cancel_requested"
+    }
+  },
+  "pending": {
+    "liquid/Ti7Al2Zr_compressed_4061": [
+      "21040941",
+      "21052732"
+    ],
+    "liquid/Ti7Al2Zr_compressed_4069": [
+      "21040942",
+      "21052733"
+    ],
+    "liquid/Ti7Al2Zr_compressed_4094": [
+      "21040943",
+      "21052734"
+    ],
+    "liquid/Ti7Al2Zr_compressed_4097": [
+      "21041177",
+      "21052735"
+    ],
+    "liquid/Ti7Al2Zr_compressed_4113": [
+      "21041201",
+      "21052736"
+    ],
+    "liquid/Ti7Al2Zr_compressed_4118": [
+      "21041238",
+      "21052737"
+    ],
+    "liquid/Ti7Al2Zr_compressed_612": [
+      "21044122",
+      "21052739"
+    ],
+    "liquid/Ti7Al2Zr_compressed_618": [
+      "21044249",
+      "21052740"
+    ],
+    "liquid/Ti7Al2Zr_compressed_630": [
+      "21048500",
+      "21052741"
+    ],
+    "liquid/Ti7Al2Zr_compressed_646": [
+      "21048745",
+      "21052742"
+    ],
+    "liquid/Ti7Al2Zr_compressed_665": [
+      "21048905",
+      "21052743"
+    ],
+    "liquid/Ti7Al2Zr_compressed_701": [
+      "21049656",
+      "21052744"
+    ],
+    "liquid/Ti7Al2Zr_compressed_702": [
+      "21049746",
+      "21052745"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_1731": [
+      "21049853",
+      "21052746"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_1744": [
+      "21049854",
+      "21052747"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_1752": [
+      "21049855",
+      "21052749"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_1779": [
+      "21050592",
+      "21052750"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_1789": [
+      "21050612",
+      "21052757"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_1799": [
+      "21050712",
+      "21052758"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_1812": [
+      "21050818",
+      "21052759"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_3646": [
+      "21050970",
+      "21052760"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_3673": [
+      "21051000",
+      "21052761"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_3679": [
+      "21051312",
+      "21052762"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_3704": [
+      "21051700",
+      "21052763"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_3709": [
+      "21051713",
+      "21052764"
+    ],
+    "liquid/Ti7Al2Zr_equilibrium_3724": [
+      "21051875",
+      "21052765"
+    ]
+  },
+  "scope": "existing defect-free ternary SPEs",
+  "skipped": {},
+  "staged": [
+    "liquid/TiAlZr_compressed_2228",
+    "liquid/TiAlZr_compressed_2243",
+    "liquid/TiAlZr_compressed_2271",
+    "liquid/TiAlZr_compressed_2288",
+    "liquid/TiAlZr_compressed_2307",
+    "liquid/TiAlZr_compressed_2315",
+    "liquid/TiAlZr_compressed_2319",
+    "liquid/TiAlZr_compressed_5869",
+    "liquid/TiAlZr_compressed_5888",
+    "liquid/TiAlZr_compressed_5906",
+    "liquid/TiAlZr_compressed_5942",
+    "liquid/TiAlZr_compressed_5945",
+    "liquid/TiAlZr_compressed_5947",
+    "liquid/TiAlZr_compressed_5952",
+    "liquid/TiAlZr_equilibrium_1013",
+    "liquid/TiAlZr_equilibrium_1016",
+    "liquid/TiAlZr_equilibrium_1024",
+    "liquid/TiAlZr_equilibrium_1042",
+    "liquid/TiAlZr_equilibrium_1071",
+    "liquid/TiAlZr_equilibrium_1088",
+    "liquid/TiAlZr_equilibrium_1109",
+    "liquid/TiAlZr_equilibrium_5959",
+    "liquid/TiAlZr_equilibrium_5969",
+    "liquid/TiAlZr_equilibrium_5981",
+    "liquid/TiAlZr_equilibrium_6023",
+    "liquid/TiAlZr_equilibrium_6029",
+    "liquid/TiAlZr_equilibrium_6046",
+    "liquid/TiAlZr_equilibrium_6047",
+    "sqs_md/alpha_Ti_sqs_10078",
+    "sqs_md/alpha_Ti_sqs_1226",
+    "sqs_md/alpha_Ti_sqs_2935",
+    "sqs_md/alpha_Ti_sqs_3836",
+    "sqs_md/alpha_Ti_sqs_456",
+    "sqs_md/alpha_Ti_sqs_5199",
+    "sqs_md/alpha_Ti_sqs_5575",
+    "sqs_md/alpha_Ti_sqs_5756",
+    "sqs_md/alpha_Ti_sqs_5878",
+    "sqs_md/alpha_Ti_sqs_6312",
+    "sqs_md/alpha_Ti_sqs_6955",
+    "sqs_md/alpha_Ti_sqs_7980",
+    "sqs_md/alpha_Ti_sqs_8807",
+    "sqs_md/alpha_Ti_sqs_9759",
+    "sqs_md/beta_Ti_sqs_10202",
+    "sqs_md/beta_Ti_sqs_10390",
+    "sqs_md/beta_Ti_sqs_1909",
+    "sqs_md/beta_Ti_sqs_2664",
+    "sqs_md/beta_Ti_sqs_2729",
+    "sqs_md/beta_Ti_sqs_3598",
+    "sqs_md/beta_Ti_sqs_3990",
+    "sqs_md/beta_Ti_sqs_4721",
+    "sqs_md/beta_Ti_sqs_5513",
+    "sqs_md/beta_Ti_sqs_7131",
+    "sqs_md/beta_Ti_sqs_748",
+    "sqs_md/beta_Ti_sqs_8235",
+    "sqs_md/beta_Ti_sqs_8709",
+    "sqs_md/beta_Ti_sqs_9353",
+    "sqs_mod/alpha_Ti_Al12Ti104Zr12",
+    "sqs_mod/alpha_Ti_Al12Ti108Zr8",
+    "sqs_mod/alpha_Ti_Al13Ti111Zr4",
+    "sqs_mod/alpha_Ti_Al13Ti96Zr19",
+    "sqs_mod/alpha_Ti_Al19Ti101Zr8",
+    "sqs_mod/alpha_Ti_Al19Ti105Zr4",
+    "sqs_mod/alpha_Ti_Al19Ti90Zr19",
+    "sqs_mod/alpha_Ti_Al25Ti91Zr12",
+    "sqs_mod/alpha_Ti_Al25Ti95Zr8",
+    "sqs_mod/alpha_Ti_Al25Ti99Zr4",
+    "sqs_mod/alpha_Ti_Al26Ti87Zr15",
+    "sqs_mod/alpha_Ti_Al32Ti81Zr15",
+    "sqs_mod/alpha_Ti_Al32Ti84Zr12",
+    "sqs_mod/alpha_Ti_Al32Ti88Zr8",
+    "sqs_mod/alpha_Ti_Al32Ti92Zr4",
+    "sqs_mod/alpha_Ti_Al6Ti103Zr19",
+    "sqs_mod/alpha_Ti_Al6Ti107Zr15",
+    "sqs_mod/alpha_Ti_Al6Ti110Zr12",
+    "sqs_mod/alpha_Ti_Al6Ti118Zr4",
+    "sqs_mod/beta_Ti_Al15Ti103Zr10",
+    "sqs_mod/beta_Ti_Al15Ti108Zr5",
+    "sqs_mod/beta_Ti_Al15Ti87Zr26",
+    "sqs_mod/beta_Ti_Al15Ti98Zr15",
+    "sqs_mod/beta_Ti_Al23Ti100Zr5",
+    "sqs_mod/beta_Ti_Al23Ti79Zr26",
+    "sqs_mod/beta_Ti_Al23Ti85Zr20",
+    "sqs_mod/beta_Ti_Al23Ti90Zr15",
+    "sqs_mod/beta_Ti_Al23Ti95Zr10",
+    "sqs_mod/beta_Ti_Al31Ti77Zr20",
+    "sqs_mod/beta_Ti_Al31Ti87Zr10",
+    "sqs_mod/beta_Ti_Al31Ti92Zr5",
+    "sqs_mod/beta_Ti_Al38Ti64Zr26",
+    "sqs_mod/beta_Ti_Al38Ti70Zr20",
+    "sqs_mod/beta_Ti_Al38Ti75Zr15",
+    "sqs_mod/beta_Ti_Al38Ti80Zr10",
+    "sqs_mod/beta_Ti_Al38Ti85Zr5",
+    "sqs_mod/beta_Ti_Al7Ti95Zr26",
+    "sqs_mod/beta_Ti_Al8Ti100Zr20",
+    "sqs_mod/beta_Ti_Al8Ti105Zr15",
+    "sqs_mod/beta_Ti_Al8Ti110Zr10",
+    "sqs_mod/beta_Ti_Al8Ti115Zr5"
+  ]
+}

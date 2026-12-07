@@ -1,0 +1,741 @@
+{
+  "coverage_sha256": {
+    "output/Ti-Al-Zr_composition_domain_20261203.csv": "18c686ba8d162a3b2ae783541f83e317eeb2993b80cae42109ece1eb7f45174e",
+    "output/Ti-Al-Zr_DFT_priority_20261203.csv": "7ed8578462a5655eea83d2b6ef0f431d1d49ca48ce191f40b2a396d1e3c34e7d",
+    "study_tialzr/references/benchmark.json": "6ad4a0ff9d75defd11e17b0dc50e0560639fb624cf891f29f487a97fb46c82e1",
+    "study_tialzr/gamma_lattice/spec.json": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7",
+    "structures.csv": "39903fe1758263b278740ec0c2aaa78b1590b8d3e76e7ad97dc459c132f76f31",
+    "parent_manifest": "391c08048908c23f64ca2b353428c5cac00132c632b293be7fe4d33bdf618608"
+  },
+  "rows": [
+    {
+      "id": "reserve_Ti7Al2Zr_equilibrium_1767",
+      "source": "liquid/Ti7Al2Zr_equilibrium_1767",
+      "group": "Ti7Al2Zr|2783|2412",
+      "split": "validation",
+      "mode": "spe",
+      "domain": "liquid",
+      "counts": {
+        "Ti": 140,
+        "Al": 40,
+        "Zr": 20
+      },
+      "temperature_K": 2412,
+      "purpose": "held-out temperature density pair"
+    },
+    {
+      "id": "reserve_Ti7Al2Zr_compressed_619",
+      "source": "liquid/Ti7Al2Zr_compressed_619",
+      "group": "Ti7Al2Zr|2783|2412",
+      "split": "validation",
+      "mode": "spe",
+      "domain": "liquid",
+      "counts": {
+        "Ti": 140,
+        "Al": 40,
+        "Zr": 20
+      },
+      "temperature_K": 2412,
+      "purpose": "held-out temperature density pair"
+    },
+    {
+      "id": "reserve_TiAlZr_equilibrium_5996",
+      "source": "liquid/TiAlZr_equilibrium_5996",
+      "group": "TiAlZr|2565|2223",
+      "split": "test",
+      "mode": "spe",
+      "domain": "liquid",
+      "counts": {
+        "Ti": 67,
+        "Al": 67,
+        "Zr": 66
+      },
+      "temperature_K": 2223,
+      "purpose": "held-out temperature density pair"
+    },
+    {
+      "id": "reserve_TiAlZr_compressed_5932",
+      "source": "liquid/TiAlZr_compressed_5932",
+      "group": "TiAlZr|2565|2223",
+      "split": "test",
+      "mode": "spe",
+      "domain": "liquid",
+      "counts": {
+        "Ti": 67,
+        "Al": 67,
+        "Zr": 66
+      },
+      "temperature_K": 2223,
+      "purpose": "held-out temperature density pair"
+    },
+    {
+      "id": "alpha_hcp_Ti24Al6Zr24",
+      "group": "followup_bulk_24_6_24",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Matched hcp/bcc energy and volume",
+      "provenance": {
+        "prototype": {
+          "file": "mp-46.vasp",
+          "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+        },
+        "reps": [
+          3,
+          3,
+          3
+        ],
+        "decoration": {
+          "seed": "alpha_hcp_Ti24Al6Zr24",
+          "trials": 128,
+          "trial_selected": 11,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.317507,
+          "shell_bonds": 324,
+          "rms_pair_fraction_residual": 0.00218
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/alpha_hcp_Ti24Al6Zr24/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 24,
+        "Al": 6,
+        "Zr": 24
+      },
+      "natoms": 54,
+      "min_distance_A": 3.015915,
+      "volume_A3_atom": 20.007778,
+      "sha256": "05d12e630c82e2fa628948e13f293caeb6e2dd9d1a285c64a0a6c5c14b1894e9"
+    },
+    {
+      "id": "beta_bcc_Ti24Al6Zr24",
+      "group": "followup_bulk_24_6_24",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Matched hcp/bcc energy and volume",
+      "provenance": {
+        "prototype": "bcc conventional two-site cell",
+        "reps": [
+          3,
+          3,
+          3
+        ],
+        "decoration": {
+          "seed": "beta_bcc_Ti24Al6Zr24",
+          "trials": 128,
+          "trial_selected": 101,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.258364,
+          "shell_bonds": 216,
+          "rms_pair_fraction_residual": 0.002802
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/beta_bcc_Ti24Al6Zr24/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 24,
+        "Al": 6,
+        "Zr": 24
+      },
+      "natoms": 54,
+      "min_distance_A": 2.962149,
+      "volume_A3_atom": 20.007778,
+      "sha256": "aa333495ff4d9bc2fceb5efe806ced241ab75ae689b69dded68ed7353c1b1800"
+    },
+    {
+      "id": "alpha_hcp_Ti12Al3Zr39",
+      "group": "followup_bulk_12_3_39",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Matched hcp/bcc energy and volume",
+      "provenance": {
+        "prototype": {
+          "file": "mp-46.vasp",
+          "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+        },
+        "reps": [
+          3,
+          3,
+          3
+        ],
+        "decoration": {
+          "seed": "alpha_hcp_Ti12Al3Zr39",
+          "trials": 128,
+          "trial_selected": 29,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.41212,
+          "shell_bonds": 324,
+          "rms_pair_fraction_residual": 0.000819
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/alpha_hcp_Ti12Al3Zr39/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 12,
+        "Al": 3,
+        "Zr": 39
+      },
+      "natoms": 54,
+      "min_distance_A": 3.101927,
+      "volume_A3_atom": 21.768889,
+      "sha256": "9cd34aa73eced83eaad616338e9ad982cecf84801135edfb08a66052e00b5dd7"
+    },
+    {
+      "id": "beta_bcc_Ti12Al3Zr39",
+      "group": "followup_bulk_12_3_39",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Matched hcp/bcc energy and volume",
+      "provenance": {
+        "prototype": "bcc conventional two-site cell",
+        "reps": [
+          3,
+          3,
+          3
+        ],
+        "decoration": {
+          "seed": "beta_bcc_Ti12Al3Zr39",
+          "trials": 128,
+          "trial_selected": 14,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.35129,
+          "shell_bonds": 216,
+          "rms_pair_fraction_residual": 0.001961
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/beta_bcc_Ti12Al3Zr39/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 12,
+        "Al": 3,
+        "Zr": 39
+      },
+      "natoms": 54,
+      "min_distance_A": 3.046628,
+      "volume_A3_atom": 21.768889,
+      "sha256": "86d3cfb4bb45431ac807d2bc96682c0a7077faa34a9195cee83325d14831c829"
+    },
+    {
+      "id": "alpha_hcp_Ti23Al16Zr15",
+      "group": "followup_bulk_23_16_15",
+      "split": "validation",
+      "domain": "bulk_alloy",
+      "purpose": "Matched hcp/bcc energy and volume",
+      "provenance": {
+        "prototype": {
+          "file": "mp-46.vasp",
+          "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+        },
+        "reps": [
+          3,
+          3,
+          3
+        ],
+        "decoration": {
+          "seed": "alpha_hcp_Ti23Al16Zr15",
+          "trials": 128,
+          "trial_selected": 25,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.250194,
+          "shell_bonds": 324,
+          "rms_pair_fraction_residual": 0.002359
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/alpha_hcp_Ti23Al16Zr15/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 23,
+        "Al": 16,
+        "Zr": 15
+      },
+      "natoms": 54,
+      "min_distance_A": 2.954722,
+      "volume_A3_atom": 18.814444,
+      "sha256": "a83ac077e4c700ff3d3a3a0ef152576272f103affee9a2eecdf298b05b19b176"
+    },
+    {
+      "id": "beta_bcc_Ti23Al16Zr15",
+      "group": "followup_bulk_23_16_15",
+      "split": "validation",
+      "domain": "bulk_alloy",
+      "purpose": "Matched hcp/bcc energy and volume",
+      "provenance": {
+        "prototype": "bcc conventional two-site cell",
+        "reps": [
+          3,
+          3,
+          3
+        ],
+        "decoration": {
+          "seed": "beta_bcc_Ti23Al16Zr15",
+          "trials": 128,
+          "trial_selected": 46,
+          "mixing_sites": 54,
+          "shell_cutoff_A": 3.192252,
+          "shell_bonds": 216,
+          "rms_pair_fraction_residual": 0.001091
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/beta_bcc_Ti23Al16Zr15/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 23,
+        "Al": 16,
+        "Zr": 15
+      },
+      "natoms": 54,
+      "min_distance_A": 2.902047,
+      "volume_A3_atom": 18.814444,
+      "sha256": "fe677a03845f651f6f58afbd7de3929edede9933a92837a61f93f292e8b09f6a"
+    },
+    {
+      "id": "D022_Ti12Al48Zr4",
+      "group": "followup_bulk_12_48_4",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Competing ordered Al3(Ti,Zr) structures at the same composition",
+      "provenance": {
+        "prototype": "D022 conventional cell",
+        "reps": [
+          2,
+          2,
+          2
+        ],
+        "decoration": {
+          "seed": "D022_Ti12Al48Zr4",
+          "trials": 128,
+          "trial_selected": 5,
+          "mixing_sites": 16,
+          "shell_cutoff_A": 4.369514,
+          "shell_bonds": 16,
+          "rms_pair_fraction_residual": 0.017678
+        },
+        "fixed_Al_sublattice": true
+      },
+      "poscar": "inputs/D022_Ti12Al48Zr4/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 12,
+        "Al": 48,
+        "Zr": 4
+      },
+      "natoms": 64,
+      "min_distance_A": 2.80883,
+      "volume_A3_atom": 17.08,
+      "sha256": "0cf8bf32b640513eec70ae8d195eb51369e792e1a6b7b65d1cca043f63889227"
+    },
+    {
+      "id": "L12_Ti12Al48Zr4",
+      "group": "followup_bulk_12_48_4",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Competing ordered Al3(Ti,Zr) structures at the same composition",
+      "provenance": {
+        "prototype": "L12 conventional cell",
+        "reps": [
+          2,
+          2,
+          4
+        ],
+        "decoration": {
+          "seed": "L12_Ti12Al48Zr4",
+          "trials": 128,
+          "trial_selected": 1,
+          "mixing_sites": 16,
+          "shell_cutoff_A": 4.496852,
+          "shell_bonds": 32,
+          "rms_pair_fraction_residual": 0.017678
+        },
+        "fixed_Al_sublattice": true
+      },
+      "poscar": "inputs/L12_Ti12Al48Zr4/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 12,
+        "Al": 48,
+        "Zr": 4
+      },
+      "natoms": 64,
+      "min_distance_A": 2.890686,
+      "volume_A3_atom": 17.08,
+      "sha256": "3a259e7d3e72f4df1df81c647f7289f5297ac56af1373dfb7230879953eb2063"
+    },
+    {
+      "id": "D022_Ti5Al48Zr11",
+      "group": "followup_bulk_5_48_11",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Competing ordered Al3(Ti,Zr) structures at the same composition",
+      "provenance": {
+        "prototype": "D022 conventional cell",
+        "reps": [
+          2,
+          2,
+          2
+        ],
+        "decoration": {
+          "seed": "D022_Ti5Al48Zr11",
+          "trials": 128,
+          "trial_selected": 1,
+          "mixing_sites": 16,
+          "shell_cutoff_A": 4.426229,
+          "shell_bonds": 16,
+          "rms_pair_fraction_residual": 0.029463
+        },
+        "fixed_Al_sublattice": true
+      },
+      "poscar": "inputs/D022_Ti5Al48Zr11/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 5,
+        "Al": 48,
+        "Zr": 11
+      },
+      "natoms": 64,
+      "min_distance_A": 2.845288,
+      "volume_A3_atom": 17.75375,
+      "sha256": "86881396814fa85ccf45e7368eced9cf4c5a4f118031930aee25301103b3a7b3"
+    },
+    {
+      "id": "L12_Ti5Al48Zr11",
+      "group": "followup_bulk_5_48_11",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Competing ordered Al3(Ti,Zr) structures at the same composition",
+      "provenance": {
+        "prototype": "L12 conventional cell",
+        "reps": [
+          2,
+          2,
+          4
+        ],
+        "decoration": {
+          "seed": "L12_Ti5Al48Zr11",
+          "trials": 128,
+          "trial_selected": 1,
+          "mixing_sites": 16,
+          "shell_cutoff_A": 4.55522,
+          "shell_bonds": 32,
+          "rms_pair_fraction_residual": 0.014731
+        },
+        "fixed_Al_sublattice": true
+      },
+      "poscar": "inputs/L12_Ti5Al48Zr11/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 5,
+        "Al": 48,
+        "Zr": 11
+      },
+      "natoms": 64,
+      "min_distance_A": 2.928206,
+      "volume_A3_atom": 17.75375,
+      "sha256": "a6b78472fce656c2462f7afc210e0a062d66c52cc9ce15fbdb670af95120c5f4"
+    },
+    {
+      "id": "alpha2_D019_Ti45Al16Zr3",
+      "group": "followup_bulk_45_16_3",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Ordered/disordered hcp energy and volume",
+      "provenance": {
+        "prototype": {
+          "file": "mp-1823.vasp",
+          "sha256": "fcf59771b641df365ad7234ecbd74266cb22385a93871c9868574f29df165c7d"
+        },
+        "reps": [
+          2,
+          2,
+          2
+        ],
+        "decoration": {
+          "seed": "alpha2_D019_Ti45Al16Zr3",
+          "trials": 128,
+          "trial_selected": 0,
+          "mixing_sites": 48,
+          "shell_cutoff_A": 3.153225,
+          "shell_bonds": 192,
+          "rms_pair_fraction_residual": 0.003604
+        },
+        "fixed_Al_sublattice": true
+      },
+      "poscar": "inputs/alpha2_D019_Ti45Al16Zr3/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 45,
+        "Al": 16,
+        "Zr": 3
+      },
+      "natoms": 64,
+      "min_distance_A": 2.866568,
+      "volume_A3_atom": 17.43375,
+      "sha256": "dd680bb245aae478e1fe3a54d8fde365f9e529050fe53d86a8eea20406edf301"
+    },
+    {
+      "id": "alpha_hcp_Ti45Al16Zr3",
+      "group": "followup_bulk_45_16_3",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Ordered/disordered hcp energy and volume",
+      "provenance": {
+        "prototype": {
+          "file": "mp-46.vasp",
+          "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+        },
+        "reps": [
+          4,
+          4,
+          2
+        ],
+        "decoration": {
+          "seed": "alpha_hcp_Ti45Al16Zr3",
+          "trials": 128,
+          "trial_selected": 5,
+          "mixing_sites": 64,
+          "shell_cutoff_A": 3.168661,
+          "shell_bonds": 384,
+          "rms_pair_fraction_residual": 0.00103
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/alpha_hcp_Ti45Al16Zr3/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 45,
+        "Al": 16,
+        "Zr": 3
+      },
+      "natoms": 64,
+      "min_distance_A": 2.880601,
+      "volume_A3_atom": 17.43375,
+      "sha256": "13fb0d105d3acd865fb29f41c06c68d56fc180b21ee22a87b613deb11f6a50e2"
+    },
+    {
+      "id": "alpha2_D019_Ti33Al16Zr15",
+      "group": "followup_bulk_33_16_15",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Ordered/disordered hcp energy and volume",
+      "provenance": {
+        "prototype": {
+          "file": "mp-1823.vasp",
+          "sha256": "fcf59771b641df365ad7234ecbd74266cb22385a93871c9868574f29df165c7d"
+        },
+        "reps": [
+          2,
+          2,
+          2
+        ],
+        "decoration": {
+          "seed": "alpha2_D019_Ti33Al16Zr15",
+          "trials": 128,
+          "trial_selected": 2,
+          "mixing_sites": 48,
+          "shell_cutoff_A": 3.221376,
+          "shell_bonds": 192,
+          "rms_pair_fraction_residual": 0.00094
+        },
+        "fixed_Al_sublattice": true
+      },
+      "poscar": "inputs/alpha2_D019_Ti33Al16Zr15/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 33,
+        "Al": 16,
+        "Zr": 15
+      },
+      "natoms": 64,
+      "min_distance_A": 2.928524,
+      "volume_A3_atom": 18.58875,
+      "sha256": "bfbf9be963b1c35afd51cb84c280ba110d5d1ab3904dbbe91167f2c89b5fb25b"
+    },
+    {
+      "id": "alpha_hcp_Ti33Al16Zr15",
+      "group": "followup_bulk_33_16_15",
+      "split": "train",
+      "domain": "bulk_alloy",
+      "purpose": "Ordered/disordered hcp energy and volume",
+      "provenance": {
+        "prototype": {
+          "file": "mp-46.vasp",
+          "sha256": "9d86fd4bd350fd6d56afdcdced941065e1898a072e31b6c90892e49e9c1ca766"
+        },
+        "reps": [
+          4,
+          4,
+          2
+        ],
+        "decoration": {
+          "seed": "alpha_hcp_Ti33Al16Zr15",
+          "trials": 128,
+          "trial_selected": 33,
+          "mixing_sites": 64,
+          "shell_cutoff_A": 3.237146,
+          "shell_bonds": 384,
+          "rms_pair_fraction_residual": 0.001324
+        },
+        "fixed_Al_sublattice": false
+      },
+      "poscar": "inputs/alpha_hcp_Ti33Al16Zr15/POSCAR",
+      "mode": "relax",
+      "counts": {
+        "Ti": 33,
+        "Al": 16,
+        "Zr": 15
+      },
+      "natoms": 64,
+      "min_distance_A": 2.94286,
+      "volume_A3_atom": 18.58875,
+      "sha256": "08745d1ffff0b498498c1a77c4169cfe14eeb391457126a32872d3cc910eeb5f"
+    },
+    {
+      "id": "gamma_L10_Ti29Al32Zr3_vol097",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "gamma_L10_Zr3_of64",
+      "split": "train",
+      "parent_group": "gamma_L10_Zr3_of64",
+      "counts": {
+        "Ti": 29,
+        "Al": 32,
+        "Zr": 3
+      },
+      "parent_relax": "gamma_L10_Ti29Al32Zr3",
+      "strain_kind": "volume",
+      "factor": 0.97,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    },
+    {
+      "id": "gamma_L10_Ti29Al32Zr3_vol103",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "gamma_L10_Zr3_of64",
+      "split": "train",
+      "parent_group": "gamma_L10_Zr3_of64",
+      "counts": {
+        "Ti": 29,
+        "Al": 32,
+        "Zr": 3
+      },
+      "parent_relax": "gamma_L10_Ti29Al32Zr3",
+      "strain_kind": "volume",
+      "factor": 1.03,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    },
+    {
+      "id": "gamma_L10_Ti29Al32Zr3_ca098",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "gamma_L10_Zr3_of64",
+      "split": "train",
+      "parent_group": "gamma_L10_Zr3_of64",
+      "counts": {
+        "Ti": 29,
+        "Al": 32,
+        "Zr": 3
+      },
+      "parent_relax": "gamma_L10_Ti29Al32Zr3",
+      "strain_kind": "axial_ratio",
+      "factor": 0.98,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    },
+    {
+      "id": "gamma_L10_Ti29Al32Zr3_ca102",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "gamma_L10_Zr3_of64",
+      "split": "train",
+      "parent_group": "gamma_L10_Zr3_of64",
+      "counts": {
+        "Ti": 29,
+        "Al": 32,
+        "Zr": 3
+      },
+      "parent_relax": "gamma_L10_Ti29Al32Zr3",
+      "strain_kind": "axial_ratio",
+      "factor": 1.02,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    },
+    {
+      "id": "alpha2_D019_Ti43Al16Zr5_vol097",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "alpha2_D019_Zr5_of64",
+      "split": "train",
+      "parent_group": "alpha2_D019_Zr5_of64",
+      "counts": {
+        "Ti": 43,
+        "Al": 16,
+        "Zr": 5
+      },
+      "parent_relax": "alpha2_D019_Ti43Al16Zr5",
+      "strain_kind": "volume",
+      "factor": 0.97,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    },
+    {
+      "id": "alpha2_D019_Ti43Al16Zr5_vol103",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "alpha2_D019_Zr5_of64",
+      "split": "train",
+      "parent_group": "alpha2_D019_Zr5_of64",
+      "counts": {
+        "Ti": 43,
+        "Al": 16,
+        "Zr": 5
+      },
+      "parent_relax": "alpha2_D019_Ti43Al16Zr5",
+      "strain_kind": "volume",
+      "factor": 1.03,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    },
+    {
+      "id": "alpha2_D019_Ti43Al16Zr5_ca098",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "alpha2_D019_Zr5_of64",
+      "split": "train",
+      "parent_group": "alpha2_D019_Zr5_of64",
+      "counts": {
+        "Ti": 43,
+        "Al": 16,
+        "Zr": 5
+      },
+      "parent_relax": "alpha2_D019_Ti43Al16Zr5",
+      "strain_kind": "axial_ratio",
+      "factor": 0.98,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    },
+    {
+      "id": "alpha2_D019_Ti43Al16Zr5_ca102",
+      "source": "",
+      "mode": "spe",
+      "domain": "strain",
+      "group": "alpha2_D019_Zr5_of64",
+      "split": "train",
+      "parent_group": "alpha2_D019_Zr5_of64",
+      "counts": {
+        "Ti": 43,
+        "Al": 16,
+        "Zr": 5
+      },
+      "parent_relax": "alpha2_D019_Ti43Al16Zr5",
+      "strain_kind": "axial_ratio",
+      "factor": 1.02,
+      "purpose": "Clamped-ion energy and stress around the accepted relaxed cell"
+    }
+  ]
+}

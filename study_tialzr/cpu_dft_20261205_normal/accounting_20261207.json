@@ -1,0 +1,700 @@
+{
+  "checked": "2026-12-07T09:57:31+05:00",
+  "window_start": "2026-12-05T09:57:31",
+  "account": "u2626",
+  "partition": "apollo",
+  "case_root": "/misc/home6/u2626/sacred_anchor_dataset/dft_pipline_stage/dft_calculations_fast",
+  "scope": "Slurm allocations in the 48-hour window with a Ti-Al-Zr POSCAR under case_root",
+  "states": {
+    "FAILED": 34,
+    "CANCELLED by 12626": 37,
+    "PENDING": 1
+  },
+  "jobs": [
+    {
+      "job": "21039931",
+      "case": "defect/alpha_Ti_sqs_vacancy_base_2611",
+      "state": "FAILED",
+      "exit_code": "10:0",
+      "start": "2026-12-05T00:24:20",
+      "end": "2026-12-05T20:19:17",
+      "elapsed_s": 71697
+    },
+    {
+      "job": "21039932",
+      "case": "defect/beta_Ti_sqs_complexes_complexes_1429",
+      "state": "FAILED",
+      "exit_code": "10:0",
+      "start": "2026-12-05T00:24:20",
+      "end": "2026-12-05T20:19:17",
+      "elapsed_s": 71697
+    },
+    {
+      "job": "21039933",
+      "case": "defect/gamma_TiAl_sqs_complexes_complexes_3115",
+      "state": "FAILED",
+      "exit_code": "10:0",
+      "start": "2026-12-05T00:29:47",
+      "end": "2026-12-05T20:24:47",
+      "elapsed_s": 71700
+    },
+    {
+      "job": "21039934",
+      "case": "defect/gamma_TiAl_sqs_interstitial_0.02_3176",
+      "state": "FAILED",
+      "exit_code": "10:0",
+      "start": "2026-12-05T00:59:36",
+      "end": "2026-12-05T20:54:17",
+      "elapsed_s": 71681
+    },
+    {
+      "job": "21040251",
+      "case": "strain/beta_Ti_sqs_shear_0.02_1927",
+      "state": "FAILED",
+      "exit_code": "10:0",
+      "start": "2026-12-04T14:13:08",
+      "end": "2026-12-05T10:07:44",
+      "elapsed_s": 71676
+    },
+    {
+      "job": "21040451",
+      "case": "strain/beta_Ti_sqs_volume_1.04_1669",
+      "state": "FAILED",
+      "exit_code": "10:0",
+      "start": "2026-12-04T21:22:51",
+      "end": "2026-12-05T17:17:46",
+      "elapsed_s": 71695
+    },
+    {
+      "job": "21040902",
+      "case": "sqs_mod/alpha_Ti_Al19Ti97Zr12",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:34",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040903",
+      "case": "sqs_mod/alpha_Ti_Al13Ti100Zr15",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:31",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040905",
+      "case": "sqs_md/alpha_Ti_sqs_9046",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T18:25:58",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040906",
+      "case": "liquid/TiAlZr_equilibrium_1051",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T13:40:43",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040907",
+      "case": "liquid/TiAlZr_compressed_2301",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T14:24:08",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040908",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3725",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T17:07:01",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040909",
+      "case": "liquid/Ti7Al2Zr_compressed_4090",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T17:38:36",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040910",
+      "case": "sqs_mod/beta_Ti_Al30Ti72Zr26",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:34",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040938",
+      "case": "liquid/Ti7Al2Zr_compressed_4057",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:12",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040941",
+      "case": "liquid/Ti7Al2Zr_compressed_4061",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:36",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040942",
+      "case": "liquid/Ti7Al2Zr_compressed_4069",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:37",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21040943",
+      "case": "liquid/Ti7Al2Zr_compressed_4094",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:37",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21041177",
+      "case": "liquid/Ti7Al2Zr_compressed_4097",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:37",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21041201",
+      "case": "liquid/Ti7Al2Zr_compressed_4113",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:39",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21041238",
+      "case": "liquid/Ti7Al2Zr_compressed_4118",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:42",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21044122",
+      "case": "liquid/Ti7Al2Zr_compressed_612",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:44",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21044249",
+      "case": "liquid/Ti7Al2Zr_compressed_618",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:46",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21047046",
+      "case": "liquid/Ti7Al2Zr_compressed_619",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:28",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21048500",
+      "case": "liquid/Ti7Al2Zr_compressed_630",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:48",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21048745",
+      "case": "liquid/Ti7Al2Zr_compressed_646",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:49",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21048905",
+      "case": "liquid/Ti7Al2Zr_compressed_665",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:49",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21049656",
+      "case": "liquid/Ti7Al2Zr_compressed_701",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:51",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21049746",
+      "case": "liquid/Ti7Al2Zr_compressed_702",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:53",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21049853",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1731",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:54",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21049854",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1744",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:54",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21049855",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1752",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:54",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21050587",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1767",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:31",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21050592",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1779",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:56",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21050612",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1789",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:14:59",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21050712",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1799",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:01",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21050818",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1812",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:03",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21050970",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3646",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:06",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21051000",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3673",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:08",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21051312",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3679",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:10",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21051700",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3704",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:10",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21051713",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3709",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:13",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21051875",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3724",
+      "state": "CANCELLED by 12626",
+      "exit_code": "0:0",
+      "start": "None",
+      "end": "2026-12-05T21:15:13",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21052730",
+      "case": "liquid/Ti7Al2Zr_compressed_4057",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:29:46",
+      "end": "2026-12-06T19:29:53",
+      "elapsed_s": 7
+    },
+    {
+      "job": "21052732",
+      "case": "liquid/Ti7Al2Zr_compressed_4061",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:29:56",
+      "end": "2026-12-06T19:30:02",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052733",
+      "case": "liquid/Ti7Al2Zr_compressed_4069",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:30:06",
+      "end": "2026-12-06T19:30:12",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052734",
+      "case": "liquid/Ti7Al2Zr_compressed_4094",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:30:17",
+      "end": "2026-12-06T19:30:23",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052735",
+      "case": "liquid/Ti7Al2Zr_compressed_4097",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:30:27",
+      "end": "2026-12-06T19:30:33",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052736",
+      "case": "liquid/Ti7Al2Zr_compressed_4113",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:30:37",
+      "end": "2026-12-06T19:30:43",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052737",
+      "case": "liquid/Ti7Al2Zr_compressed_4118",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:30:48",
+      "end": "2026-12-06T19:30:53",
+      "elapsed_s": 5
+    },
+    {
+      "job": "21052739",
+      "case": "liquid/Ti7Al2Zr_compressed_612",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:30:58",
+      "end": "2026-12-06T19:31:04",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052740",
+      "case": "liquid/Ti7Al2Zr_compressed_618",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:31:08",
+      "end": "2026-12-06T19:31:14",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052741",
+      "case": "liquid/Ti7Al2Zr_compressed_630",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:31:19",
+      "end": "2026-12-06T19:31:24",
+      "elapsed_s": 5
+    },
+    {
+      "job": "21052742",
+      "case": "liquid/Ti7Al2Zr_compressed_646",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:31:29",
+      "end": "2026-12-06T19:31:35",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052743",
+      "case": "liquid/Ti7Al2Zr_compressed_665",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:31:39",
+      "end": "2026-12-06T19:31:45",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052744",
+      "case": "liquid/Ti7Al2Zr_compressed_701",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:31:50",
+      "end": "2026-12-06T19:31:55",
+      "elapsed_s": 5
+    },
+    {
+      "job": "21052745",
+      "case": "liquid/Ti7Al2Zr_compressed_702",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:32:00",
+      "end": "2026-12-06T19:32:06",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052746",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1731",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:32:10",
+      "end": "2026-12-06T19:32:17",
+      "elapsed_s": 7
+    },
+    {
+      "job": "21052747",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1744",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:32:20",
+      "end": "2026-12-06T19:32:27",
+      "elapsed_s": 7
+    },
+    {
+      "job": "21052749",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1752",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:32:31",
+      "end": "2026-12-06T19:32:37",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052750",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1779",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T19:32:41",
+      "end": "2026-12-06T19:32:47",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052757",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1789",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:01:07",
+      "end": "2026-12-06T21:01:15",
+      "elapsed_s": 8
+    },
+    {
+      "job": "21052758",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1799",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:01:17",
+      "end": "2026-12-06T21:01:23",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052759",
+      "case": "liquid/Ti7Al2Zr_equilibrium_1812",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:01:27",
+      "end": "2026-12-06T21:01:33",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052760",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3646",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:01:38",
+      "end": "2026-12-06T21:01:43",
+      "elapsed_s": 5
+    },
+    {
+      "job": "21052761",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3673",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:01:48",
+      "end": "2026-12-06T21:01:53",
+      "elapsed_s": 5
+    },
+    {
+      "job": "21052762",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3679",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:01:58",
+      "end": "2026-12-06T21:02:04",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052763",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3704",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:02:08",
+      "end": "2026-12-06T21:02:14",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052764",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3709",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:02:18",
+      "end": "2026-12-06T21:02:24",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21052765",
+      "case": "liquid/Ti7Al2Zr_equilibrium_3724",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-06T21:02:28",
+      "end": "2026-12-06T21:02:34",
+      "elapsed_s": 6
+    },
+    {
+      "job": "21055419",
+      "case": "liquid/Ti7Al2Zr_compressed_4057",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "start": "2026-12-07T02:23:34",
+      "end": "2026-12-07T02:23:34",
+      "elapsed_s": 0
+    },
+    {
+      "job": "21056671",
+      "case": "liquid/Ti7Al2Zr_compressed_4057",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "start": "Unknown",
+      "end": "Unknown",
+      "elapsed_s": 0
+    }
+  ],
+  "cpu_normal_scope": {
+    "WAIT_MPI_PILOT": 93,
+    "PENDING": 5,
+    "FAILED": 26
+  },
+  "original27": {
+    "liquid/Ti7Al2Zr_compressed_4057": "21052730",
+    "liquid/Ti7Al2Zr_compressed_4061": "21052732",
+    "liquid/Ti7Al2Zr_compressed_4069": "21052733",
+    "liquid/Ti7Al2Zr_compressed_4094": "21052734",
+    "liquid/Ti7Al2Zr_compressed_4097": "21052735",
+    "liquid/Ti7Al2Zr_compressed_4113": "21052736",
+    "liquid/Ti7Al2Zr_compressed_4118": "21052737",
+    "liquid/Ti7Al2Zr_compressed_612": "21052739",
+    "liquid/Ti7Al2Zr_compressed_618": "21052740",
+    "liquid/Ti7Al2Zr_compressed_630": "21052741",
+    "liquid/Ti7Al2Zr_compressed_646": "21052742",
+    "liquid/Ti7Al2Zr_compressed_665": "21052743",
+    "liquid/Ti7Al2Zr_compressed_701": "21052744",
+    "liquid/Ti7Al2Zr_compressed_702": "21052745",
+    "liquid/Ti7Al2Zr_equilibrium_1731": "21052746",
+    "liquid/Ti7Al2Zr_equilibrium_1744": "21052747",
+    "liquid/Ti7Al2Zr_equilibrium_1752": "21052749",
+    "liquid/Ti7Al2Zr_equilibrium_1779": "21052750",
+    "liquid/Ti7Al2Zr_equilibrium_1789": "21052757",
+    "liquid/Ti7Al2Zr_equilibrium_1799": "21052758",
+    "liquid/Ti7Al2Zr_equilibrium_1812": "21052759",
+    "liquid/Ti7Al2Zr_equilibrium_3646": "21052760",
+    "liquid/Ti7Al2Zr_equilibrium_3673": "21052761",
+    "liquid/Ti7Al2Zr_equilibrium_3679": "21052762",
+    "liquid/Ti7Al2Zr_equilibrium_3704": "21052763",
+    "liquid/Ti7Al2Zr_equilibrium_3709": "21052764",
+    "liquid/Ti7Al2Zr_equilibrium_3724": "21052765"
+  },
+  "pilot": "21056671",
+  "rollout": false,
+  "retry_receipts": 0
+}
