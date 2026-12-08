@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "control_frames": 2,
+    "curated_frames": 75,
+    "production_frames": 425
+  },
+  "all_electronic_converged": true,
+  "blocks": {
+    "21050606": {
+      "case_states": {
+        "accepted": 29,
+        "ionic_unconverged": 2
+      },
+      "production_steps": 259,
+      "controls": 1,
+      "curated": 63
+    },
+    "21052311": {
+      "case_states": {
+        "accepted": 7,
+        "ionic_unconverged": 1,
+        "walltime_interrupted": 1,
+        "waiting": 18
+      },
+      "production_steps": 166,
+      "controls": 1,
+      "curated": 12
+    }
+  },
+  "units": {
+    "energy": "VASP TOTEN in eV",
+    "E_sigma0_eV": "VASP extrapolated energy in eV",
+    "forces": "eV/Angstrom",
+    "stress": "ASE sign convention, eV/Angstrom^3"
+  },
+  "files": {
+    "production.extxyz": "12ca693dc7c6ceab5c757f2cbf2456969876c27caf662918f6dacd99cf635df8",
+    "controls.extxyz": "c1c11d3183803d3138b8990470e4179456337ef054223f5d0f3a41bacebd2a53",
+    "frames.jsonl": "0f276c120342b8d4bf477d88f59e99468ba467a4036ad8f64d4c9ca4ecafe16b",
+    "cases.json": "7775ce95dc87097c406f4227d9349825ea855f4a8cbc30756bfbec52de5c9a75"
+  }
+}

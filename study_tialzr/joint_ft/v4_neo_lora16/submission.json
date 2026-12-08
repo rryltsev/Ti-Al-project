@@ -1,0 +1,19 @@
+{
+  "run": "/misc/home6/u2626/tialzr-v4-neo-lora16-20261207-01",
+  "user": "u2626",
+  "jobs": {
+    "train": {
+      "id": "21058333",
+      "depends_afterok": null
+    },
+    "evaluate": {
+      "id": "21058334",
+      "depends_afterok": "21058333"
+    },
+    "properties": {
+      "id": "21058335",
+      "depends_afterok": "21058334"
+    }
+  },
+  "submitted_at": "2026-12-07T20:19:56+05:00"
+}

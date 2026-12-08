@@ -1,0 +1,109 @@
+{
+  "dataset": "joint-ternary-v4-GPU21050606-21052311",
+  "shape": [
+    358,
+    390
+  ],
+  "archive_geometry_count": 350,
+  "archive_sha256": "ee0015a6c1aeb1e0592c56e27401fbea7f926ffcd0dddec534ae4dca5dc7f420",
+  "inputs": {
+    "train.extxyz": "aec992b57990e5d1ee934692904cf1b1e1599041daea305701efea638868d089",
+    "validation.extxyz": "8cb3ce85f43014e3adb0d912c92306a2203cc4864c4b393bf657bc51401d5842",
+    "test.extxyz": "a462b32f9acf1b7ea3f2268942eb3b4d15bd70154fc5930ab1f357329f797fcb",
+    "external.extxyz": "6327071616fe6157ba581e8217c0ae4bebabf6cf3724df4da19a1240b1cb3d99",
+    "membership.jsonl": "0914ccc49636bff3596b74f41cee5dc2d3904f080d2a9b24dd53b39d15afc136",
+    "summary.json": "d395edab411efa1107122b68555eb942414f77c2e102f1481a53b6edc495d255"
+  },
+  "versions": {
+    "asaplib": "0.0.2",
+    "ase": "3.30.0",
+    "dscribe": "2.1.3",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "umap-learn": "0.5.7",
+    "numba": "0.61.2",
+    "pynndescent": "0.8.0",
+    "matplotlib": "3.9.4"
+  },
+  "soap": {
+    "species": [
+      "Al",
+      "Ti",
+      "Zr"
+    ],
+    "r_cut": 5.0,
+    "n_max": 4,
+    "l_max": 4,
+    "sigma": 0.5,
+    "rbf": "gto",
+    "periodic": true,
+    "average": "off",
+    "compression": {
+      "mode": "off"
+    },
+    "dtype": "float64"
+  },
+  "aggregation": "asaplib Atomic_2_Global_Average across all atoms; frame L2 normalization",
+  "fit": "train geometry only; validation, test, external projected out of sample",
+  "pca": "ASAP PCA, center on train, remove native whitening, axes in normalized SOAP units",
+  "train_explained_variance_ratio": [
+    0.6001725890467897,
+    0.24479464196149542
+  ],
+  "umap": {
+    "n_components": 2,
+    "n_neighbors": 15,
+    "min_dist": 0.15,
+    "metric": "euclidean",
+    "n_epochs": 500,
+    "random_state": 42,
+    "transform_seed": 42,
+    "n_jobs": 1
+  },
+  "trustworthiness_k10_all": {
+    "pca": 0.9902002202014435,
+    "umap": 0.9863638217183868
+  },
+  "nn_reference": "cosine distance to closest train frame from a distinct parent group; same exclusion for full-train neighbour",
+  "nn_train_reference_stats": {
+    "train": {
+      "n": 190,
+      "median": 0.0015812934420151303,
+      "p95": 0.07127205294406114,
+      "max": 0.2078329709031459,
+      "above_train_p95": 9,
+      "above_train_p95_parent_groups": [
+        "D022_Al3Ti|prototype|substitution",
+        "fcc_Al|sqs|substitution",
+        "followup_bulk_12_3_39"
+      ]
+    },
+    "validation": {
+      "n": 58,
+      "median": 0.0014868442390019165,
+      "p95": 0.03181066243844928,
+      "max": 0.03198793911257869,
+      "above_train_p95": 0,
+      "above_train_p95_parent_groups": []
+    },
+    "test": {
+      "n": 102,
+      "median": 0.0007193121332035868,
+      "p95": 0.00946122081336484,
+      "max": 0.02065143442373263,
+      "above_train_p95": 0,
+      "above_train_p95_parent_groups": []
+    },
+    "external": {
+      "n": 8,
+      "median": 0.10049805216778623,
+      "p95": 0.16636322068199538,
+      "max": 0.16644537805595383,
+      "above_train_p95": 4,
+      "above_train_p95_parent_groups": [
+        "external_mp-1064892"
+      ]
+    }
+  }
+}

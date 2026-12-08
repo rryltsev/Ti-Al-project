@@ -1,0 +1,35 @@
+{
+  "run": "/misc/home6/u2626/tialzr-v4-neo-lora16-cpu-20261208-01",
+  "account": "u2626",
+  "jobs": {
+    "train": {
+      "id": "21061653",
+      "afterok": [],
+      "submitted": "2026-12-08T06:34:42+05:00",
+      "script": "train_cpu.sbatch"
+    },
+    "baseline": {
+      "id": "21061660",
+      "afterok": [],
+      "submitted": "2026-12-08T06:35:39+05:00",
+      "script": "baseline_cpu.sbatch"
+    },
+    "evaluate": {
+      "id": "21061663",
+      "afterok": [
+        "21061653",
+        "21061660"
+      ],
+      "submitted": "2026-12-08T06:35:46+05:00",
+      "script": "evaluate.sbatch"
+    },
+    "properties": {
+      "id": "21061664",
+      "afterok": [
+        "21061663"
+      ],
+      "submitted": "2026-12-08T06:35:52+05:00",
+      "script": "properties.sbatch"
+    }
+  }
+}

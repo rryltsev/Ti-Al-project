@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-01",
+  "materials_project": {
+    "release": "2025-09-25",
+    "method": "GGA_GGA+U; all 64 material entries have run_type GGA",
+    "documentation": "https://docs.materialsproject.org/downloading-data/aws-opendata",
+    "entries": "https://materialsproject-build.s3.amazonaws.com/objects/2025-09-25/corrected-entries/chemsys=Al-Ti-Zr.jsonl.gz",
+    "phase_diagram": "https://materialsproject-build.s3.amazonaws.com/objects/2025-09-25/phase-diagrams/thermo_type=GGA_GGA%2BU/chemsys=Al-Ti-Zr.jsonl.gz",
+    "phase_diagram_file_sha256": "d6862563f61bd429c18760b5a296ccabfe47f1a7ed5f5ebecf7776d83033c0d5",
+    "elemental_energies_eV_atom": {
+      "Al": -3.74557583,
+      "Ti": -7.895492016666666,
+      "Zr": -8.54770063
+    },
+    "elastic_docs": "https://docs.materialsproject.org/methodology/materials-methodology/elasticity",
+    "elastic_paper": "https://doi.org/10.1038/sdata.2015.9"
+  },
+  "jarvis": {
+    "release": "2025-09-24",
+    "file": "jdft_3d-9-24-2025.json",
+    "doi": "https://doi.org/10.6084/m9.figshare.6815699.v11",
+    "url": "https://ndownloader.figshare.com/files/64391379",
+    "zip_md5": "c3179161ef0d029cf1fa70da463aac6e",
+    "total_records": 93902,
+    "all_matching_entries": 94,
+    "elastic_method": "https://github.com/usnistgov/jarvis/blob/master/jarvis/tasks/vasp/vasp.py",
+    "elastic_parser": "https://github.com/usnistgov/jarvis/blob/master/jarvis/io/vasp/outputs.py",
+    "licensed": "CC BY 4.0"
+  },
+  "gamma_doping": {
+    "doi": "https://doi.org/10.7498/aps.65.046102",
+    "pdf": "https://wulixb.iphy.ac.cn/pdf-content/10.7498/aps.65.046102.pdf",
+    "method": "CASTEP GGA/PBE, ultrasoft pseudopotentials, 310 eV cutoff; 4x4x3 k mesh for 16-atom cells.",
+    "tables": [
+      1,
+      2
+    ]
+  },
+  "pretraining_overlap": "Unknown for these public structures; evaluate separately from internal grouped DFT holdout."
+}

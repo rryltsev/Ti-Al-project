@@ -1,0 +1,35 @@
+{
+  "version": "joint-ternary-v4-GPU21050606-21052311",
+  "total_frames": 358,
+  "frames": {
+    "train": 190,
+    "validation": 58,
+    "test": 102,
+    "external": 8
+  },
+  "full_energy_force_stress": {
+    "train": 74,
+    "validation": 26,
+    "test": 23,
+    "external": 8
+  },
+  "base_version": "joint-ternary-v3-21050606-bcc-reviewed",
+  "base_frames": 346,
+  "base_summary_sha256": "9661b55fad4ad92f046fe7307a2ad5985c49ff71fef33209c49d58a79d17a5c5",
+  "additional_export_sha256": "09f1f7936566703e66068a2d24b519f7dd0c0491685dbce68b099b9c3428525f",
+  "followup_manifest_sha256": "61749c068c74caf48f1d649f8130bc201bab7a267ed62740104fc0520f049e47",
+  "additions": {
+    "train": 8,
+    "validation": 2,
+    "test": 2
+  },
+  "split_groups": 76,
+  "parent_groups": 80,
+  "files": {
+    "external.extxyz": "6327071616fe6157ba581e8217c0ae4bebabf6cf3724df4da19a1240b1cb3d99",
+    "membership.jsonl": "0914ccc49636bff3596b74f41cee5dc2d3904f080d2a9b24dd53b39d15afc136",
+    "test.extxyz": "a462b32f9acf1b7ea3f2268942eb3b4d15bd70154fc5930ab1f357329f797fcb",
+    "train.extxyz": "aec992b57990e5d1ee934692904cf1b1e1599041daea305701efea638868d089",
+    "validation.extxyz": "8cb3ce85f43014e3adb0d912c92306a2203cc4864c4b393bf657bc51401d5842"
+  }
+}
