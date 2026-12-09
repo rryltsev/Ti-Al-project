@@ -1,0 +1,124 @@
+[2026-12-09 11:26:22,433] DEEPMD INFO    DeePMD version: 3.2.0
+[2026-12-09 11:26:22,433] DEEPMD INFO    Configuration path: input.json
+[2026-12-09 11:26:22,433] DEEPMD INFO     _____               _____   __  __  _____           _     _  _   
+[2026-12-09 11:26:22,433] DEEPMD INFO    |  __ \             |  __ \ |  \/  ||  __ \         | |   (_)| |  
+[2026-12-09 11:26:22,433] DEEPMD INFO    | |  | |  ___   ___ | |__) || \  / || |  | | ______ | | __ _ | |_ 
+[2026-12-09 11:26:22,433] DEEPMD INFO    | |  | | / _ \ / _ \|  ___/ | |\/| || |  | ||______|| |/ /| || __|
+[2026-12-09 11:26:22,433] DEEPMD INFO    | |__| ||  __/|  __/| |     | |  | || |__| |        |   < | || |_ 
+[2026-12-09 11:26:22,433] DEEPMD INFO    |_____/  \___| \___||_|     |_|  |_||_____/         |_|\_\|_| \__|
+[2026-12-09 11:26:22,433] DEEPMD INFO    Please read and cite:
+[2026-12-09 11:26:22,433] DEEPMD INFO    Wang, Zhang, Han and E, Comput.Phys.Comm. 228, 178-184 (2018)
+[2026-12-09 11:26:22,433] DEEPMD INFO    Zeng et al, J. Chem. Phys., 159, 054801 (2023)
+[2026-12-09 11:26:22,433] DEEPMD INFO    Zeng et al, J. Chem. Theory Comput., 21, 4375-4385 (2025)
+[2026-12-09 11:26:22,433] DEEPMD INFO    See https://deepmd.rtfd.io/credits/ for details.
+[2026-12-09 11:26:22,433] DEEPMD INFO    ---------------------------------------------------------------------------------------------------------------
+[2026-12-09 11:26:22,433] DEEPMD INFO    Installed to:         /home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/deepmd
+[2026-12-09 11:26:22,433] DEEPMD INFO    Source:               v3.2.0
+[2026-12-09 11:26:22,433] DEEPMD INFO    Source Branch:        HEAD
+[2026-12-09 11:26:22,433] DEEPMD INFO    Source Commit:        8cfd46e3
+[2026-12-09 11:26:22,433] DEEPMD INFO    Source Commit at:     2026-08-19 09:50:00 +0000
+[2026-12-09 11:26:22,433] DEEPMD INFO    Float Precision:      Double
+[2026-12-09 11:26:22,433] DEEPMD INFO    Build Variant:        CUDA
+[2026-12-09 11:26:22,433] DEEPMD INFO    Backend:              PyTorch
+[2026-12-09 11:26:22,433] DEEPMD INFO    PT Ver:               v2.11.0+cu128-g70d99e998b4
+[2026-12-09 11:26:22,433] DEEPMD INFO    Custom OP Enabled:    True
+[2026-12-09 11:26:22,433] DEEPMD INFO    Built with PT Ver:    2.11.0
+[2026-12-09 11:26:22,433] DEEPMD INFO    Built with PT Inc:    /tmp/build-env-vl3prgbs/lib/python3.11/site-packages/torch/include
+[2026-12-09 11:26:22,433] DEEPMD INFO                          /tmp/build-env-vl3prgbs/lib/python3.11/site-packages/torch/include/torch/csrc/api/include
+[2026-12-09 11:26:22,433] DEEPMD INFO    Built with PT Lib:    /tmp/build-env-vl3prgbs/lib/python3.11/site-packages/torch/lib
+[2026-12-09 11:26:22,433] DEEPMD INFO    Running on:           WIN-C4SJL5IGAIM
+[2026-12-09 11:26:22,433] DEEPMD INFO    Computing Device:     CUDA:0
+[2026-12-09 11:26:22,433] DEEPMD INFO    Device Name:          NVIDIA GeForce RTX 3060
+[2026-12-09 11:26:22,433] DEEPMD INFO    CUDA_VISIBLE_DEVICES: 0
+[2026-12-09 11:26:22,433] DEEPMD INFO    Visible GPU Count:    1
+[2026-12-09 11:26:22,433] DEEPMD INFO    Num Intra Threads:    2
+[2026-12-09 11:26:22,433] DEEPMD INFO    Num Inter Threads:    1
+[2026-12-09 11:26:22,433] DEEPMD INFO    ---------------------------------------------------------------------------------------------------------------
+[2026-12-09 11:26:22,466] DEEPMD INFO    Calculate neighbor statistics... (add --skip-neighbor-stat to skip this step)
+[2026-12-09 11:26:23,079] DEEPMD INFO    Adjust batch size from 1024 to 2048
+[2026-12-09 11:26:23,118] DEEPMD INFO    Adjust batch size from 2048 to 4096
+[2026-12-09 11:26:23,530] DEEPMD INFO    Neighbor statistics: training data with minimal neighbor distance: 1.779246
+[2026-12-09 11:26:23,530] DEEPMD INFO    Neighbor statistics: training data with maximum neighbor size: [63] (cutoff radius: 6.000000)
+[2026-12-09 11:26:23,543] DEEPMD INFO    Constructing DataLoaders from 45 systems
+[2026-12-09 11:26:23,605] DEEPMD INFO    Constructing DataLoaders from 17 systems
+[2026-12-09 11:26:23,815] DEEPMD INFO    ---Summary of DataSystem: Training     -----------------------------------------------
+[2026-12-09 11:26:23,815] DEEPMD INFO    Found 45 System(s):
+[2026-12-09 11:26:23,815] DEEPMD INFO                                        system  natoms  bch_sz  n_bch   prob       pbc
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti162-Al54-Zr4     220       1      17  8.947e-02    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- g/deepmd/train/december_Ti140-Al40-Zr20     200       1       2  1.053e-02    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ing/deepmd/train/december_Ti114-Al6-Zr8     128       1       2  1.053e-02    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- g/deepmd/train/december_Ti110-Al50-Zr40     200       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- g/deepmd/train/december_Ti104-Al14-Zr12     130       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti102-Al26-Zr1     129       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- g/deepmd/train/december_Ti100-Al13-Zr15     128       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti97-Al19-Zr12     128       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti88-Al27-Zr13     128       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti83-Al26-Zr19     128       1       2  1.053e-02    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti80-Al40-Zr80     200       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti80-Al33-Zr15     128       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti80-Al31-Zr12     123       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti77-Al32-Zr19     128       1       1  5.263e-03    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ng/deepmd/train/december_Ti67-Al67-Zr66     200       1       2  1.053e-02    T
+[2026-12-09 11:26:23,815] DEEPMD INFO    -- ing/deepmd/train/december_Ti43-Al16-Zr5      64       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ng/deepmd/train/december_Ti38-Al16-Zr10      64       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ng/deepmd/train/december_Ti36-Al107-Zr1     144       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/december_Ti30-Al8-Zr16      54       1       8  4.211e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/december_Ti29-Al32-Zr3      64       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/december_Ti24-Al6-Zr24      54       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/december_Ti23-Al32-Zr9      64       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/december_Ti12-Al3-Zr39      54       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/december_Ti3-Al104-Zr1     108       1       3  1.579e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ng/deepmd/train/october_Ti140-Al40-Zr20     200       1      15  7.895e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ning/deepmd/train/october_Ti114-Al6-Zr8     128       1       6  3.158e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti111-Al13-Zr4     128       1       5  2.632e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti108-Al12-Zr8     128       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti107-Al6-Zr15     128       1       6  3.158e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti105-Al19-Zr4     128       1       5  2.632e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ng/deepmd/train/october_Ti104-Al12-Zr12     128       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti102-Al26-Zr1     129       1       2  1.053e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti101-Al19-Zr8     128       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ning/deepmd/train/october_Ti99-Al25-Zr4     128       1       6  3.158e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti96-Al13-Zr19     128       1       6  3.158e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ning/deepmd/train/october_Ti95-Al25-Zr8     128       1       6  3.158e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ning/deepmd/train/october_Ti92-Al32-Zr4     128       1       5  2.632e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti91-Al25-Zr12     128       1       4  2.105e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ning/deepmd/train/october_Ti88-Al32-Zr8     128       1       6  3.158e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti88-Al27-Zr13     128       1       2  1.053e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti87-Al26-Zr15     128       1       1  5.263e-03    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti84-Al32-Zr12     128       1       6  3.158e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti83-Al26-Zr19     128       1       5  2.632e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti80-Al33-Zr15     128       1       2  1.053e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- ing/deepmd/train/october_Ti67-Al67-Zr66     200       1      16  8.421e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    --------------------------------------------------------------------------------------
+[2026-12-09 11:26:23,816] DEEPMD INFO    ---Summary of DataSystem: Validation   -----------------------------------------------
+[2026-12-09 11:26:23,816] DEEPMD INFO    Found 17 System(s):
+[2026-12-09 11:26:23,816] DEEPMD INFO                                        system  natoms  bch_sz  n_bch   prob       pbc
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- pmd/validation/december_Ti140-Al40-Zr20     200       1       2  3.448e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- pmd/validation/december_Ti100-Al13-Zr15     128       1       1  1.724e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/december_Ti71-Al56-Zr1     128       1       4  6.897e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/december_Ti62-Al65-Zr1     128       1       3  5.172e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/december_Ti62-Al64-Zr1     127       1       5  8.621e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/december_Ti58-Al70-Zr2     130       1       1  1.724e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/december_Ti53-Al54-Zr1     108       1       3  5.172e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/december_Ti53-Al53-Zr1     107       1       3  5.172e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/december_Ti26-Al32-Zr6      64       1       4  6.897e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- epmd/validation/october_Ti140-Al40-Zr20     200       1      16  2.759e-01    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- deepmd/validation/october_Ti118-Al6-Zr4     128       1       3  5.172e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/october_Ti110-Al6-Zr12     128       1       1  1.724e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/october_Ti103-Al6-Zr19     128       1       6  1.034e-01    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/october_Ti90-Al19-Zr19     128       1       1  1.724e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- eepmd/validation/october_Ti81-Al32-Zr15     128       1       1  1.724e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- deepmd/validation/october_Ti62-Al64-Zr1     127       1       1  1.724e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    -- deepmd/validation/october_Ti58-Al70-Zr2     130       1       3  5.172e-02    T
+[2026-12-09 11:26:23,816] DEEPMD INFO    --------------------------------------------------------------------------------------
+[2026-12-09 11:26:23,817] DEEPMD INFO    Resuming from /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora-smoke/training/initialization.pt.
+[2026-12-09 11:26:23,866] DEEPMD INFO    [LoRA] injected: rank=16, alpha=16
+[2026-12-09 11:26:23,869] DEEPMD INFO    Model Params:  1.410 M   (Trainable: 0.325 M)
+[2026-12-09 11:26:30,098] DEEPMD INFO    Start to train 3 steps.
+[2026-12-09 11:26:31,636] DEEPMD INFO    Batch       1: trn: mae_e =      nan, mae_f = 1.26e-01, mae_v =      nan, rmse = 1.59e+00, lr = 6.00e-06
+[2026-12-09 11:26:31,637] DEEPMD INFO    Batch       1: val: mae_e =      nan, mae_f = 1.11e-01, mae_v =      nan, rmse = 1.46e+00
+[2026-12-09 11:26:31,638] DEEPMD INFO    Batch       1: total wall time = 1.54 s
+[2026-12-09 11:26:34,006] DEEPMD INFO    Saved model to checkpoints/model.ckpt-3.pt
+[2026-12-09 11:26:34,008] DEEPMD INFO    average training time: 1.5394 s/batch (2 batches excluded)
+[2026-12-09 11:26:34,008] DEEPMD INFO    Trained model has been saved to: model.ckpt
+{"runtime": {"device": "cuda", "machine": "x86_64", "host": "WIN-C4SJL5IGAIM", "torch_build": "2.11.0+cu128", "gpu": "NVIDIA GeForce RTX 3060", "cuda": "12.8", "cuda_capability": [8, 6]}, "steps": 3, "optimizer": "HybridMuonOptimizer", "optimizer_state_entries": 82}

@@ -1,0 +1,28 @@
+{
+  "steps": 1000,
+  "rank": 16,
+  "alpha": 16,
+  "seed": 20261207,
+  "batch_size": 1,
+  "base_sha256": "fd7f34ae28f921201e4a0328ddf56179892752084f8363e7796038201471c989",
+  "adapter_sha256": "4f8096cb1cc4869dffddda4467adf07a3455017423ea4285b37383d15b97fa8c",
+  "merged_sha256": "e3f8cd5e89471cc1b620a4650a7b3e85f7fc401ec21483296a17dc23ef2fbafa",
+  "optimizer_checkpoint": "checkpoints/model.ckpt-1000.pt",
+  "optimizer_checkpoint_sha256": "bd1eb4783bcb60d82c1c37896a6458b06585f6e72bd440e12317cf67b77e3036",
+  "optimizer": "HybridMuonOptimizer",
+  "optimizer_state_entries": 82,
+  "lr_at_save": 1.000071985839868e-06,
+  "changed_numel_by_role": {
+    "trainable_base": 39462,
+    "adapter_A": 95232,
+    "adapter_B": 190464
+  },
+  "frozen_changed": 0,
+  "loss_calls_including_validation": {
+    "F": 642,
+    "EFS": 446
+  },
+  "device": "cpu",
+  "host": "WIN-C4SJL5IGAIM",
+  "threads": 8
+}

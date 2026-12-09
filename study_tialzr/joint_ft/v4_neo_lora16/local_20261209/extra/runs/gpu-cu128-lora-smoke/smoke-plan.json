@@ -1,0 +1,15 @@
+{
+  "update_limit": 3,
+  "schedule_steps": 1000,
+  "device": "cuda",
+  "rank": 16,
+  "alpha": 16,
+  "seed": 20261207,
+  "batch_size": 1,
+  "loader_workers": 0,
+  "training_sha256": "b87e9d88164695a9235317c51cceccc34b9268726cf4693d87788b685e20412f",
+  "prepare_sha256": "ca899ffe9b373fa2ff7a40b5ecda31c34849d714ae5531d00b7b69312a25b9bb",
+  "input_sha256": "e6320978896ed870bd2f754458a2744fe5b77ee0e96169f1e00192ddbc98786f",
+  "base_sha256": "fd7f34ae28f921201e4a0328ddf56179892752084f8363e7796038201471c989",
+  "method": "Limit the native training loop after optimizer and original learning-rate schedule initialization"
+}

@@ -1,0 +1,489 @@
+{
+  "source": "https://doi.org/10.3390/cryst12091184",
+  "table": 4,
+  "spec_sha256": "bca417a6c6a48d18747573d11afca448a9207d028d7377b9b5a3ec55b9dcb7c7",
+  "conditions": "0 K stress-free bulk, fixed sublattice occupations versus room-temperature diffraction after 1100 C for 200 h and quench.",
+  "definition": "a=sqrt(basal face area)/4, c=cell volume/basal face area/4. Ordinary least-squares slope over the three measured compositions (model uses actual integer composition). Each composition has equal weight. The seed range is a decoration sensitivity. Al varies slightly and this is a composition-path trend.",
+  "neighboring_specimen": {
+    "alloy": "Z7",
+    "composition_at_pct": {
+      "Ti": 39.9,
+      "Al": 46.7,
+      "Zr": 13.4
+    },
+    "uncertainty_at_pct": {
+      "Ti": 0.4,
+      "Al": 0.4,
+      "Zr": 0.2
+    },
+    "a_A": 4.1051,
+    "c_A": 4.1094,
+    "a_uncertainty_A": 0.0002,
+    "c_uncertainty_A": 0.0002,
+    "comment": "Fourth Table 4 gamma-phase specimen near the Z4 composition; contextual only."
+  },
+  "models": [
+    {
+      "model_id": "DPA4-neo/0c591f82a81c087ecf1ac5cda67800b7ccbf6cda3b376e9d15969e8bb04c686b",
+      "driver_sha256": "d762e9b98176fb94456767eb19853df57a265f29acfca5a661db23191235e632",
+      "result_files": [
+        {
+          "filename": "pretrained-gamma.json",
+          "sha256": "f3e6a17f8bc5e4944a53d671c004ff8f13af2a26d121aeab12bcda45367a6140",
+          "cases": [
+            {
+              "id": "Z5-s1729",
+              "steps": 67,
+              "max_force_eV_A": 0.005377769151382937,
+              "max_abs_stress_GPa": 0.010417649644898561,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z5-s9173",
+              "steps": 67,
+              "max_force_eV_A": 0.005115987339559399,
+              "max_abs_stress_GPa": 0.006652671724921326,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z6-s1729",
+              "steps": 77,
+              "max_force_eV_A": 0.004285484248140836,
+              "max_abs_stress_GPa": 0.010907777466550214,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z6-s9173",
+              "steps": 75,
+              "max_force_eV_A": 0.00502072164167382,
+              "max_abs_stress_GPa": 0.014226456978752447,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z4-s1729",
+              "steps": 85,
+              "max_force_eV_A": 0.0054190863416641475,
+              "max_abs_stress_GPa": 0.015263559554466283,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z4-s9173",
+              "steps": 88,
+              "max_force_eV_A": 0.004349482625265338,
+              "max_abs_stress_GPa": 0.009621631876551212,
+              "geometry_plausible": true,
+              "converged": true
+            }
+          ]
+        }
+      ],
+      "model": "pretrained",
+      "compositions": [
+        {
+          "alloy": "Z5",
+          "n_requested": 2,
+          "n_received": 2,
+          "n_accepted": 2,
+          "all_decorations_accepted": true,
+          "composition_model_at_pct": {
+            "Ti": 48.828125,
+            "Al": 46.484375,
+            "Zr": 4.6875
+          },
+          "rejected_ids": [],
+          "properties": {
+            "a_A": {
+              "experiment": 4.0443,
+              "mean": 4.053446601689146,
+              "error": 0.009146601689145939,
+              "error_pct": 0.22616031672095804,
+              "decoration_min": 4.052016544796733,
+              "decoration_max": 4.054876658581558,
+              "decoration_range": 0.0028601137848252023
+            },
+            "c_A": {
+              "experiment": 4.0845,
+              "mean": 4.03736351260674,
+              "error": -0.04713648739326004,
+              "error_pct": -1.1540332327888314,
+              "decoration_min": 4.03399378611329,
+              "decoration_max": 4.040733239100191,
+              "decoration_range": 0.006739452986900929
+            },
+            "c_over_a": {
+              "experiment": 1.0099399154365405,
+              "mean": 0.9960326607700611,
+              "error": -0.013907254666479352,
+              "error_pct": -1.3770378270937078,
+              "decoration_min": 0.9948499364526728,
+              "decoration_max": 0.9972153850874494,
+              "decoration_range": 0.0023654486347766124
+            }
+          }
+        },
+        {
+          "alloy": "Z6",
+          "n_requested": 2,
+          "n_received": 2,
+          "n_accepted": 2,
+          "all_decorations_accepted": true,
+          "composition_model_at_pct": {
+            "Ti": 43.359375,
+            "Al": 46.875,
+            "Zr": 9.765625
+          },
+          "rejected_ids": [],
+          "properties": {
+            "a_A": {
+              "experiment": 4.0716,
+              "mean": 4.079715075998957,
+              "error": 0.008115075998956556,
+              "error_pct": 0.19930926414570838,
+              "decoration_min": 4.0779636262029895,
+              "decoration_max": 4.081466525794925,
+              "decoration_range": 0.0035028995919352823
+            },
+            "c_A": {
+              "experiment": 4.1024,
+              "mean": 4.0616969030386,
+              "error": -0.0407030969614004,
+              "error_pct": -0.9921776755411615,
+              "decoration_min": 4.057297432607302,
+              "decoration_max": 4.066096373469898,
+              "decoration_range": 0.008798940862595472
+            },
+            "c_over_a": {
+              "experiment": 1.0075645937714903,
+              "mean": 0.9955841191571819,
+              "error": -0.0119804746143084,
+              "error_pct": -1.1890527603261036,
+              "decoration_min": 0.9940783311501212,
+              "decoration_max": 0.9970899071642427,
+              "decoration_range": 0.0030115760141214976
+            }
+          }
+        },
+        {
+          "alloy": "Z4",
+          "n_requested": 2,
+          "n_received": 2,
+          "n_accepted": 2,
+          "all_decorations_accepted": true,
+          "composition_model_at_pct": {
+            "Ti": 39.84375,
+            "Al": 46.484375,
+            "Zr": 13.671875
+          },
+          "rejected_ids": [],
+          "properties": {
+            "a_A": {
+              "experiment": 4.095,
+              "mean": 4.103541820287598,
+              "error": 0.008541820287597979,
+              "error_pct": 0.2085914600145955,
+              "decoration_min": 4.103104176987997,
+              "decoration_max": 4.1039794635872,
+              "decoration_range": 0.0008752865992027736
+            },
+            "c_A": {
+              "experiment": 4.115,
+              "mean": 4.075954722163379,
+              "error": -0.03904527783662104,
+              "error_pct": -0.9488524383139962,
+              "decoration_min": 4.0746088900640975,
+              "decoration_max": 4.07730055426266,
+              "decoration_range": 0.0026916641985623713
+            },
+            "c_over_a": {
+              "experiment": 1.004884004884005,
+              "mean": 0.9932772932656089,
+              "error": -0.011606711618396215,
+              "error_pct": -1.1550299897286176,
+              "decoration_min": 0.9928433916924551,
+              "decoration_max": 0.9937111948387626,
+              "decoration_range": 0.000867803146307522
+            }
+          }
+        }
+      ],
+      "trends": {
+        "a_A": {
+          "measured_slope_per_at_pct_Zr": 0.005691997986914735,
+          "model_slope_per_at_pct_Zr": 0.005556122744231244,
+          "slope_error_per_at_pct_Zr": -0.00013587524268349107,
+          "same_direction": true,
+          "slope_by_seed_per_at_pct_Zr": {
+            "1729": 0.005454154319643162,
+            "9173": 0.005658091168819587
+          },
+          "decoration_slope_range": 0.0002039368491764254,
+          "three_composition_MAE": 0.008601165991900158,
+          "three_composition_bias": 0.008601165991900158
+        },
+        "c_A": {
+          "measured_slope_per_at_pct_Zr": 0.003435329642677157,
+          "model_slope_per_at_pct_Zr": 0.004319631355716252,
+          "slope_error_per_at_pct_Zr": 0.0008843017130390944,
+          "same_direction": true,
+          "slope_by_seed_per_at_pct_Zr": {
+            "1729": 0.004523979933381246,
+            "9173": 0.004115282778051083
+          },
+          "decoration_slope_range": 0.00040869715533016233,
+          "three_composition_MAE": 0.04229495406376049,
+          "three_composition_bias": -0.04229495406376049
+        },
+        "c_over_a": {
+          "measured_slope_per_at_pct_Zr": -0.0005649977824715717,
+          "model_slope_per_at_pct_Zr": -0.00029601284005395593,
+          "slope_error_per_at_pct_Zr": 0.0002689849424176158,
+          "same_direction": true,
+          "slope_by_seed_per_at_pct_Zr": {
+            "1729": -0.00021984815797845123,
+            "9173": -0.0003721775221294387
+          },
+          "decoration_slope_range": 0.00015232936415098748,
+          "three_composition_MAE": 0.012498146966394655,
+          "three_composition_bias": -0.012498146966394655
+        }
+      },
+      "trend_status": "ok"
+    },
+    {
+      "model_id": "DPA4-neo/634b4b39387f856c02e83f7f1de779499faec1b1013b6432c813e97fc6870ee9",
+      "driver_sha256": "d762e9b98176fb94456767eb19853df57a265f29acfca5a661db23191235e632",
+      "result_files": [
+        {
+          "filename": "lora16-gamma.json",
+          "sha256": "22b9e5b8868db5bb4abb5476d6675a2a995aca097d1cb4e013d26422328aaf1d",
+          "cases": [
+            {
+              "id": "Z5-s1729",
+              "steps": 67,
+              "max_force_eV_A": 0.004776080163131366,
+              "max_abs_stress_GPa": 0.0036564696009303965,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z5-s9173",
+              "steps": 65,
+              "max_force_eV_A": 0.005748522181375612,
+              "max_abs_stress_GPa": 0.00747769670193758,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z6-s1729",
+              "steps": 73,
+              "max_force_eV_A": 0.005644096194440381,
+              "max_abs_stress_GPa": 0.0037105047824665233,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z6-s9173",
+              "steps": 75,
+              "max_force_eV_A": 0.005582019018454463,
+              "max_abs_stress_GPa": 0.006668445743508732,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z4-s1729",
+              "steps": 81,
+              "max_force_eV_A": 0.005549460731934445,
+              "max_abs_stress_GPa": 0.009191692350896532,
+              "geometry_plausible": true,
+              "converged": true
+            },
+            {
+              "id": "Z4-s9173",
+              "steps": 83,
+              "max_force_eV_A": 0.005691067248018735,
+              "max_abs_stress_GPa": 0.010219683542365174,
+              "geometry_plausible": true,
+              "converged": true
+            }
+          ]
+        }
+      ],
+      "model": "lora16",
+      "compositions": [
+        {
+          "alloy": "Z5",
+          "n_requested": 2,
+          "n_received": 2,
+          "n_accepted": 2,
+          "all_decorations_accepted": true,
+          "composition_model_at_pct": {
+            "Ti": 48.828125,
+            "Al": 46.484375,
+            "Zr": 4.6875
+          },
+          "rejected_ids": [],
+          "properties": {
+            "a_A": {
+              "experiment": 4.0443,
+              "mean": 4.039863716276142,
+              "error": -0.004436283723857848,
+              "error_pct": -0.10969225141205241,
+              "decoration_min": 4.038584408962349,
+              "decoration_max": 4.041143023589935,
+              "decoration_range": 0.002558614627586664
+            },
+            "c_A": {
+              "experiment": 4.0845,
+              "mean": 4.074034059893461,
+              "error": -0.010465940106539229,
+              "error_pct": -0.25623552715238196,
+              "decoration_min": 4.07065848195634,
+              "decoration_max": 4.077409637830582,
+              "decoration_range": 0.006751155874242798
+            },
+            "c_over_a": {
+              "experiment": 1.0099399154365405,
+              "mean": 1.0084586569029923,
+              "error": -0.001481258533548191,
+              "error_pct": -0.14666798597695596,
+              "decoration_min": 1.0073037401037552,
+              "decoration_max": 1.0096135737022294,
+              "decoration_range": 0.0023098335984741425
+            }
+          }
+        },
+        {
+          "alloy": "Z6",
+          "n_requested": 2,
+          "n_received": 2,
+          "n_accepted": 2,
+          "all_decorations_accepted": true,
+          "composition_model_at_pct": {
+            "Ti": 43.359375,
+            "Al": 46.875,
+            "Zr": 9.765625
+          },
+          "rejected_ids": [],
+          "properties": {
+            "a_A": {
+              "experiment": 4.0716,
+              "mean": 4.067568191122735,
+              "error": -0.004031808877265064,
+              "error_pct": -0.09902271532726825,
+              "decoration_min": 4.065912591579488,
+              "decoration_max": 4.069223790665983,
+              "decoration_range": 0.0033111990864957974
+            },
+            "c_A": {
+              "experiment": 4.1024,
+              "mean": 4.096481355719373,
+              "error": -0.005918644280627383,
+              "error_pct": -0.1442727252493059,
+              "decoration_min": 4.092308747799105,
+              "decoration_max": 4.1006539636396395,
+              "decoration_range": 0.00834521584053416
+            },
+            "c_over_a": {
+              "experiment": 1.0075645937714903,
+              "mean": 1.007108803159798,
+              "error": -0.0004557906116924304,
+              "error_pct": -0.04523686267957627,
+              "decoration_min": 1.0056730615765284,
+              "decoration_max": 1.0085445447430674,
+              "decoration_range": 0.0028714831665390683
+            }
+          }
+        },
+        {
+          "alloy": "Z4",
+          "n_requested": 2,
+          "n_received": 2,
+          "n_accepted": 2,
+          "all_decorations_accepted": true,
+          "composition_model_at_pct": {
+            "Ti": 39.84375,
+            "Al": 46.484375,
+            "Zr": 13.671875
+          },
+          "rejected_ids": [],
+          "properties": {
+            "a_A": {
+              "experiment": 4.095,
+              "mean": 4.0918171241015,
+              "error": -0.0031828758985001926,
+              "error_pct": -0.0777259071672809,
+              "decoration_min": 4.091565179514685,
+              "decoration_max": 4.092069068688314,
+              "decoration_range": 0.0005038891736290907
+            },
+            "c_A": {
+              "experiment": 4.115,
+              "mean": 4.110169225595245,
+              "error": -0.0048307744047555445,
+              "error_pct": -0.11739427472067243,
+              "decoration_min": 4.109575865401544,
+              "decoration_max": 4.1107625857889465,
+              "decoration_range": 0.001186720387402751
+            },
+            "c_over_a": {
+              "experiment": 1.004884004884005,
+              "mean": 1.0044850686100595,
+              "error": -0.0003989362739456048,
+              "error_pct": -0.039699733701270556,
+              "decoration_min": 1.0044019061402305,
+              "decoration_max": 1.0045682310798885,
+              "decoration_range": 0.00016632493965795803
+            }
+          }
+        }
+      ],
+      "trends": {
+        "a_A": {
+          "measured_slope_per_at_pct_Zr": 0.005691997986914735,
+          "model_slope_per_at_pct_Zr": 0.005766659473568986,
+          "slope_error_per_at_pct_Zr": 7.466148665425092e-05,
+          "same_direction": true,
+          "slope_by_seed_per_at_pct_Zr": {
+            "1729": 0.00560817546825427,
+            "9173": 0.0059251434788837
+          },
+          "decoration_slope_range": 0.00031696801062942957,
+          "three_composition_MAE": 0.003883656166541035,
+          "three_composition_bias": -0.003883656166541035
+        },
+        "c_A": {
+          "measured_slope_per_at_pct_Zr": 0.003435329642677157,
+          "model_slope_per_at_pct_Zr": 0.0040414712160773214,
+          "slope_error_per_at_pct_Zr": 0.0006061415734001643,
+          "same_direction": true,
+          "slope_by_seed_per_at_pct_Zr": {
+            "1729": 0.00432833909163325,
+            "9173": 0.0037546033405215667
+          },
+          "decoration_slope_range": 0.0005737357511116834,
+          "three_composition_MAE": 0.007071786263974052,
+          "three_composition_bias": -0.007071786263974052
+        },
+        "c_over_a": {
+          "measured_slope_per_at_pct_Zr": -0.0005649977824715717,
+          "model_slope_per_at_pct_Zr": -0.0004336536538028736,
+          "slope_error_per_at_pct_Zr": 0.00013134412866869813,
+          "same_direction": true,
+          "slope_by_seed_per_at_pct_Zr": {
+            "1729": -0.00032289541895696945,
+            "9173": -0.0005444118886487777
+          },
+          "decoration_slope_range": 0.00022151646969180823,
+          "three_composition_MAE": 0.0007786618063954087,
+          "three_composition_bias": -0.0007786618063954087
+        }
+      },
+      "trend_status": "ok"
+    }
+  ]
+}

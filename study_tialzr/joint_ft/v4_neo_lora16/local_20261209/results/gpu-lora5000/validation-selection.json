@@ -1,0 +1,44 @@
+{
+  "criterion": "RMSE force components, 58 validation frames / 13 equally weighted groups",
+  "best_checkpoint": {
+    "run": "5000-step run",
+    "step": 3500,
+    "learning_rate": 7.0178254891525544e-06,
+    "force_rmse_eV_A": 0.05837779160523015,
+    "energy_rmse_meV_atom": 3.8650772255525756,
+    "stress_rmse_GPa": 0.1488626323556452
+  },
+  "final": {
+    "run": "5000-step run",
+    "step": 5000,
+    "learning_rate": 1.0000028794358826e-06,
+    "force_rmse_eV_A": 0.058523103723266474,
+    "energy_rmse_meV_atom": 3.9369649801426956,
+    "stress_rmse_GPa": 0.129565712624509
+  },
+  "same_step": {
+    "run": "5000-step run",
+    "step": 1000,
+    "learning_rate": 2.730017756372694e-05,
+    "force_rmse_eV_A": 0.05954953651379182,
+    "energy_rmse_meV_atom": 5.135524724342495,
+    "stress_rmse_GPa": 0.12828045690207748
+  },
+  "previous_run": {
+    "run": "Original 1000-step run",
+    "step": 1000,
+    "learning_rate": 1.000071985839868e-06,
+    "force_rmse_eV_A": 0.059449264259835766,
+    "energy_rmse_meV_atom": 3.1013528498516743,
+    "stress_rmse_GPa": 0.15652137508325645
+  },
+  "winner_vs_pretrained": {
+    "run": "5000-step run",
+    "step": 3500,
+    "learning_rate": 7.0178254891525544e-06,
+    "force_rmse_eV_A": 0.05837779160523015,
+    "energy_rmse_meV_atom": 3.8650772255525756,
+    "stress_rmse_GPa": 0.1488626323556452
+  },
+  "validation_sha256": "8cb3ce85f43014e3adb0d912c92306a2203cc4864c4b393bf657bc51401d5842"
+}

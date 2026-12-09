@@ -1,0 +1,72 @@
+v4 verified: {'train': 190, 'validation': 58, 'test': 102, 'external': 8}. Full E/F/stress labels: {'train': 74, 'validation': 26, 'test': 23, 'external': 8}.
++ -c from importlib.metadata import version
+from deepmd.pt.model.descriptor.sezm_nn.lora import LoRASO2, LoRASO3
+from deepmd.pt.train.training import Trainer
+from evaluate_neo import check_runtime
+versions = {k: version(k) for k in ('deepmd-kit', 'ase', 'torch')}
+print(versions)
+if (versions['deepmd-kit'], versions['ase'], versions['torch'].split('+')[0]) != ('3.2.0', '3.29.0', '2.11.0') or not hasattr(Trainer, 'save_model_merged'):
+    raise RuntimeError('The pinned DPA4 training runtime is required')
+print(check_runtime())
+ 
+{'deepmd-kit': '3.2.0', 'ase': '3.29.0', 'torch': '2.11.0+cu128'}
+{'device': 'cuda', 'machine': 'x86_64', 'host': 'WIN-C4SJL5IGAIM', 'torch_build': '2.11.0+cu128', 'gpu': 'NVIDIA GeForce RTX 3060', 'cuda': '12.8', 'cuda_capability': [8, 6]}
++ /home/tialzr/tialzr-v4-local/run_v4_properties.py check 
+Verified the historical inputs for 17 relaxations, 12 elastic tensors and 6 gamma cells.
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 reference pretrained 
+pretrained native dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46 144
+pretrained native gpu-dft-20261205-normal60/alpha_hcp_Ti30Al8Zr16@532268812642bf35 54
+pretrained native dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a 130
+pretrained native gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668 200
+pretrained native dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee 220
+pretrained native property-probe/mp-134 1
+pretrained native property-probe/mp-1953 2
+pretrained native property-probe/gamma-256 256
+pretrained native gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668/pbc_image 200
++ -c from deepmd.main import main; main() --pt freeze -c /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/base.pt -o /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/selection/pretrained-4353.pending.pt2 (log: /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/selection/pretrained-freeze.log)
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 accept pretrained 
+W1209 14:32:12.258000 5958 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+pretrained frozen dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46 144
+pretrained frozen gpu-dft-20261205-normal60/alpha_hcp_Ti30Al8Zr16@532268812642bf35 54
+pretrained frozen dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a 130
+pretrained frozen gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668 200
+pretrained frozen dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee 220
+pretrained frozen property-probe/mp-134 1
+pretrained frozen property-probe/mp-1953 2
+pretrained frozen property-probe/gamma-256 256
+pretrained frozen gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668/pbc_image 200
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 score pretrained validation 
+W1209 14:32:16.351000 5978 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 reference lora16 
+lora16 native dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46 144
+lora16 native gpu-dft-20261205-normal60/alpha_hcp_Ti30Al8Zr16@532268812642bf35 54
+lora16 native dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a 130
+lora16 native gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668 200
+lora16 native dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee 220
+lora16 native property-probe/mp-134 1
+lora16 native property-probe/mp-1953 2
+lora16 native property-probe/gamma-256 256
+lora16 native gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668/pbc_image 200
++ -c from deepmd.main import main; main() --pt freeze -c /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/training/adapted.pt -o /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/selection/lora16-4353.pending.pt2 (log: /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/selection/lora16-freeze.log)
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 accept lora16 
+W1209 14:36:13.657000 6207 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+lora16 frozen dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46 144
+lora16 frozen gpu-dft-20261205-normal60/alpha_hcp_Ti30Al8Zr16@532268812642bf35 54
+lora16 frozen dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a 130
+lora16 frozen gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668 200
+lora16 frozen dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee 220
+lora16 frozen property-probe/mp-134 1
+lora16 frozen property-probe/mp-1953 2
+lora16 frozen property-probe/gamma-256 256
+lora16 frozen gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668/pbc_image 200
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 score lora16 validation 
+W1209 14:36:17.907000 6227 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 lock 
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 score pretrained test 
+W1209 14:36:24.632000 6266 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 score lora16 test 
+W1209 14:36:30.989000 6286 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 score pretrained external 
+W1209 14:36:36.650000 6306 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
++ /home/tialzr/tialzr-v4-local/evaluate_neo.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000 score lora16 external 
+W1209 14:36:40.199000 6326 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.

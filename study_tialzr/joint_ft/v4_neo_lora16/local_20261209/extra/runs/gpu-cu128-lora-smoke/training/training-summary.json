@@ -1,0 +1,28 @@
+{
+  "steps": 3,
+  "rank": 16,
+  "alpha": 16,
+  "seed": 20261207,
+  "batch_size": 1,
+  "base_sha256": "fd7f34ae28f921201e4a0328ddf56179892752084f8363e7796038201471c989",
+  "adapter_sha256": "f514f9ed8f07131b67ccf1d9524482160a7c702c945320d73dab969ee17fc059",
+  "merged_sha256": "ffb87f88bf2626255e51d5ef2cadd18f622a6a55882d3bf1bfb63b7ca97463ec",
+  "optimizer_checkpoint": "checkpoints/model.ckpt-3.pt",
+  "optimizer_checkpoint_sha256": "b3647e7f237121b543bca2dc00201d27f8ebe90add6f71f4ecdc46dc06bf53af",
+  "optimizer": "HybridMuonOptimizer",
+  "optimizer_state_entries": 82,
+  "lr_at_save": 2.2e-05,
+  "changed_numel_by_role": {
+    "trainable_base": 39462,
+    "adapter_A": 95232,
+    "adapter_B": 190464
+  },
+  "frozen_changed": 0,
+  "loss_calls_including_validation": {
+    "F": 8,
+    "EFS": 3
+  },
+  "device": "cuda",
+  "host": "WIN-C4SJL5IGAIM",
+  "threads": 2
+}

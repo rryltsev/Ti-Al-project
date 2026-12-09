@@ -1,0 +1,61 @@
+DeePMD-kit: Successfully load libcudart.so.12
+W1209 11:35:01.059000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.060000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.066000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.073000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.079000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.087000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.090000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.091000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:01.092000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+[2026-12-09 11:35:03,352] DEEPMD INFO    DeePMD version: 3.2.0
+[2026-12-09 11:35:03,387] DEEPMD INFO    Set DP_TRITON_INFER to the desired level (0-3) before freezing; the selected Triton inference kernels are baked into the .pt2 archive.
+W1209 11:35:03.480000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.490000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.494000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.496000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.497000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.503000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.509000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.510000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.511000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.512000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.514000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.521000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.524000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.526000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.527000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.533000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.534000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.535000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.542000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.543000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.544000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.546000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.547000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.548000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.604000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 11:35:03.612000 48264 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+[2026-12-09 11:35:03,712] DEEPMD INFO    Tracing the lower graph on CPU (make_fx)...
+[2026-12-09 11:35:16,887] DEEPMD INFO    Exporting the traced graph (torch.export)...
+[2026-12-09 11:35:30,126] DEEPMD INFO    Compiling the AOTInductor package for cpu (the slowest freeze stage; typically several minutes)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[2026-12-09 11:37:52,953] DEEPMD INFO    Compiling the parallel with-comm artifact (second AOTInductor compilation)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[2026-12-09 11:40:36,378] DEEPMD INFO    Saved SeZM .pt2 to /home/tialzr/tialzr-v4-local/runs/cpu-flash-fix/selection/lora16-46710.pending.pt2 (device=cpu, output_keys=['energy', 'energy_redu', 'energy_derv_r', 'energy_derv_c', 'energy_derv_c_redu', 'mask'])
+[2026-12-09 11:40:36,378] DEEPMD INFO    Thank you for using the DPA4/SeZM model! If it benefits your research, please cite the DPA4 paper (https://arxiv.org/abs/2606.02419):
+[2026-12-09 11:40:36,378] DEEPMD INFO    
+@article{li2026dpa4,
+  title = {{DPA4}: Pushing the Accuracy-Cost Frontier of Interatomic Potentials with {EMFA} {SO(2)} Convolution},
+  author = {Li, Tiancheng and Li, Wentao and Peng, Anyang and Xue, Jianming and Zhang, Linfeng and Zhang, Duo and Wang, Han},
+  journal = {arXiv preprint arXiv:2606.02419},
+  year = {2026},
+  eprint = {2606.02419},
+  archivePrefix = {arXiv},
+  primaryClass = {physics.chem-ph},
+  doi = {10.48550/arXiv.2606.02419},
+  url = {https://arxiv.org/abs/2606.02419}
+}
+[2026-12-09 11:40:36,378] DEEPMD INFO    Detected DPA4 / SeZM checkpoint '/home/tialzr/tialzr-v4-local/runs/cpu-flash-fix/training/adapted.pt'; saved AOTInductor archive to /home/tialzr/tialzr-v4-local/runs/cpu-flash-fix/selection/lora16-46710.pending.pt2

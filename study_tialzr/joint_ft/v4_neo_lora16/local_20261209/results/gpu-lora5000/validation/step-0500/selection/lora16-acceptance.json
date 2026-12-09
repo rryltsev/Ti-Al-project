@@ -1,0 +1,118 @@
+{
+  "source": "/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/training/milestones/step-0500/adapted.pt",
+  "source_sha256": "2c30ab49485405e0a93099827701d0bf3f79a87c38c355b6f86032c03d6de0f9",
+  "hardware": {
+    "device": "cuda",
+    "machine": "x86_64",
+    "host": "WIN-C4SJL5IGAIM",
+    "torch_build": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "cuda": "12.8",
+    "cuda_capability": [
+      8,
+      6
+    ]
+  },
+  "rows": [
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 5.091229837717037e-08,
+        "force_max_eV_per_A": 2.3660506629497036e-06,
+        "stress_max_eV_per_A3": 4.26300441527111e-08
+      }
+    },
+    {
+      "id": "gpu-dft-20261205-normal60/alpha_hcp_Ti30Al8Zr16@532268812642bf35",
+      "errors": {
+        "energy_eV_per_atom": 2.0323528289096698e-07,
+        "force_max_eV_per_A": 4.4283027591518476e-06,
+        "stress_max_eV_per_A3": 3.882961038554483e-08
+      }
+    },
+    {
+      "id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a",
+      "errors": {
+        "energy_eV_per_atom": 6.336432236891526e-07,
+        "force_max_eV_per_A": 1.1289641275169515e-05,
+        "stress_max_eV_per_A3": 7.015382866987219e-08
+      }
+    },
+    {
+      "id": "gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668",
+      "errors": {
+        "energy_eV_per_atom": 1.4565885066986085e-08,
+        "force_max_eV_per_A": 5.9729620858206545e-06,
+        "stress_max_eV_per_A3": 3.537986550256056e-08
+      }
+    },
+    {
+      "id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee",
+      "errors": {
+        "energy_eV_per_atom": 1.0219148820893182e-07,
+        "force_max_eV_per_A": 6.429358435422472e-06,
+        "stress_max_eV_per_A3": 6.246230169204559e-08
+      }
+    },
+    {
+      "id": "property-probe/mp-134",
+      "errors": {
+        "energy_eV_per_atom": 2.980232238769531e-07,
+        "force_max_eV_per_A": 2.3259524731603087e-18,
+        "stress_max_eV_per_A3": 7.244934223360998e-08
+      }
+    },
+    {
+      "id": "property-probe/mp-1953",
+      "errors": {
+        "energy_eV_per_atom": 9.723007678985596e-07,
+        "force_max_eV_per_A": 4.163011908739356e-07,
+        "stress_max_eV_per_A3": 2.591785898367789e-07
+      }
+    },
+    {
+      "id": "property-probe/gamma-256",
+      "errors": {
+        "energy_eV_per_atom": 9.52859391389893e-08,
+        "force_max_eV_per_A": 2.4793547019896778e-06,
+        "stress_max_eV_per_A3": 1.7135866272124933e-07
+      }
+    },
+    {
+      "id": "gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 1.6409903764724732e-08,
+        "force_max_eV_per_A": 5.422107250296904e-06,
+        "stress_max_eV_per_A3": 3.7449362499941685e-08
+      }
+    }
+  ],
+  "inference_device": "cuda",
+  "backend": "CUDA AOTInductor Triton2 .pt2",
+  "hostname": "WIN-C4SJL5IGAIM",
+  "train_sha256": "aec992b57990e5d1ee934692904cf1b1e1599041daea305701efea638868d089",
+  "units": "ASE E in eV, F in eV/Angstrom, tensile-positive stress in eV/Angstrom^3, Voigt xx yy zz yz xz xy",
+  "versions": {
+    "deepmd-kit": "3.2.0",
+    "torch": "2.11.0+cu128",
+    "ase": "3.29.0"
+  },
+  "flags": {
+    "DEVICE": "cuda",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "DP_TRITON_INFER": "2",
+    "DP_CUDA_INFER": "0",
+    "DP_TF32_INFER": "0",
+    "DP_AMP_INFER": "0",
+    "DP_COMPILE_INFER": "0"
+  },
+  "passed": true,
+  "model": "/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/validation/step-0500/selection/lora16.pt2",
+  "model_sha256": "2b020bccd05c6fa5786b5680b8ca49714c71ef90730cac0b0c8395b085df3b60",
+  "limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  },
+  "freeze_triton_level": 2
+}

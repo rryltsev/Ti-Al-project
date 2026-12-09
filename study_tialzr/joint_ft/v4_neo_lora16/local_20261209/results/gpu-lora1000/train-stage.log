@@ -1,0 +1,17 @@
+v4 verified: {'train': 190, 'validation': 58, 'test': 102, 'external': 8}. Full E/F/stress labels: {'train': 74, 'validation': 26, 'test': 23, 'external': 8}.
++ -c from importlib.metadata import version
+from deepmd.pt.model.descriptor.sezm_nn.lora import LoRASO2, LoRASO3
+from deepmd.pt.train.training import Trainer
+from evaluate_neo import check_runtime
+versions = {k: version(k) for k in ('deepmd-kit', 'ase', 'torch')}
+print(versions)
+if (versions['deepmd-kit'], versions['ase'], versions['torch'].split('+')[0]) != ('3.2.0', '3.29.0', '2.11.0') or not hasattr(Trainer, 'save_model_merged'):
+    raise RuntimeError('The pinned DPA4 training runtime is required')
+print(check_runtime())
+ 
+{'deepmd-kit': '3.2.0', 'ase': '3.29.0', 'torch': '2.11.0+cu128'}
+{'device': 'cuda', 'machine': 'x86_64', 'host': 'WIN-C4SJL5IGAIM', 'torch_build': '2.11.0+cu128', 'gpu': 'NVIDIA GeForce RTX 3060', 'cuda': '12.8', 'cuda_capability': [8, 6]}
++ /home/tialzr/tialzr-v4-local/run_v4_properties.py check 
+Verified the historical inputs for 17 relaxations, 12 elastic tensors and 6 gamma cells.
++ /home/tialzr/tialzr-v4-local/prepare.py /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/data /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/base.pt 
++ /home/tialzr/tialzr-v4-local/train.py --pt train input.json --init-model /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/training/initialization.pt (log: /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/training/train.log)

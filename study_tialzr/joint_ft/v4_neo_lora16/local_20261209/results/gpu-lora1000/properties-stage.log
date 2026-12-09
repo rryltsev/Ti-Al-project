@@ -1,0 +1,92 @@
+v4 verified: {'train': 190, 'validation': 58, 'test': 102, 'external': 8}. Full E/F/stress labels: {'train': 74, 'validation': 26, 'test': 23, 'external': 8}.
++ -c from importlib.metadata import version
+from deepmd.pt.model.descriptor.sezm_nn.lora import LoRASO2, LoRASO3
+from deepmd.pt.train.training import Trainer
+from evaluate_neo import check_runtime
+versions = {k: version(k) for k in ('deepmd-kit', 'ase', 'torch')}
+print(versions)
+if (versions['deepmd-kit'], versions['ase'], versions['torch'].split('+')[0]) != ('3.2.0', '3.29.0', '2.11.0') or not hasattr(Trainer, 'save_model_merged'):
+    raise RuntimeError('The pinned DPA4 training runtime is required')
+print(check_runtime())
+ 
+{'deepmd-kit': '3.2.0', 'ase': '3.29.0', 'torch': '2.11.0+cu128'}
+{'device': 'cuda', 'machine': 'x86_64', 'host': 'WIN-C4SJL5IGAIM', 'torch_build': '2.11.0+cu128', 'gpu': 'NVIDIA GeForce RTX 3060', 'cuda': '12.8', 'cuda_capability': [8, 6]}
++ /home/tialzr/tialzr-v4-local/run_v4_properties.py check 
+Verified the historical inputs for 17 relaxations, 12 elastic tensors and 6 gamma cells.
++ /home/tialzr/tialzr-v4-local/run_v4_properties.py pretrained 
+W1209 14:36:47.764000 6369 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+pretrained mp-134 True
+pretrained mp-72 True
+pretrained mp-131 True
+pretrained mp-46 True
+pretrained mp-1953 True
+pretrained mp-1823 True
+pretrained mp-395 True
+pretrained mp-1008568 True
+pretrained mp-1064892 True
+pretrained mp-1215242 True
+pretrained JVASP-189064 True
+pretrained JVASP-190307 True
+pretrained JVASP-193032 True
+pretrained JVASP-187922 True
+pretrained JVASP-187189 True
+pretrained APS2016-gamma-Zr-on-Ti True
+pretrained APS2016-gamma-Zr-on-Al True
+gamma Z5-s1729 True 67 3.7
+gamma Z5-s9173 True 67 3.1
+gamma Z6-s1729 True 77 4.0
+gamma Z6-s9173 True 75 3.9
+gamma Z4-s1729 True 85 4.4
+gamma Z4-s9173 True 88 4.3
++ /home/tialzr/tialzr-v4-local/run_v4_properties.py lora16 
+W1209 14:37:28.359000 6411 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+lora16 mp-134 True
+lora16 mp-72 True
+lora16 mp-131 True
+lora16 mp-46 True
+lora16 mp-1953 True
+lora16 mp-1823 True
+lora16 mp-395 True
+lora16 mp-1008568 True
+lora16 mp-1064892 True
+lora16 mp-1215242 True
+lora16 JVASP-189064 True
+lora16 JVASP-190307 True
+lora16 JVASP-193032 True
+lora16 JVASP-187922 True
+lora16 JVASP-187189 True
+lora16 APS2016-gamma-Zr-on-Ti True
+lora16 APS2016-gamma-Zr-on-Al True
+gamma Z5-s1729 True 67 3.0
+gamma Z5-s9173 True 65 3.1
+gamma Z6-s1729 True 74 3.6
+gamma Z6-s9173 True 75 3.6
+gamma Z4-s1729 True 82 4.3
+gamma Z4-s9173 True 84 4.3
++ /home/tialzr/tialzr-v4-local/run_v4_properties.py score 
+{
+  "pretrained": {
+    "model_sha256": "0c591f82a81c087ecf1ac5cda67800b7ccbf6cda3b376e9d15969e8bb04c686b",
+    "phases": 17,
+    "converged": 17,
+    "accepted_phases": 17,
+    "elastic_references": 12,
+    "accepted_elastic": 12,
+    "positive_definite_elastic": 12,
+    "gamma_requested": 6,
+    "gamma_accepted": 6,
+    "runtime_errors": []
+  },
+  "lora16": {
+    "model_sha256": "e1f2997b412eb21e17405f615b778361e54a53773b651edc76b54f427cff9053",
+    "phases": 17,
+    "converged": 17,
+    "accepted_phases": 17,
+    "elastic_references": 12,
+    "accepted_elastic": 12,
+    "positive_definite_elastic": 12,
+    "gamma_requested": 6,
+    "gamma_accepted": 6,
+    "runtime_errors": []
+  }
+}

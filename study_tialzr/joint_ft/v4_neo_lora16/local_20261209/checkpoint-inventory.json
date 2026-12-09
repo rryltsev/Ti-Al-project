@@ -1,0 +1,31 @@
+{
+  "model_files": 60,
+  "unique_model_sha256": 53,
+  "source_payload_sha256": "1a7585d8a09824b48ab18ced2ed0551e7b84f8c0a1f41df8b807a7b306cd4b72",
+  "native_checkpoint_files": {
+    "cpu-flash-fix": [
+      "model.ckpt-1000.pt",
+      "model.ckpt-900.pt"
+    ],
+    "gpu-cu128-lora1000": [
+      "model.ckpt-1000.pt",
+      "model.ckpt-900.pt"
+    ],
+    "gpu-cu128-lora5000": [
+      "model.ckpt-4900.pt",
+      "model.ckpt-5000.pt"
+    ]
+  },
+  "gpu5000_numbered_milestones": [
+    500,
+    1000,
+    1500,
+    2000,
+    2500,
+    3000,
+    3500,
+    4000,
+    4500,
+    5000
+  ]
+}

@@ -1,0 +1,85 @@
+[2026-12-09 15:45:58,944] DEEPMD INFO    DeePMD version: 3.2.0
+[2026-12-09 15:45:58,957] DEEPMD INFO    Set DP_TRITON_INFER to the desired level (0-3) before freezing; the selected Triton inference kernels are baked into the .pt2 archive.
+[2026-12-09 15:45:59,465] DEEPMD INFO    Triton launch tables already cover this checkpoint's shapes on NVIDIA GeForce RTX 3060; no tuning needed.
+[2026-12-09 15:45:59,474] DEEPMD INFO    Tracing the lower graph on CPU (make_fx)...
+[2026-12-09 15:46:09,279] DEEPMD INFO    Exporting the traced graph (torch.export)...
+[2026-12-09 15:46:23,255] DEEPMD INFO    Compiling the AOTInductor package for cuda:0 (the slowest freeze stage; typically several minutes)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/compile_fx.py:322: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+W1209 15:47:05.871000 20500 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/utils.py:1731] Not enough SMs to use max_autotune_gemm mode
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+[2026-12-09 15:47:42,880] DEEPMD INFO    Compiling the parallel with-comm artifact (second AOTInductor compilation)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+[2026-12-09 15:49:22,432] DEEPMD INFO    Saved SeZM .pt2 to /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/validation/step-1000/selection/lora16.pending.pt2 (device=cuda:0, output_keys=['energy', 'energy_redu', 'energy_derv_r', 'energy_derv_c', 'energy_derv_c_redu', 'mask'])
+[2026-12-09 15:49:22,433] DEEPMD INFO    Thank you for using the DPA4/SeZM model! If it benefits your research, please cite the DPA4 paper (https://arxiv.org/abs/2606.02419):
+[2026-12-09 15:49:22,433] DEEPMD INFO    
+@article{li2026dpa4,
+  title = {{DPA4}: Pushing the Accuracy-Cost Frontier of Interatomic Potentials with {EMFA} {SO(2)} Convolution},
+  author = {Li, Tiancheng and Li, Wentao and Peng, Anyang and Xue, Jianming and Zhang, Linfeng and Zhang, Duo and Wang, Han},
+  journal = {arXiv preprint arXiv:2606.02419},
+  year = {2026},
+  eprint = {2606.02419},
+  archivePrefix = {arXiv},
+  primaryClass = {physics.chem-ph},
+  doi = {10.48550/arXiv.2606.02419},
+  url = {https://arxiv.org/abs/2606.02419}
+}
+[2026-12-09 15:49:22,434] DEEPMD INFO    Detected DPA4 / SeZM checkpoint '/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/training/milestones/step-1000/adapted.pt'; saved AOTInductor archive to /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/validation/step-1000/selection/lora16.pending.pt2

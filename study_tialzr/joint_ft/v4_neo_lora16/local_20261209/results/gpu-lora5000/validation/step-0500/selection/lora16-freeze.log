@@ -1,0 +1,182 @@
+[2026-12-09 15:38:14,949] DEEPMD INFO    DeePMD version: 3.2.0
+[2026-12-09 15:38:14,963] DEEPMD INFO    Set DP_TRITON_INFER to the desired level (0-3) before freezing; the selected Triton inference kernels are baked into the .pt2 archive.
+[2026-12-09 15:38:15,473] DEEPMD INFO    Tuning SeZM Triton launch configurations for shape (focus_dim=32, lmax=3, n_focus=2) on NVIDIA GeForce RTX 3060: groups ['pointwise', 'rotate_fwd', 'rotate_bwd', 'flash_bwd']. This runs once per uncovered shape; expect minutes on narrow widths and up to tens of minutes on wide channels at high lmax (kernel compilation dominates).
+[2026-12-09 15:38:15,474] DEEPMD INFO    Sweep edge count capped at 26842 by the device memory budget (device total 12.0 GB); winning configurations may be a few percent off the saturated optimum.
+  BM=  8 warps= 4 stages=1:    0.333 ms  <-
+  BM=  8 warps= 4 stages=2:    0.333 ms
+  BM=  8 warps= 8 stages=1:    0.337 ms
+  BM=  8 warps= 8 stages=2:    0.367 ms
+  BM=  8 warps=16 stages=1:    0.563 ms
+  BM=  8 warps=16 stages=2:    0.523 ms
+  BM= 16 warps= 4 stages=1:    0.331 ms  <-
+  BM= 16 warps= 4 stages=2:    0.331 ms
+  BM= 16 warps= 8 stages=1:    0.347 ms
+  BM= 16 warps= 8 stages=2:    0.388 ms
+  BM= 16 warps=16 stages=1:    0.376 ms
+  BM= 16 warps=16 stages=2:    0.346 ms
+  BM= 32 warps= 4 stages=1:    0.337 ms
+  BM= 32 warps= 4 stages=2:    0.351 ms
+  BM= 32 warps= 8 stages=1:    0.361 ms
+  BM= 32 warps= 8 stages=2:    0.334 ms
+  BM= 32 warps=16 stages=1:    0.358 ms
+  BM= 32 warps=16 stages=2:    0.384 ms
+  BM= 64 warps= 4 stages=1:    0.341 ms
+  BM= 64 warps= 4 stages=2:    5.738 ms
+  BM= 64 warps= 8 stages=1:    0.493 ms
+  BM= 64 warps= 8 stages=2:    0.515 ms
+  BM= 64 warps=16 stages=1:    0.538 ms
+  BM= 64 warps=16 stages=2:    0.540 ms
+BEST gate[(32, 3)] = (16, 4, 1)  # 0.331 ms
+  BM=  8 warps= 4 stages=1:    0.206 ms  <-
+  BM=  8 warps= 4 stages=2:    0.623 ms
+  BM=  8 warps= 8 stages=1:    1.043 ms
+  BM=  8 warps= 8 stages=2:    1.162 ms
+  BM=  8 warps=16 stages=1:    1.720 ms
+  BM=  8 warps=16 stages=2:    1.763 ms
+  BM= 16 warps= 4 stages=1:    0.524 ms
+  BM= 16 warps= 4 stages=2:    0.603 ms
+  BM= 16 warps= 8 stages=1:    1.975 ms
+  BM= 16 warps= 8 stages=2:    1.156 ms
+  BM= 16 warps=16 stages=1:    1.282 ms
+  BM= 16 warps=16 stages=2:    1.126 ms
+  BM= 32 warps= 4 stages=1:    1.141 ms
+  BM= 32 warps= 4 stages=2:    2.442 ms
+  BM= 32 warps= 8 stages=1:    2.161 ms
+  BM= 32 warps= 8 stages=2:    1.148 ms
+  BM= 32 warps=16 stages=1:    1.358 ms
+  BM= 32 warps=16 stages=2:    1.389 ms
+  BM= 64 warps= 4 stages=1:    1.148 ms
+  BM= 64 warps= 4 stages=2:    1.150 ms
+  BM= 64 warps= 8 stages=1:    2.925 ms
+  BM= 64 warps= 8 stages=2:    8.678 ms
+  BM= 64 warps=16 stages=1:    0.134 ms  <-
+  BM= 64 warps=16 stages=2:    0.134 ms
+BEST recompute[(32, 3)] = (64, 16, 1)  # 0.134 ms
+  BM=  8 warps= 4 stages=1:    0.808 ms  <-
+  BM=  8 warps= 4 stages=2:    0.713 ms  <-
+  BM=  8 warps= 8 stages=1:    0.787 ms
+  BM=  8 warps= 8 stages=2:    1.308 ms
+  BM=  8 warps=16 stages=1:    1.404 ms
+  BM=  8 warps=16 stages=2:    1.506 ms
+  BM= 16 warps= 4 stages=1:    1.049 ms
+  BM= 16 warps= 4 stages=2:    1.053 ms
+  BM= 16 warps= 8 stages=1:    1.187 ms
+  BM= 16 warps= 8 stages=2:    1.566 ms
+  BM= 16 warps=16 stages=1:    1.382 ms
+  BM= 16 warps=16 stages=2:    1.438 ms
+  BM= 32 warps= 4 stages=1:    1.602 ms
+  BM= 32 warps= 4 stages=2:    1.339 ms
+  BM= 32 warps= 8 stages=1:    1.654 ms
+  BM= 32 warps= 8 stages=2:    1.598 ms
+  BM= 32 warps=16 stages=1:    4.513 ms
+  BM= 32 warps=16 stages=2:    1.762 ms
+  BM= 64 warps= 4 stages=1:   11.750 ms
+  BM= 64 warps= 4 stages=2:   11.392 ms
+  BM= 64 warps= 8 stages=1:    0.689 ms  <-
+  BM= 64 warps= 8 stages=2:    0.767 ms
+  BM= 64 warps=16 stages=1:    0.692 ms
+  BM= 64 warps=16 stages=2:    1.250 ms
+BEST point[(32, 3)] = (64, 8, 1)  # 0.689 ms
+[2026-12-09 15:38:39,500] DEEPMD INFO    Sweep edge count capped at 26842 by the device memory budget (device total 12.0 GB); winning configurations may be a few percent off the saturated optimum.
+  warps= 1 stages=1:    0.506 ms  <-
+  warps= 1 stages=2:    0.663 ms
+  warps= 2 stages=1:    0.960 ms
+  warps= 2 stages=2:    1.157 ms
+  warps= 4 stages=1:    3.533 ms
+  warps= 4 stages=2:    2.635 ms
+  warps= 8 stages=2:    5.543 ms
+BEST rotate_mix_fwd[(64, 3)] = (1, 1)  # 0.506 ms
+[2026-12-09 15:38:42,340] DEEPMD INFO    Sweep edge count capped at 26842 by the device memory budget (device total 12.0 GB); winning configurations may be a few percent off the saturated optimum.
+  BE=  2 warps=2 stages=1:    1.122 ms  <-
+  BE=  2 warps=2 stages=2:    0.998 ms  <-
+  BE=  4 warps=2 stages=1:    0.948 ms  <-
+  BE=  4 warps=2 stages=2:    0.877 ms  <-
+  BE=  8 warps=2 stages=1:    0.877 ms  <-
+  BE=  8 warps=2 stages=2:    0.874 ms  <-
+BEST rotate_mix_bwd_block[(64, 3)] = (8, 2, 2)  # 0.874 ms vs per-edge 11.002 ms (12.58x) -> RECORD
+[2026-12-09 15:40:24,407] DEEPMD INFO    Sweep edge count capped at 26842 by the device memory budget (device total 12.0 GB); winning configurations may be a few percent off the saturated optimum.
+  BE=  2 warps=2 stages=1:    0.762 ms  <-
+BEST flash_bwd_block[(64, 3)] = (2, 2, 1)  # 0.762 ms vs per-edge 0.819 ms (1.07x) -> RECORD
+[2026-12-09 15:41:10,577] DEEPMD INFO    Registered freshly tuned Triton launch configurations: {'gate': [(32, 3)], 'recompute': [(32, 3)], 'point': [(32, 3)], 'rotate_mix_fwd': [(64, 3)], 'rotate_mix_bwd_block': [(64, 3)], 'flash_bwd_block': [(64, 3)]}
+[2026-12-09 15:41:10,585] DEEPMD INFO    Tracing the lower graph on CPU (make_fx)...
+[2026-12-09 15:41:20,531] DEEPMD INFO    Exporting the traced graph (torch.export)...
+[2026-12-09 15:41:35,821] DEEPMD INFO    Compiling the AOTInductor package for cuda:0 (the slowest freeze stage; typically several minutes)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/compile_fx.py:322: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+W1209 15:42:21.925000 18910 .venv-cu128/lib/python3.13/site-packages/torch/_inductor/utils.py:1731] Not enough SMs to use max_autotune_gemm mode
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+[2026-12-09 15:43:31,628] DEEPMD INFO    Compiling the parallel with-comm artifact (second AOTInductor compilation)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/home/tialzr/tialzr-v4-local/.venv-cu128/lib/python3.13/site-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+[2026-12-09 15:45:31,378] DEEPMD INFO    Saved SeZM .pt2 to /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/validation/step-0500/selection/lora16.pending.pt2 (device=cuda:0, output_keys=['energy', 'energy_redu', 'energy_derv_r', 'energy_derv_c', 'energy_derv_c_redu', 'mask'])
+[2026-12-09 15:45:31,379] DEEPMD INFO    Thank you for using the DPA4/SeZM model! If it benefits your research, please cite the DPA4 paper (https://arxiv.org/abs/2606.02419):
+[2026-12-09 15:45:31,379] DEEPMD INFO    
+@article{li2026dpa4,
+  title = {{DPA4}: Pushing the Accuracy-Cost Frontier of Interatomic Potentials with {EMFA} {SO(2)} Convolution},
+  author = {Li, Tiancheng and Li, Wentao and Peng, Anyang and Xue, Jianming and Zhang, Linfeng and Zhang, Duo and Wang, Han},
+  journal = {arXiv preprint arXiv:2606.02419},
+  year = {2026},
+  eprint = {2606.02419},
+  archivePrefix = {arXiv},
+  primaryClass = {physics.chem-ph},
+  doi = {10.48550/arXiv.2606.02419},
+  url = {https://arxiv.org/abs/2606.02419}
+}
+[2026-12-09 15:45:31,382] DEEPMD INFO    Detected DPA4 / SeZM checkpoint '/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/training/milestones/step-0500/adapted.pt'; saved AOTInductor archive to /home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/validation/step-0500/selection/lora16.pending.pt2

@@ -1,0 +1,11 @@
+--- a/deepmd/kernels/triton/sezm/flash_atten.py
++++ b/deepmd/kernels/triton/sezm/flash_atten.py
+@@ -892,7 +892,7 @@
+             rescale,
+             alpha,
+             dst,
+-            int(row_ptr.shape[0] - 1),
++            row_ptr.shape[0] - 1,
+             int(lmax),
+             int(n_head),
+         )

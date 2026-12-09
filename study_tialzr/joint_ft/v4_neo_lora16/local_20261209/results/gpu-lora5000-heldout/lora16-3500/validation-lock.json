@@ -1,0 +1,22 @@
+{
+  "selected": "lora16",
+  "selected_sha256": "927625d283eec8addb19a546d059033d1df5eb45727d0a5730cfa98ee0f6ffca",
+  "candidate_sha256": {
+    "pretrained": "0c591f82a81c087ecf1ac5cda67800b7ccbf6cda3b376e9d15969e8bb04c686b",
+    "lora16": "927625d283eec8addb19a546d059033d1df5eb45727d0a5730cfa98ee0f6ffca"
+  },
+  "validation_sha256": "8cb3ce85f43014e3adb0d912c92306a2203cc4864c4b393bf657bc51401d5842",
+  "validation_prediction_sha256": {
+    "pretrained": "a2ebd9439786d45a5a525fd4ad54173e8cbf8bf09a9e92d18f8957c421343520",
+    "lora16": "0c04a0f256bef0a65d42951647e485280a044afe404bdac1e6376b5c23e9a992"
+  },
+  "scores_eV_A": {
+    "pretrained": 0.06401352452025548,
+    "lora16": 0.05837779160523015
+  },
+  "tie_order": [
+    "pretrained",
+    "lora16"
+  ],
+  "criterion": "Force-component RMSE over all 58 ternary validation frames, averaging squared errors equally within each frame, then equally within each split_group, then equally across groups."
+}

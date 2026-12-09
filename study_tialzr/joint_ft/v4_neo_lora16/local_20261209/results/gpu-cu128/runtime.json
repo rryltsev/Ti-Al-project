@@ -1,0 +1,50 @@
+{
+  "wsl_distribution": "TiAlZr-v4",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "venv": "/home/tialzr/tialzr-v4-local/.venv-cu128",
+  "activation": "/home/tialzr/tialzr-v4-local/.venv-cu128/activate-cu128.sh",
+  "run": "/home/tialzr/tialzr-v4-local/runs/gpu-cu128",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "deepmd-kit": "3.2.0",
+    "ase": "3.29.0",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "h5py": "3.16.0",
+    "vesin-torch": "0.6.3",
+    "nvalchemi-toolkit-ops": "0.6.0",
+    "warp-lang": "1.20.0+cu12"
+  },
+  "python": "3.13.18",
+  "driver": "572.83",
+  "cuda_toolkit": [
+    "Cuda compilation tools, release 12.8, V12.8.93",
+    "Build cuda_12.8.r12.8/compiler.35583870_0"
+  ],
+  "cpu_flash_patch_applied": false,
+  "gpu": {
+    "device": "cuda",
+    "machine": "x86_64",
+    "host": "WIN-C4SJL5IGAIM",
+    "torch_build": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "cuda": "12.8",
+    "cuda_capability": [
+      8,
+      6
+    ]
+  },
+  "model_sha256": "04e40ded42b8c32263775425cac228595ad9e9b476bf4f74389bda2f63fcd470",
+  "source_sha256": "fd7f34ae28f921201e4a0328ddf56179892752084f8363e7796038201471c989",
+  "acceptance_maxima": {
+    "energy_eV_per_atom": 6.448477506637573e-07,
+    "force_max_eV_per_A": 8.317848337213718e-06,
+    "stress_max_eV_per_A3": 1.181184693128251e-07
+  },
+  "acceptance_limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  }
+}

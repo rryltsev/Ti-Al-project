@@ -1,0 +1,179 @@
+{
+  "source": "https://doi.org/10.3390/cryst12091184",
+  "table": 4,
+  "anneal_degC": 1100,
+  "anneal_h": 200,
+  "measurement": "Quenched multiphase alloy, gamma phase compositions and room-temperature lattice parameters.",
+  "purpose": "External trend along three measured near-constant-Al compositions; fixed chemical occupations at 0 K.",
+  "seeds": [
+    1729,
+    9173
+  ],
+  "repeat": 4,
+  "input_file": "inputs.extxyz",
+  "input_sha256": "fa1503c00a84b4fd2cbff4a236e67500a4b3ae184d2582eac65fc2a0c50712d3",
+  "occupation": "Zr substitutes exclusively on the Ti sublattice. Ti fills excess sites on the Al sublattice. Each seed fixes an independent permutation of each sublattice, shared across the three compositions. No equilibration of chemical occupancies or correlation matching.",
+  "initial_a_A": 4.0,
+  "initial_c_A": 4.075,
+  "input_cell": "4x4x4 conventional L10, four atoms per cell",
+  "experiments": [
+    {
+      "alloy": "Z5",
+      "composition_exp_at_pct": {
+        "Ti": 48.9,
+        "Al": 46.3,
+        "Zr": 4.8
+      },
+      "uncertainty_at_pct": {
+        "Ti": 0.9,
+        "Al": 0.6,
+        "Zr": 0.3
+      },
+      "counts": {
+        "Ti": 125,
+        "Al": 119,
+        "Zr": 12
+      },
+      "composition_model_at_pct": {
+        "Ti": 48.828125,
+        "Al": 46.484375,
+        "Zr": 4.6875
+      },
+      "within_reported_interval": {
+        "Ti": true,
+        "Al": true,
+        "Zr": true
+      },
+      "a_A": 4.0443,
+      "a_uncertainty_A": 0.0003,
+      "c_A": 4.0845,
+      "c_uncertainty_A": 0.0005
+    },
+    {
+      "alloy": "Z6",
+      "composition_exp_at_pct": {
+        "Ti": 43.5,
+        "Al": 46.8,
+        "Zr": 9.7
+      },
+      "uncertainty_at_pct": {
+        "Ti": 0.2,
+        "Al": 0.2,
+        "Zr": 0.2
+      },
+      "counts": {
+        "Ti": 111,
+        "Al": 120,
+        "Zr": 25
+      },
+      "composition_model_at_pct": {
+        "Ti": 43.359375,
+        "Al": 46.875,
+        "Zr": 9.765625
+      },
+      "within_reported_interval": {
+        "Ti": true,
+        "Al": true,
+        "Zr": true
+      },
+      "a_A": 4.0716,
+      "a_uncertainty_A": 0.0004,
+      "c_A": 4.1024,
+      "c_uncertainty_A": 0.0006
+    },
+    {
+      "alloy": "Z4",
+      "composition_exp_at_pct": {
+        "Ti": 40.0,
+        "Al": 46.3,
+        "Zr": 13.7
+      },
+      "uncertainty_at_pct": {
+        "Ti": 0.6,
+        "Al": 0.2,
+        "Zr": 0.5
+      },
+      "counts": {
+        "Ti": 102,
+        "Al": 119,
+        "Zr": 35
+      },
+      "composition_model_at_pct": {
+        "Ti": 39.84375,
+        "Al": 46.484375,
+        "Zr": 13.671875
+      },
+      "within_reported_interval": {
+        "Ti": true,
+        "Al": true,
+        "Zr": true
+      },
+      "a_A": 4.095,
+      "a_uncertainty_A": 0.001,
+      "c_A": 4.115,
+      "c_uncertainty_A": 0.004
+    }
+  ],
+  "cases": [
+    {
+      "id": "Z5-s1729",
+      "alloy": "Z5",
+      "seed": 1729,
+      "n_zr_on_ti": 12,
+      "n_ti_on_al": 9
+    },
+    {
+      "id": "Z5-s9173",
+      "alloy": "Z5",
+      "seed": 9173,
+      "n_zr_on_ti": 12,
+      "n_ti_on_al": 9
+    },
+    {
+      "id": "Z6-s1729",
+      "alloy": "Z6",
+      "seed": 1729,
+      "n_zr_on_ti": 25,
+      "n_ti_on_al": 8
+    },
+    {
+      "id": "Z6-s9173",
+      "alloy": "Z6",
+      "seed": 9173,
+      "n_zr_on_ti": 25,
+      "n_ti_on_al": 8
+    },
+    {
+      "id": "Z4-s1729",
+      "alloy": "Z4",
+      "seed": 1729,
+      "n_zr_on_ti": 35,
+      "n_ti_on_al": 9
+    },
+    {
+      "id": "Z4-s9173",
+      "alloy": "Z4",
+      "seed": 9173,
+      "n_zr_on_ti": 35,
+      "n_ti_on_al": 9
+    }
+  ],
+  "adjacent_experiment": {
+    "alloy": "Z7",
+    "composition_at_pct": {
+      "Ti": 39.9,
+      "Al": 46.7,
+      "Zr": 13.4
+    },
+    "uncertainty_at_pct": {
+      "Ti": 0.4,
+      "Al": 0.4,
+      "Zr": 0.2
+    },
+    "a_A": 4.1051,
+    "c_A": 4.1094,
+    "a_uncertainty_A": 0.0002,
+    "c_uncertainty_A": 0.0002,
+    "comment": "Fourth Table 4 gamma-phase specimen near the Z4 composition; contextual only."
+  }
+}

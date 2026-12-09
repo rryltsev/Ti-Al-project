@@ -1,0 +1,72 @@
+DeePMD-kit: Cannot find libcudart.so.12
+DeePMD-kit: Error message: libcudart.so.12: cannot open shared object file: No such file or directory
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinary', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFunction', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinaryEnd', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterVar', library failed to load
+W1209 10:44:37.317000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.319000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.320000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.321000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.323000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.324000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.326000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.327000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:37.328000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+[2026-12-09 10:44:38,836] DEEPMD INFO    DeePMD version: 3.2.0
+[2026-12-09 10:44:38,848] DEEPMD INFO    Set DP_TRITON_INFER to the desired level (0-3) before freezing; the selected Triton inference kernels are baked into the .pt2 archive.
+W1209 10:44:38.909000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.910000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.914000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.915000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.916000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.918000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.919000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.920000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.921000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.922000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.923000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.923000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.925000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.926000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.927000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.929000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.930000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.931000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.932000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.933000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.934000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.936000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.937000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.938000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.961000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1209 10:44:38.962000 596 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+[2026-12-09 10:44:39,039] DEEPMD INFO    Tracing the lower graph on CPU (make_fx)...
+[2026-12-09 10:44:49,528] DEEPMD INFO    Exporting the traced graph (torch.export)...
+[2026-12-09 10:45:01,391] DEEPMD INFO    Compiling the AOTInductor package for cpu (the slowest freeze stage; typically several minutes)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[2026-12-09 10:47:01,050] DEEPMD INFO    Compiling the parallel with-comm artifact (second AOTInductor compilation)...
+/home/tialzr/.local/opt/cpython-3.13.18/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[2026-12-09 10:49:19,483] DEEPMD INFO    Saved SeZM .pt2 to /home/tialzr/tialzr-v4-local/runs/cpu-flash-fix/selection/pretrained-320.pending.pt2 (device=cpu, output_keys=['energy', 'energy_redu', 'energy_derv_r', 'energy_derv_c', 'energy_derv_c_redu', 'mask'])
+[2026-12-09 10:49:19,483] DEEPMD INFO    Thank you for using the DPA4/SeZM model! If it benefits your research, please cite the DPA4 paper (https://arxiv.org/abs/2606.02419):
+[2026-12-09 10:49:19,483] DEEPMD INFO    
+@article{li2026dpa4,
+  title = {{DPA4}: Pushing the Accuracy-Cost Frontier of Interatomic Potentials with {EMFA} {SO(2)} Convolution},
+  author = {Li, Tiancheng and Li, Wentao and Peng, Anyang and Xue, Jianming and Zhang, Linfeng and Zhang, Duo and Wang, Han},
+  journal = {arXiv preprint arXiv:2606.02419},
+  year = {2026},
+  eprint = {2606.02419},
+  archivePrefix = {arXiv},
+  primaryClass = {physics.chem-ph},
+  doi = {10.48550/arXiv.2606.02419},
+  url = {https://arxiv.org/abs/2606.02419}
+}
+[2026-12-09 10:49:19,483] DEEPMD INFO    Detected DPA4 / SeZM checkpoint '/home/tialzr/tialzr-v4-local/runs/cpu-flash-fix/base.pt'; saved AOTInductor archive to /home/tialzr/tialzr-v4-local/runs/cpu-flash-fix/selection/pretrained-320.pending.pt2
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaUnregisterFatBinary', library failed to load

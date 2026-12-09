@@ -1,0 +1,113 @@
+{
+  "source": "/home/tialzr/tialzr-v4-local/base.pt",
+  "source_sha256": "fd7f34ae28f921201e4a0328ddf56179892752084f8363e7796038201471c989",
+  "hardware": {
+    "device": "cpu",
+    "machine": "x86_64",
+    "host": "WIN-C4SJL5IGAIM",
+    "torch_build": "2.11.0+cpu",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i5-13600KF"
+  },
+  "rows": [
+    {
+      "id": "dec/defect/D022_Al3Ti_prototype_substitution_single_148@957a84f8874eab46",
+      "errors": {
+        "energy_eV_per_atom": 5.281633816720286e-07,
+        "force_max_eV_per_A": 1.930525534987737e-06,
+        "stress_max_eV_per_A3": 1.4824833589888176e-07
+      }
+    },
+    {
+      "id": "gpu-dft-20261205-normal60/alpha_hcp_Ti30Al8Zr16@532268812642bf35",
+      "errors": {
+        "energy_eV_per_atom": 1.9178346351340965e-07,
+        "force_max_eV_per_A": 2.0507893339072325e-06,
+        "stress_max_eV_per_A3": 3.333745818290268e-08
+      }
+    },
+    {
+      "id": "dec/defect/alpha_Ti_sqs_interstitial_0.02_2201@73a2a9429f2d3b5a",
+      "errors": {
+        "energy_eV_per_atom": 1.235077031826502e-07,
+        "force_max_eV_per_A": 7.145718122103517e-06,
+        "stress_max_eV_per_A3": 5.329879426002604e-08
+      }
+    },
+    {
+      "id": "gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668",
+      "errors": {
+        "energy_eV_per_atom": 1.1144205927848816e-07,
+        "force_max_eV_per_A": 2.7161466960023972e-06,
+        "stress_max_eV_per_A3": 2.0773877930369e-08
+      }
+    },
+    {
+      "id": "dec/defect/alpha2_Ti3Al_sqs_interstitial_0.02_3978@668879b75df5a6ee",
+      "errors": {
+        "energy_eV_per_atom": 1.0502778981059568e-07,
+        "force_max_eV_per_A": 4.274189208786083e-06,
+        "stress_max_eV_per_A3": 2.7479730893564813e-08
+      }
+    },
+    {
+      "id": "property-probe/mp-134",
+      "errors": {
+        "energy_eV_per_atom": 0.0,
+        "force_max_eV_per_A": 1.2400562347802957e-18,
+        "stress_max_eV_per_A3": 1.2700601536349415e-07
+      }
+    },
+    {
+      "id": "property-probe/mp-1953",
+      "errors": {
+        "energy_eV_per_atom": 6.146728992462158e-08,
+        "force_max_eV_per_A": 2.2351741792159263e-07,
+        "stress_max_eV_per_A3": 1.542422991641435e-07
+      }
+    },
+    {
+      "id": "property-probe/gamma-256",
+      "errors": {
+        "energy_eV_per_atom": 6.624395876286826e-08,
+        "force_max_eV_per_A": 2.097550006130433e-06,
+        "stress_max_eV_per_A3": 2.5990051662899694e-08
+      }
+    },
+    {
+      "id": "gpu-dft-20261205-normal60/cpu_Ti7Al2Zr_compressed_4090@c688d3a122a81668/pbc_image",
+      "errors": {
+        "energy_eV_per_atom": 1.1144205927848816e-07,
+        "force_max_eV_per_A": 2.8447668967146456e-06,
+        "stress_max_eV_per_A3": 2.085089490649894e-08
+      }
+    }
+  ],
+  "inference_device": "cpu",
+  "backend": "CPU AOTInductor .pt2",
+  "hostname": "WIN-C4SJL5IGAIM",
+  "train_sha256": "aec992b57990e5d1ee934692904cf1b1e1599041daea305701efea638868d089",
+  "units": "ASE E in eV, F in eV/Angstrom, tensile-positive stress in eV/Angstrom^3, Voigt xx yy zz yz xz xy",
+  "versions": {
+    "deepmd-kit": "3.2.0",
+    "torch": "2.11.0+cpu",
+    "ase": "3.29.0"
+  },
+  "flags": {
+    "DEVICE": "cpu",
+    "CUDA_VISIBLE_DEVICES": "",
+    "DP_TRITON_INFER": "2",
+    "DP_CUDA_INFER": "0",
+    "DP_TF32_INFER": "0",
+    "DP_AMP_INFER": "0",
+    "DP_COMPILE_INFER": "0"
+  },
+  "passed": true,
+  "model": "/home/tialzr/tialzr-v4-local/runs/cpu-flash-fix/base.pt2",
+  "model_sha256": "6ea3000c965698205bda02c8d308bc32993f290e5cd14835b12056f2210c4b44",
+  "limits": {
+    "energy_eV_per_atom": 1e-05,
+    "force_max_eV_per_A": 0.0002,
+    "stress_max_eV_per_A3": 1e-06
+  },
+  "freeze_triton_level": 2
+}

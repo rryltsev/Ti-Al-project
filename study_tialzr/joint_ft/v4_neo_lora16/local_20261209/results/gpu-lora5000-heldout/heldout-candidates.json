@@ -1,0 +1,107 @@
+{
+  "step_selection": [
+    3500,
+    4000
+  ],
+  "criterion": "User-specified checkpoints fixed after validation",
+  "models": {
+    "pretrained": {
+      "source_sha256": "fd7f34ae28f921201e4a0328ddf56179892752084f8363e7796038201471c989",
+      "hardware": {
+        "device": "cuda",
+        "machine": "x86_64",
+        "host": "WIN-C4SJL5IGAIM",
+        "torch_build": "2.11.0+cu128",
+        "gpu": "NVIDIA GeForce RTX 3060",
+        "cuda": "12.8",
+        "cuda_capability": [
+          8,
+          6
+        ]
+      },
+      "versions": {
+        "deepmd-kit": "3.2.0",
+        "torch": "2.11.0+cu128",
+        "ase": "3.29.0"
+      },
+      "model": "/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/base.pt2",
+      "model_sha256": "0c591f82a81c087ecf1ac5cda67800b7ccbf6cda3b376e9d15969e8bb04c686b"
+    },
+    "lora16-1000": {
+      "source_sha256": "2af49dc03400a7df694be8b34d3d6b6629aa7619ed6f62b53ae2cc6db4a1b4ee",
+      "hardware": {
+        "device": "cuda",
+        "machine": "x86_64",
+        "host": "WIN-C4SJL5IGAIM",
+        "torch_build": "2.11.0+cu128",
+        "gpu": "NVIDIA GeForce RTX 3060",
+        "cuda": "12.8",
+        "cuda_capability": [
+          8,
+          6
+        ]
+      },
+      "versions": {
+        "deepmd-kit": "3.2.0",
+        "torch": "2.11.0+cu128",
+        "ase": "3.29.0"
+      },
+      "model": "/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora1000/selection/lora16.pt2",
+      "model_sha256": "e1f2997b412eb21e17405f615b778361e54a53773b651edc76b54f427cff9053"
+    },
+    "lora16-3500": {
+      "source_sha256": "5125e4d1d35699443b1dd7718515c07c6461b1674bf23dd1b51e961bc5811ee2",
+      "hardware": {
+        "device": "cuda",
+        "machine": "x86_64",
+        "host": "WIN-C4SJL5IGAIM",
+        "torch_build": "2.11.0+cu128",
+        "gpu": "NVIDIA GeForce RTX 3060",
+        "cuda": "12.8",
+        "cuda_capability": [
+          8,
+          6
+        ]
+      },
+      "versions": {
+        "deepmd-kit": "3.2.0",
+        "torch": "2.11.0+cu128",
+        "ase": "3.29.0"
+      },
+      "model": "/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/validation/step-3500/selection/lora16.pt2",
+      "model_sha256": "927625d283eec8addb19a546d059033d1df5eb45727d0a5730cfa98ee0f6ffca"
+    },
+    "lora16-4000": {
+      "source_sha256": "aa20ee0cdc5f16fb3613b6c88772c03c868cddb2d0d782349438decfaab4b5db",
+      "hardware": {
+        "device": "cuda",
+        "machine": "x86_64",
+        "host": "WIN-C4SJL5IGAIM",
+        "torch_build": "2.11.0+cu128",
+        "gpu": "NVIDIA GeForce RTX 3060",
+        "cuda": "12.8",
+        "cuda_capability": [
+          8,
+          6
+        ]
+      },
+      "versions": {
+        "deepmd-kit": "3.2.0",
+        "torch": "2.11.0+cu128",
+        "ase": "3.29.0"
+      },
+      "model": "/home/tialzr/tialzr-v4-local/runs/gpu-cu128-lora5000/validation/step-4000/selection/lora16.pt2",
+      "model_sha256": "634b4b39387f856c02e83f7f1de779499faec1b1013b6432c813e97fc6870ee9"
+    }
+  },
+  "datasets": {
+    "test": {
+      "sha256": "a462b32f9acf1b7ea3f2268942eb3b4d15bd70154fc5930ab1f357329f797fcb",
+      "frames": 102
+    },
+    "external": {
+      "sha256": "6327071616fe6157ba581e8217c0ae4bebabf6cf3724df4da19a1240b1cb3d99",
+      "frames": 8
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "runtime": {
+    "device": "cuda",
+    "machine": "x86_64",
+    "host": "WIN-C4SJL5IGAIM",
+    "torch_build": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "cuda": "12.8",
+    "cuda_capability": [
+      8,
+      6
+    ],
+    "triton": "3.6.0"
+  },
+  "families": {
+    "gate": [
+      [
+        [
+          32,
+          3
+        ],
+        [
+          16,
+          4,
+          1
+        ]
+      ]
+    ],
+    "recompute": [
+      [
+        [
+          32,
+          3
+        ],
+        [
+          64,
+          16,
+          1
+        ]
+      ]
+    ],
+    "point": [
+      [
+        [
+          32,
+          3
+        ],
+        [
+          64,
+          8,
+          1
+        ]
+      ]
+    ],
+    "rotate_mix_fwd": [
+      [
+        [
+          64,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "rotate_mix_bwd_block": [
+      [
+        [
+          64,
+          3
+        ],
+        [
+          8,
+          2,
+          2
+        ]
+      ]
+    ],
+    "flash_bwd_block": [
+      [
+        [
+          64,
+          3
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "candidate": "lora16",
+  "model_sha256": "634b4b39387f856c02e83f7f1de779499faec1b1013b6432c813e97fc6870ee9",
+  "split": "validation",
+  "dataset_sha256": "8cb3ce85f43014e3adb0d912c92306a2203cc4864c4b393bf657bc51401d5842",
+  "predictions_sha256": "0811132a5be37ffed171f6c8302b9a57d1513f6fd508e6d128e40aecf7f61235",
+  "metrics": {
+    "force_eV_A": {
+      "nframes": 58,
+      "ngroups": 13,
+      "group_rmse": 0.0584184107721617
+    },
+    "energy_meV_atom": {
+      "nframes": 26,
+      "ngroups": 8,
+      "group_rmse": 3.5128979167353585
+    },
+    "stress_GPa": {
+      "nframes": 26,
+      "ngroups": 8,
+      "group_rmse": 0.12380613844063819
+    },
+    "force_pooled_RMSE_eV_A": 0.07274784733477319
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "candidate": "pretrained",
+  "model_sha256": "6ea3000c965698205bda02c8d308bc32993f290e5cd14835b12056f2210c4b44",
+  "split": "external",
+  "dataset_sha256": "6327071616fe6157ba581e8217c0ae4bebabf6cf3724df4da19a1240b1cb3d99",
+  "predictions_sha256": "20bdd333aea175fdefcbb76c47d0c591998a141d06e4eb06e0938d06917d2717",
+  "metrics": {
+    "force_eV_A": {
+      "nframes": 8,
+      "ngroups": 2,
+      "group_rmse": 0.02853490961506227
+    },
+    "energy_meV_atom": {
+      "nframes": 8,
+      "ngroups": 2,
+      "group_rmse": 19.377365224702096
+    },
+    "stress_GPa": {
+      "nframes": 8,
+      "ngroups": 2,
+      "group_rmse": 0.4751039018837421
+    },
+    "force_pooled_RMSE_eV_A": 0.03176683993689575
+  }
+}
